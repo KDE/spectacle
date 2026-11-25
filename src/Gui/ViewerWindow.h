@@ -28,6 +28,8 @@ public:
 
     using UniquePointer = std::unique_ptr<ViewerWindow, void (*)(ViewerWindow *)>;
 
+    static void prepareQmlComponent(QQmlEngine *engine, Mode mode);
+
     static UniquePointer makeUnique(Mode mode, QQmlEngine *engine, QWindow *parent = nullptr);
 
     static ViewerWindow *instance();

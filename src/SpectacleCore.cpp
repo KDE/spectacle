@@ -13,10 +13,11 @@
 #include "ExportManager.h"
 #include "Geometry.h"
 #include "Gui/CaptureWindow.h"
+#include "Gui/InlineMessageModel.h"
 #include "Gui/Selection.h"
 #include "Gui/SelectionEditor.h"
 #include "Gui/SpectacleWindow.h"
-#include "Gui/InlineMessageModel.h"
+#include "Gui/ViewerWindow.h"
 #include "ImageMetaData.h"
 #include "OcrManager.h"
 #if WITH_X11
@@ -124,6 +125,7 @@ SpectacleCore::SpectacleCore(QObject *parent)
     };
     auto onFinished = [this]() {
         m_imagePlatform->doGrab(ImagePlatform::ShutterMode::Immediate, m_lastGrabMode, m_lastIncludePointer, m_lastIncludeDecorations, m_lastIncludeShadow);
+        preparePostGrabQml();
     };
     QObject::connect(delayAnimation, &QVariantAnimation::stateChanged,
                      this, onStateChanged, Qt::QueuedConnection);
@@ -1184,6 +1186,7 @@ void SpectacleCore::takeNewScreenshot(ImagePlatform::GrabMode grabMode, int time
     ) {
         SpectacleWindow::setVisibilityForAll(QWindow::Hidden);
         m_imagePlatform->doGrab(ImagePlatform::ShutterMode::OnClick, m_lastGrabMode, m_lastIncludePointer, m_lastIncludeDecorations, m_lastIncludeShadow);
+        preparePostGrabQml();
         return;
     }
 
@@ -1210,6 +1213,7 @@ void SpectacleCore::takeNewScreenshot(ImagePlatform::GrabMode grabMode, int time
         SpectacleWindow::setVisibilityForAll(QWindow::Hidden);
         QTimer::singleShot(timeout, this, [this]() {
             m_imagePlatform->doGrab(ImagePlatform::ShutterMode::Immediate, m_lastGrabMode, m_lastIncludePointer, m_lastIncludeDecorations, m_lastIncludeShadow);
+            preparePostGrabQml();
         });
         return;
     }
@@ -1522,6 +1526,18 @@ QQmlEngine *SpectacleCore::getQmlEngine()
         m_engine->rootContext()->setContextObject(new KLocalizedQmlContext(m_engine.get()));
     }
     return m_engine.get();
+}
+
+void SpectacleCore::preparePostGrabQml()
+{
+    // We know we're gonna need this component soon, load the QQmlComponent
+    // already while we're waiting for KWin to send us the screenshot.
+    auto *engine = getQmlEngine();
+    if (m_lastGrabMode == ImagePlatform::GrabMode::PerScreenImageNative) {
+        CaptureWindow::prepareQmlComponent(engine);
+    } else if (m_startMode == StartMode::Gui || m_returnToViewer) {
+        ViewerWindow::prepareQmlComponent(engine, ViewerWindow::Viewer);
+    }
 }
 
 void SpectacleCore::initCaptureWindows(CaptureWindow::Mode mode)

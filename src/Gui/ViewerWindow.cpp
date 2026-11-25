@@ -79,6 +79,19 @@ ViewerWindow::~ViewerWindow()
     }
 }
 
+static QUrl viewerComponentUrl(ViewerWindow::Mode mode)
+{
+    if (mode == ViewerWindow::Dialog) {
+        return QUrl("%1/Gui/DialogPage.qml"_L1.arg(SPECTACLE_QML_PATH));
+    }
+    return QUrl("%1/Gui/ViewerPage.qml"_L1.arg(SPECTACLE_QML_PATH));
+}
+
+void ViewerWindow::prepareQmlComponent(QQmlEngine *engine, Mode mode)
+{
+    QQmlComponent component{engine, viewerComponentUrl(mode)};
+}
+
 ViewerWindow::UniquePointer ViewerWindow::makeUnique(Mode mode, QQmlEngine *engine, QWindow *parent)
 {
     return UniquePointer(new ViewerWindow(mode, engine, parent), [](ViewerWindow *window) {
@@ -99,7 +112,7 @@ void ViewerWindow::setMode(ViewerWindow::Mode mode)
         QVariantMap initialProperties = {// Set the parent in initialProperties to avoid having
                                          // the parent and window be null in Component.onCompleted
                                          {u"parent"_s, QVariant::fromValue(contentItem())}};
-        setSource(QUrl("%1/Gui/DialogPage.qml"_L1.arg(SPECTACLE_QML_PATH)), initialProperties);
+        setSource(viewerComponentUrl(mode), initialProperties);
         auto rootItem = rootObject();
         if (!rootItem) {
             return;
@@ -122,7 +135,7 @@ void ViewerWindow::setMode(ViewerWindow::Mode mode)
         QVariantMap initialProperties = {// Set the parent in initialProperties to avoid having
                                          // the parent and window be null in Component.onCompleted
                                          {u"parent"_s, QVariant::fromValue(contentItem())}};
-        setSource(QUrl("%1/Gui/ViewerPage.qml"_L1.arg(SPECTACLE_QML_PATH)), initialProperties);
+        setSource(viewerComponentUrl(mode), initialProperties);
         auto rootItem = rootObject();
         if (!rootItem) {
             return;
