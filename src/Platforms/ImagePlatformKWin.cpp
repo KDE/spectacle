@@ -441,6 +441,16 @@ void ImagePlatformKWin::trackSource(ScreenShotSourceMeta3 *source, OutputSignal 
 
         if (!images.empty()) {
             Q_EMIT (this->*outputSignal)(combinedImage(images));
+        } else if (errorString.isEmpty()) {
+            // BUG: https://bugs.kde.org/520032
+            // There is an issue where KWin/KScreen will sometimes think there
+            // are no enabled screens when duplicating a disabled screen. There
+            // is no way to know for sure what is really happening on Spectacle's
+            // side, so Spectacle can only guess what might have gone wrong.
+            // QGuiApplication::screens() will never be empty on Wayland because
+            // there will at least be a placeholder QScreen, so you can't use it
+            // to find out if all screens are disabled.
+            errorString = i18nc("@info", "No screens were captured. Perhaps the system thinks all screens are disabled? Try resetting your monitor configuration.");
         }
         if (!errorString.isEmpty()) {
             Q_EMIT newScreenshotFailed(errorString);
