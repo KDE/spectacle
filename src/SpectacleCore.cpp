@@ -1300,8 +1300,9 @@ void SpectacleCore::doNotify(ScreenCapture type, const ExportManager::Actions &a
 
     notifications.append(notification);
 
-    // a speaking message is prettier than a URL, special case for copy image/location to clipboard and the default pictures location
-    const QString &saveDirPath = saveUrl.adjusted(QUrl::RemoveFilename | QUrl::StripTrailingSlash).path();
+    // a speaking message is prettier than a URL, special case for copy image/location to clipboard and the default pictures/screenshots location
+    const QUrl saveDirUrl = saveUrl.adjusted(QUrl::RemoveFilename | QUrl::StripTrailingSlash);
+    const QString saveDirPath = saveDirUrl.path();
     const QString &saveFileName = saveUrl.fileName();
 
     using Action = ExportManager::Action;
@@ -1314,6 +1315,8 @@ void SpectacleCore::doNotify(ScreenCapture type, const ExportManager::Actions &a
                 notification->setText(i18nc("%1 is the filename",
                                             "A screenshot was saved as '%1' to your Pictures folder.",
                                             saveFileName));
+            } else if (saveDirUrl.matches(Settings::defaultImageSaveLocationValue(), QUrl::StripTrailingSlash)) {
+                notification->setText(i18nc("%1 is the filename", "A screenshot was saved as '%1' to your Screenshots folder.", saveFileName));
             } else {
                 notification->setText(i18nc("%1 is the filename, %2 the path to the save location", "A screenshot was saved as '%1' to '%2'.",
                                         saveFileName, saveDirPath));
@@ -1327,6 +1330,8 @@ void SpectacleCore::doNotify(ScreenCapture type, const ExportManager::Actions &a
                 i18nc("%1 is the filename, %2 the path to the save location", "A recording was saved as '%1' to '%2' and the file path of the recording has been saved to your clipboard.", saveFileName, saveDirPath));
         } else if (saveDirPath == QStandardPaths::writableLocation(QStandardPaths::MoviesLocation)) {
             notification->setText(i18nc("%1 is the filename", "A recording was saved as '%1' to your Videos folder.", saveFileName));
+        } else if (saveDirUrl.matches(Settings::defaultVideoSaveLocationValue(), QUrl::StripTrailingSlash)) {
+            notification->setText(i18nc("%1 is the filename", "A recording was saved as '%1' to your Screencasts folder.", saveFileName));
         } else {
             notification->setText(i18nc("%1 is the filename, %2 the path to the save location", "A recording was saved as '%1' to '%2'.", saveFileName, saveDirPath));
         }
