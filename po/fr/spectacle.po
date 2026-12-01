@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:28+0000\n"
-"PO-Revision-Date: 2026-11-22 12:22+0100\n"
+"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"PO-Revision-Date: 2026-11-27 11:15+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -1890,14 +1890,13 @@ msgstr "Non enregistré"
 #, kde-format
 msgctxt "@info"
 msgid "Saving image…"
-msgstr ""
+msgstr "Enregistrement de l'image en cours..."
 
 #: src/Gui/SpectacleWindow.cpp:304
-#, fuzzy, kde-format
-#| msgid "Copy image to clipboard"
+#, kde-format
 msgctxt "@info"
 msgid "Copying image to the clipboard…"
-msgstr "Copier l'image dans le presse-papiers"
+msgstr "Copie de l'image dans le presse-papier en cours..."
 
 #: src/Gui/UndoRedoGroup.qml:31
 #, kde-format
@@ -1981,36 +1980,36 @@ msgstr "Détection d'éléments de mathématique / d'équations"
 msgid "Orientation and Script Detection"
 msgstr "Orientation et détection de scripts"
 
-#: src/Platforms/ImagePlatformKWin.cpp:129
+#: src/Platforms/ImagePlatformKWin.cpp:128
 #, kde-format
 msgctxt "@info, %1 is the width"
 msgid "Bad width for KWin screenshot: %1"
 msgstr "Largeur incorrecte pour la capture d'écran de KWin : %1"
 
-#: src/Platforms/ImagePlatformKWin.cpp:134
+#: src/Platforms/ImagePlatformKWin.cpp:133
 #, kde-format
 msgctxt "@info, %1 is the height"
 msgid "Bad height for KWin screenshot: %1"
 msgstr "Hauteur incorrecte pour la capture d'écran de KWin : %1"
 
-#: src/Platforms/ImagePlatformKWin.cpp:139
+#: src/Platforms/ImagePlatformKWin.cpp:138
 #, kde-format
 msgctxt "@info, %1 is the stride"
 msgid "Bad stride for KWin screenshot: %1"
 msgstr "Mauvaise cadence pour la capture d'écran de KWin : %1"
 
-#: src/Platforms/ImagePlatformKWin.cpp:146
+#: src/Platforms/ImagePlatformKWin.cpp:145
 #, kde-format
 msgctxt "@info, %1 is a file format like 'png', 'jpg'"
 msgid "Bad format for KWin screenshot: %1"
 msgstr "Format incorrect pour la capture d'écran de KWin : %1"
 
-#: src/Platforms/ImagePlatformKWin.cpp:151
+#: src/Platforms/ImagePlatformKWin.cpp:150
 #, kde-format
 msgid "mmap() failed: %1"
 msgstr "Échec de  la fonction « mmap() » : %1"
 
-#: src/Platforms/ImagePlatformKWin.cpp:273
+#: src/Platforms/ImagePlatformKWin.cpp:257
 #, kde-format
 msgctxt "@info, %1 is an error message"
 msgid ""
@@ -2020,7 +2019,7 @@ msgstr ""
 "Échec de la demande de capture d'écran de KWin :\n"
 "%1"
 
-#: src/Platforms/ImagePlatformKWin.cpp:275
+#: src/Platforms/ImagePlatformKWin.cpp:259
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2030,7 +2029,7 @@ msgstr ""
 "Informations potentiellement pertinentes : \n"
 "%1"
 
-#: src/Platforms/ImagePlatformKWin.cpp:285
+#: src/Platforms/ImagePlatformKWin.cpp:269
 #, kde-format
 msgctxt "@info"
 msgid "Unsupported KWin screenshot type metadata: %1"
