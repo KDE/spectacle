@@ -1305,21 +1305,35 @@ void SpectacleCore::doNotify(ScreenCapture type, const ExportManager::Actions &a
     const QString saveDirPath = saveDirUrl.path();
     const QString &saveFileName = saveUrl.fileName();
 
+    QUrl saveHighlightUrl = saveDirUrl;
+    // Magic URL fragment that lets Dolphin highlight that file within the given folder.
+    saveHighlightUrl.setFragment(QStringLiteral("select=%1").arg(saveFileName));
+    const QString saveHighlightHref = saveHighlightUrl.toString(QUrl::FullyEncoded);
+
     using Action = ExportManager::Action;
     if (type == ScreenCapture::Screenshot) {
         if (actions & Action::AnySave && !saveFileName.isEmpty()) {
             if (actions & Action::CopyPath) {
-                notification->setText(i18nc("%1 is the filename, %2 the path to the save location", "A screenshot was saved as '%1' to '%2' and the file path of the screenshot has been saved to your clipboard.",
-                                        saveFileName, saveDirPath));
+                notification->setText(
+                    i18nc("%1 is the filename, %2 the path to the save location",
+                          "A screenshot was saved as '%1' to '<a href='%2'>%3</a>' and the file path of the screenshot has been saved to your clipboard.",
+                          saveFileName,
+                          saveHighlightHref,
+                          saveDirPath));
             } else if (saveDirPath == QStandardPaths::writableLocation(QStandardPaths::PicturesLocation)) {
-                notification->setText(i18nc("%1 is the filename",
-                                            "A screenshot was saved as '%1' to your Pictures folder.",
-                                            saveFileName));
+                notification->setText(
+                    i18nc("%1 is the filename", "A screenshot was saved as '%1' to your <a href='%2'>Pictures</a> folder.", saveFileName, saveHighlightHref));
             } else if (saveDirUrl.matches(Settings::defaultImageSaveLocationValue(), QUrl::StripTrailingSlash)) {
-                notification->setText(i18nc("%1 is the filename", "A screenshot was saved as '%1' to your Screenshots folder.", saveFileName));
+                notification->setText(i18nc("%1 is the filename",
+                                            "A screenshot was saved as '%1' to your <a href='%2'>Screenshots</a> folder.",
+                                            saveFileName,
+                                            saveHighlightHref));
             } else {
-                notification->setText(i18nc("%1 is the filename, %2 the path to the save location", "A screenshot was saved as '%1' to '%2'.",
-                                        saveFileName, saveDirPath));
+                notification->setText(i18nc("%1 is the filename, %2 the path to the save location",
+                                            "A screenshot was saved as '%1' to '<a href='%2'>%3</a>'.",
+                                            saveFileName,
+                                            saveHighlightHref,
+                                            saveDirPath));
             }
         } else if (actions & Action::CopyImage) {
             notification->setText(i18n("A screenshot was saved to your clipboard."));
@@ -1327,13 +1341,23 @@ void SpectacleCore::doNotify(ScreenCapture type, const ExportManager::Actions &a
     } else if (type == ScreenCapture::Recording && actions & Action::AnySave && !saveFileName.isEmpty()) {
         if (actions & Action::CopyPath) {
             notification->setText(
-                i18nc("%1 is the filename, %2 the path to the save location", "A recording was saved as '%1' to '%2' and the file path of the recording has been saved to your clipboard.", saveFileName, saveDirPath));
+                i18nc("%1 is the filename, %2 the path to the save location",
+                      "A recording was saved as '%1' to '<a href='%2'>%3</a>' and the file path of the recording has been saved to your clipboard.",
+                      saveFileName,
+                      saveHighlightHref,
+                      saveDirPath));
         } else if (saveDirPath == QStandardPaths::writableLocation(QStandardPaths::MoviesLocation)) {
-            notification->setText(i18nc("%1 is the filename", "A recording was saved as '%1' to your Videos folder.", saveFileName));
+            notification->setText(
+                i18nc("%1 is the filename", "A recording was saved as '%1' to your <a href='%2'>Videos</a> folder.", saveFileName, saveHighlightHref));
         } else if (saveDirUrl.matches(Settings::defaultVideoSaveLocationValue(), QUrl::StripTrailingSlash)) {
-            notification->setText(i18nc("%1 is the filename", "A recording was saved as '%1' to your Screencasts folder.", saveFileName));
+            notification->setText(
+                i18nc("%1 is the filename", "A recording was saved as '%1' to your <a href='%2'>Screencasts</a> folder.", saveFileName, saveHighlightHref));
         } else {
-            notification->setText(i18nc("%1 is the filename, %2 the path to the save location", "A recording was saved as '%1' to '%2'.", saveFileName, saveDirPath));
+            notification->setText(i18nc("%1 is the filename, %2 the path to the save location",
+                                        "A recording was saved as '%1' to '<a href='%2'>%3</a>'.",
+                                        saveFileName,
+                                        saveHighlightHref,
+                                        saveDirPath));
         }
     }
 
