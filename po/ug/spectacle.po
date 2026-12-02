@@ -1,7 +1,7 @@
 # Uyghur translation for spectacle.
 # Copyright (C) YEAR This file is copyright:
 # This file is distributed under the same license as the spectacle package.
-# Abduqadir Abliz <sahranbay@gmail.com>, 2026., YEAR.
+# Abduqadir Abliz <sahranbay@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
@@ -42,7 +42,7 @@ msgstr "ئېكران سىنى"
 #, kde-format
 msgctxt "@action in capture mode section"
 msgid "Rectangular Region"
-msgstr "چاسا دائىرە"
+msgstr "تىك تۆت بۇلۇڭ دائىرە"
 
 #: src/CaptureModeModel.cpp:164
 #, kde-format
@@ -131,42 +131,48 @@ msgid ""
 "- s, screen\n"
 "- w, window"
 msgstr ""
+"بەلگىلەنگەن ھالەتتە ئېكراندىن سىن خاتىرىلەيدۇ. ھالەت:\n"
+"- r, دائىرە\n"
+"- s, ئېكران\n"
+"- w, كۆزنەك"
 
 #: src/CommandLineOptions.h:52
 #, kde-format
 msgid "Launch Spectacle without taking a screenshot"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى تۇتماستىن Spectacle نى قوزغات"
 
 #: src/CommandLineOptions.h:56
 #, kde-format
 msgid "Start in GUI mode (default)"
-msgstr ""
+msgstr "گىرافىكىلىق ئىشلەتكۈچى ئارايۈزىدە باشلا (كۆڭۈلدىكى)"
 
 #: src/CommandLineOptions.h:60
 #, kde-format
 msgid "Take a screenshot and exit without showing the GUI"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى تۇتۇپ، گىرافىكىلىق ئارايۈزنى كۆرسەتمەيلا چېكىنىدۇ"
 
 #: src/CommandLineOptions.h:64
 #, kde-format
 msgid "Start in DBus-Activation mode"
-msgstr ""
+msgstr "DBus ئاكتىپلاش ھالىتىنى قوزغىتىدۇ"
 
 #: src/CommandLineOptions.h:68
 #, kde-format
 msgid ""
 "In background mode, do not pop up a notification when the screenshot is taken"
-msgstr ""
+msgstr "ئارقا سۇپا ھالىتىدە، ئېكران كۆرۈنۈشى تۇتقاندا ئۇقتۇرۇش قاڭقىتمايدۇ"
 
 #: src/CommandLineOptions.h:72
 #, kde-format
 msgid "In background mode, save image to specified file"
-msgstr ""
+msgstr "ئارقا سۇپا ھالىتىدە، سۈرەتنى بەلگىلەنگەن ھۆججەتكە ساقلايدۇ"
 
 #: src/CommandLineOptions.h:77
 #, kde-format
 msgid "In background mode, delay before taking the shot (in milliseconds)"
 msgstr ""
+"ئارقا سۇپا ھالىتىدە، سۈرەت تۇتۇشتىن ئىلگىرى كېچىكىش ۋاقتى (بىرلىكى "
+"مىللىسېكۇنت)"
 
 #: src/CommandLineOptions.h:82
 #, kde-format
@@ -174,52 +180,60 @@ msgid ""
 "In background mode, copy screenshot image to clipboard, unless -o is also "
 "used."
 msgstr ""
+"ئارقا سۇپا ھالىتىدە، سۈرەتنى چاپلاش تاختىسىغا كۆچۈرىدۇ، بىرلا ۋاقىتتا «-o» "
+"ئۆزگەرگۈچىنىمۇ ئىشلىتىش بۇنىڭ سىرتىدا."
 
 #: src/CommandLineOptions.h:86
 #, kde-format
 msgid "In background mode, copy screenshot file path to clipboard"
 msgstr ""
+"ئارقا سۇپا ھالىتىدە، ئېكران كۆرۈنۈشى ھۆججىتىنىڭ يولىنى چاپلاش تاختىسىغا "
+"كۆچۈرىدۇ"
 
 #: src/CommandLineOptions.h:90
 #, kde-format
 msgid "Wait for a click before taking screenshot. Invalidates delay"
 msgstr ""
+"ئېكران كۆرۈنۈشى تۇتۇشتىن ئىلگىرى چاشقىنەك چېكىلىشىنى كۈتىدۇ. كېچىكتۈرۈش "
+"تەڭشىكىنى ئىناۋەتسىز قىلىدۇ"
 
 #: src/CommandLineOptions.h:94
 #, kde-format
 msgid "Starts a new GUI instance of spectacle without registering to DBus"
 msgstr ""
+"يېڭى بىر spectacle گىرافىكىلىق ئارايۈز مىسالىنى قوزغىتىدۇ ئەمما DBus قا "
+"تىزىملاتمايدۇ"
 
 #: src/CommandLineOptions.h:98
 #, kde-format
 msgid "In background mode, include pointer in the screenshot"
-msgstr ""
+msgstr "ئارقا سۇپا ھالىتىدە، ئېكران كۆرۈنۈشىدە نۇر بەلگىمۇ بار"
 
 #: src/CommandLineOptions.h:102
 #, kde-format
 msgid "In background mode, exclude decorations in the screenshot"
-msgstr ""
+msgstr "ئارقا سۇپا ھالىتىدە، ئېكران كۆرۈنۈشىدە كۆزنەك بېزىكى يوق"
 
 #: src/CommandLineOptions.h:104
 #, kde-format
 msgid "In background mode, exclude shadows in the screenshot"
-msgstr ""
+msgstr "ئارقا سۇپا ھالىتىدە، ئېكران كۆرۈنۈشىدە كۆلەڭگە يوق"
 
 #: src/CommandLineOptions.h:107
 #, kde-format
 msgid "Open and edit existing screenshot file"
-msgstr ""
+msgstr "مەۋجۇت ئېكران كۆرۈنۈش ھۆججىتىنى ئاچ ۋە تەھرىرلە"
 
 #: src/CommandLineOptions.h:110
 #, kde-format
 msgid "Accept region selection on click-and-release"
-msgstr ""
+msgstr "چېكىپ قويۇپ بەرگەندە دائىرە تاللاشقا قوشۇلىدۇ"
 
 #: src/ExportManager.cpp:510
 #, kde-format
 msgctxt "%1 is an error message"
 msgid "QImageWriter cannot write image: %1"
-msgstr ""
+msgstr "QImageWriter سۈرەتكە يازالمىدى: %1"
 
 #: src/ExportManager.cpp:526
 #, kde-kuit-format
@@ -228,16 +242,20 @@ msgid ""
 "Cannot save screenshot because creating the directory failed:<nl/><filename>"
 "%1</filename>"
 msgstr ""
+"ئېكران كۆرۈنۈشىنى ساقلىيالمايدۇ چۈنكى مۇندەرىجە قۇرالمىدى:<nl/><filename>%1</"
+"filename>"
 
 #: src/ExportManager.cpp:535
 #, kde-format
 msgid "Cannot save screenshot. Error while opening file."
 msgstr ""
+"ئېكران كۆرۈنۈشىنى ساقلىغىلى بولمىدى. ھۆججەت ئېچىۋاتقاندا خاتالىق كۆرۈلدى."
 
 #: src/ExportManager.cpp:539
 #, kde-format
 msgid "Cannot save screenshot. Error while writing file."
 msgstr ""
+"ئېكران كۆرۈنۈشىنى ساقلىغىلى بولمىدى. ھۆججەت يېزىۋاتقاندا خاتالىق كۆرۈلدى."
 
 #: src/ExportManager.cpp:559
 #, kde-kuit-format
@@ -246,26 +264,32 @@ msgid ""
 "Cannot save screenshot because creating the remote directory failed:<nl/"
 "><filename>%1</filename>"
 msgstr ""
+"ئېكران كۆرۈنۈشىنى ساقلىغىلى بولمىدى چۈنكى يىراقتىكى مۇندەرىجە قۇرالمىدى:<nl/"
+"><filename>%1</filename>"
 
 #: src/ExportManager.cpp:570 src/ExportManager.cpp:623
 #, kde-format
 msgid "Cannot save screenshot. Error while writing temporary local file."
 msgstr ""
+"ئېكران كۆرۈنۈشىنى ساقلىغىلى بولمىدى. ۋاقىتلىق يەرلىك ھۆججەتكە يېزىۋاتقاندا "
+"خاتالىق كۆرۈلدى."
 
 #: src/ExportManager.cpp:579
 #, kde-format
 msgid "Unable to save image. Could not upload file to remote location."
 msgstr ""
+"سۈرەتنى ساقلىغىلى بولمىدى. ھۆججەتنى يىراقتىكى ئورۇنغا يۈكلىگىلى بولمىدى."
 
 #: src/ExportManager.cpp:630
 #, kde-format
 msgid "Cannot save screenshot. The save filename is invalid."
 msgstr ""
+"ئېكران كۆرۈنۈشىنى ساقلىغىلى بولمىدى. ساقلايدىغان ھۆججەت ئاتى ئىناۋەتسىز."
 
 #: src/ExportManager.cpp:656
 #, kde-format
 msgid "Cannot save an empty screenshot image."
-msgstr ""
+msgstr "بوش ئېكران كۆرۈنۈش سۈرىتىنى ساقلىغىلى بولمىدى."
 
 #: src/ExportManager.cpp:852
 #, kde-format
@@ -273,6 +297,8 @@ msgctxt "@info:shell"
 msgid ""
 "Failed to export video: Temporary file URL must be an existing local file"
 msgstr ""
+"سىن چىقىرالمىدى: ۋاقىتلىق ھۆججەت تور ئادرېسى چوقۇم مەۋجۇت يەرلىك ھۆججەت "
+"بولۇشى كېرەك"
 
 #: src/ExportManager.cpp:859
 #, kde-format
@@ -280,137 +306,139 @@ msgctxt "@info:shell"
 msgid ""
 "Failed to export video: Output file URL must be a valid URL with a file name"
 msgstr ""
+"سىن چىقىرالمىدى: چىقىرىدىغان ھۆججەت تور ئادرېسى چوقۇم ھۆججەت ئاتى بار "
+"ئىناۋەتلىك تور ئادرېسى بولۇشى كېرەك"
 
 #: src/ExportManager.cpp:948
 #, kde-format
 msgctxt "@info, %1 is a file path"
 msgid "Unable to save recording. Could not move file to location: %1"
-msgstr ""
+msgstr "سىن خاتىرىسىنى ساقلىيالمايدۇ. ھۆججەتنى ئورۇنغا يۆتكىيەلمەيدۇ: %1"
 
 #: src/ExportManager.cpp:976
 #, kde-format
 msgid "Printing failed. The printer failed to initialize."
-msgstr ""
+msgstr "باسالمىدى: باسقۇنى دەسلەپلەشتۈرەلمىدى."
 
 #: src/ExportManager.cpp:993
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Day (1–31)"
-msgstr ""
+msgstr "كۈن (1–31)"
 
 #: src/ExportManager.cpp:994
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Day (01–31)"
-msgstr ""
+msgstr "كۈن (01–31)"
 
 #: src/ExportManager.cpp:995
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Day (short name)"
-msgstr ""
+msgstr "كۈن (قىسقا ئات)"
 
 #: src/ExportManager.cpp:996
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Day (long name)"
-msgstr ""
+msgstr "كۈن (ئۇزۇن ئات)"
 
 #: src/ExportManager.cpp:997
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Month (1–12)"
-msgstr ""
+msgstr "ئاي (1–12)"
 
 #: src/ExportManager.cpp:998
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Month (01–12)"
-msgstr ""
+msgstr "ئاي (01–12)"
 
 #: src/ExportManager.cpp:999
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Month (short name)"
-msgstr ""
+msgstr "ئاي (قىسقا ئات)"
 
 #: src/ExportManager.cpp:1000
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Month (long name)"
-msgstr ""
+msgstr "ئاي (ئۇزۇن ئات)"
 
 #: src/ExportManager.cpp:1001
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Year (2 digit)"
-msgstr ""
+msgstr "يىل (2 خانە)"
 
 #: src/ExportManager.cpp:1002
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Year (4 digit)"
-msgstr ""
+msgstr "يىل (4 خانە)"
 
 #: src/ExportManager.cpp:1003
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Hour (0–23)"
-msgstr ""
+msgstr "سائەت (0–23)"
 
 #: src/ExportManager.cpp:1004
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Hour (00–23)"
-msgstr ""
+msgstr "سائەت (00–23)"
 
 #: src/ExportManager.cpp:1005
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Hour (1–12)"
-msgstr ""
+msgstr "سائەت (1–12)"
 
 #: src/ExportManager.cpp:1006
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Hour (01–12)"
-msgstr ""
+msgstr "سائەت (01–12)"
 
 #: src/ExportManager.cpp:1007
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Minute (0–59)"
-msgstr ""
+msgstr "مىنۇت (0-59)"
 
 #: src/ExportManager.cpp:1008
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Minute (00–59)"
-msgstr ""
+msgstr "مىنۇت (00-59)"
 
 #: src/ExportManager.cpp:1009
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Second (0–59)"
-msgstr ""
+msgstr "سېكۇنت (0-59)"
 
 #: src/ExportManager.cpp:1010
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Second (00–59)"
-msgstr ""
+msgstr "سېكۇنت (00-59)"
 
 #: src/ExportManager.cpp:1011
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Millisecond (0–999)"
-msgstr ""
+msgstr "مىللىسېكۇنت (0–999)"
 
 #: src/ExportManager.cpp:1013
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Millisecond (000–999)"
-msgstr ""
+msgstr "مىللىسېكۇنت (000–999)"
 
 #: src/ExportManager.cpp:1014
 #, kde-format
@@ -422,43 +450,43 @@ msgstr "چ ب/چ ك"
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "am/pm"
-msgstr ""
+msgstr "چ ب/چ ك"
 
 #: src/ExportManager.cpp:1018
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "AM/PM or am/pm (localized)"
-msgstr ""
+msgstr "چ ب/چ ك ياكى چ ب/چ ك(يەرلىكلەشتۈرۈلگەن)"
 
 #: src/ExportManager.cpp:1020
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Timezone (short name)"
-msgstr ""
+msgstr "ۋاقىت رايونى (قىسقا ئات)"
 
 #: src/ExportManager.cpp:1021
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Timezone offset (±0000)"
-msgstr ""
+msgstr "ۋاقىت رايون ئېغىشى (±0000)"
 
 #: src/ExportManager.cpp:1022
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Timezone offset (±00:00)"
-msgstr ""
+msgstr "ۋاقىت رايون ئېغىشى (±00:00)"
 
 #: src/ExportManager.cpp:1023
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Timezone (long name)"
-msgstr ""
+msgstr "ۋاقىت رايونى (ئۇزۇن ئات)"
 
 #: src/ExportManager.cpp:1024
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Seconds since the Unix epoch"
-msgstr ""
+msgstr "UNIX دەۋرىدىن بۇيانقى ۋاقىت (سېكۇنت)"
 
 #: src/ExportManager.cpp:1025
 #, kde-format
@@ -470,7 +498,7 @@ msgstr "كۆزنەك ماۋزۇسى"
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Sequential numbering, padded by inserting additional '#' characters"
-msgstr ""
+msgstr "ئارقىمۇ-ئارقا سان، قوشۇمچە «#» ھەرپىنى قىستۇرۇپ خانە سانى ئاشۇرۇلىدۇ"
 
 #: src/Gui/AcceptAction.qml:9
 #, kde-format
@@ -481,7 +509,7 @@ msgstr "قوشۇل"
 #: src/Gui/AnnotationOptionsToolBarContents.qml:56
 #, kde-format
 msgid "Stroke:"
-msgstr ""
+msgstr "سىزىق:"
 
 #. i18n uses so it doesn't matter that much
 #. unless someone decides to set the locale for a specific
@@ -491,17 +519,17 @@ msgstr ""
 msgctxt "px: pixels"
 msgid "%1px"
 msgid_plural "%1px"
-msgstr[0] ""
+msgstr[0] "%1px"
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:93
 #, kde-format
 msgid "Stroke Width"
-msgstr ""
+msgstr "سىزىق توملۇقى"
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:126
 #, kde-format
 msgid "Stroke Color"
-msgstr ""
+msgstr "سىزىق رەڭگى"
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:162
 #, kde-format
@@ -517,13 +545,13 @@ msgstr "تولدۇرغان رەڭ"
 #, kde-format
 msgctxt "@label:slider strength of effect"
 msgid "Strength:"
-msgstr "كۈچى:"
+msgstr "كۈچلۈكلۈكى:"
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:232
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The strength of the effect."
-msgstr ""
+msgstr "ئۇنۇمنىڭ كۈچلۈكلۈكى."
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:259
 #, kde-format
@@ -535,14 +563,14 @@ msgstr "خەت نۇسخا:"
 msgctxt "%2 font family, %3 font style name, %1 font point size"
 msgid "%2 %3 %1pt"
 msgid_plural "%2 %3 %1pts"
-msgstr[0] ""
+msgstr[0] "%2 %3 %1pt"
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:274
 #, kde-format
 msgctxt "%2 font family %1 font point size"
 msgid "%2 %1pt"
 msgid_plural "%2 %1pts"
-msgstr[0] ""
+msgstr[0] "%2 %1pt"
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:286
 #, kde-format
@@ -557,12 +585,12 @@ msgstr "نومۇر:"
 #: src/Gui/AnnotationOptionsToolBarContents.qml:344
 #, kde-format
 msgid "Number for number annotations"
-msgstr ""
+msgstr "سان ئىزاھاتىنىڭ سانى"
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:372
 #, kde-format
 msgid "Shadow"
-msgstr "سايە"
+msgstr "كۆلەڭگە"
 
 #: src/Gui/AnnotationsToolBarContents.qml:108
 #, kde-format
@@ -574,7 +602,7 @@ msgstr "يوق"
 #, kde-format
 msgctxt "@action:intoolbar crop image tool"
 msgid "Crop"
-msgstr "كەس"
+msgstr "قايچىلا"
 
 #: src/Gui/AnnotationsToolBarContents.qml:127
 #, kde-format
@@ -586,13 +614,13 @@ msgstr "تاللا"
 #, kde-format
 msgctxt "@action:intoolbar freehand line tool"
 msgid "Freehand"
-msgstr ""
+msgstr "قولدا سىز"
 
 #: src/Gui/AnnotationsToolBarContents.qml:137
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Shift: Snap to straight lines"
-msgstr ""
+msgstr "Shift: كوردىنات سىزىقىغا توغرىلا"
 
 #: src/Gui/AnnotationsToolBarContents.qml:144
 #, kde-format
@@ -610,7 +638,7 @@ msgstr "قۇر"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Shift: Snap to 45 degree increments"
-msgstr ""
+msgstr "Shift: 45 گىرادۇس چاپلا"
 
 #: src/Gui/AnnotationsToolBarContents.qml:161
 #, kde-format
@@ -631,6 +659,8 @@ msgid ""
 "Shift: Snap to diagonal movements\n"
 "Control: Resize from center"
 msgstr ""
+"Shift: دىياگونال يۆنىلىشىدە چاپلا\n"
+"Control: چوڭلۇقىنى ئوتتۇرىدىن تەڭشە"
 
 #: src/Gui/AnnotationsToolBarContents.qml:179
 #, kde-format
@@ -642,7 +672,7 @@ msgstr "ئېللىپىس"
 #, kde-format
 msgctxt "@action:intoolbar pixelate tool"
 msgid "Pixelate"
-msgstr ""
+msgstr "پىكسېللاشتۇر"
 
 #: src/Gui/AnnotationsToolBarContents.qml:195
 #, kde-format
@@ -673,75 +703,77 @@ msgstr "ۋاز كەچ"
 #, kde-format
 msgid "Cancel (%1 second)"
 msgid_plural "Cancel (%1 seconds)"
-msgstr[0] ""
+msgstr[0] "ۋاز كەچ (%1 سېكۇنت)"
 
 #: src/Gui/CaptureOptions.qml:17
 #, kde-format
 msgid "Take a new screenshot"
-msgstr ""
+msgstr "يېڭى ئېكران كۆرۈنۈشى تۇت"
 
 #: src/Gui/CaptureOptions.qml:39
 #, kde-format
 msgctxt "@title:group"
 msgid "Screenshot Settings"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈش تەڭشىكى"
 
 #: src/Gui/CaptureOverlay.qml:156
 #, kde-format
 msgctxt "@info basic crop tool explanation"
 msgid "Click and drag to make a selection."
-msgstr ""
+msgstr "دائىرە تاللاشتا چېكىپ سۆرىلىدۇ."
 
 #: src/Gui/CaptureSettingsColumn.qml:16
 #, kde-format
 msgid "Include mouse pointer"
-msgstr ""
+msgstr "چاشقىنەك نىشانلىغۇچ بار"
 
 #: src/Gui/CaptureSettingsColumn.qml:17
 #, kde-format
 msgid "Show the mouse cursor in the screenshot image."
-msgstr ""
+msgstr "ئېكران كۆرۈنۈش سۈرىتىدە چاشقىنەك نۇر بەلگىسىنى كۆرسىتىدۇ."
 
 #: src/Gui/CaptureSettingsColumn.qml:25
 #, kde-format
 msgid "Include window titlebar and borders"
-msgstr ""
+msgstr "كۆزنەك ماۋزۇ بالداق ۋە گىرۋەك بار"
 
 #: src/Gui/CaptureSettingsColumn.qml:26
 #, kde-format
 msgid ""
 "Show the window title bar and border when taking a screenshot of a window."
 msgstr ""
+"كۆزنەكنىڭ ئېكران كۆرۈنۈشىنى تۇتقاندا كۆزنەك ماۋزۇ بالداق ۋە گىرۋەكنى "
+"كۆرسىتىدۇ."
 
 #: src/Gui/CaptureSettingsColumn.qml:34
 #, kde-format
 msgid "Include window shadow"
-msgstr ""
+msgstr "كۆزنەك سايىسى بار"
 
 #: src/Gui/CaptureSettingsColumn.qml:35
 #, kde-format
 msgid "Show the window shadow when taking a screenshot of a window."
-msgstr ""
+msgstr "كۆزنەكنىڭ ئېكران كۆرۈنۈشىنى تۇتقاندا كۆزنەك سايىسىنى كۆرسىتىدۇ."
 
 #: src/Gui/CaptureSettingsColumn.qml:44
 #, kde-format
 msgid "Quit after manual Save or Copy"
-msgstr ""
+msgstr "قولدا ساقلىغان ياكى كۆچۈرگەندىن كېيىن چېكىنىدۇ"
 
 #: src/Gui/CaptureSettingsColumn.qml:45
 #, kde-format
 msgid "Quit Spectacle after manually saving or copying the image."
-msgstr ""
+msgstr "سۈرەتنى قولدا ساقلىغان ياكى كۆچۈرگەندىن كېيىن Spectacle دىن چېكىنىدۇ."
 
 #: src/Gui/CaptureSettingsColumn.qml:54
 #, kde-format
 msgid "Capture on click"
-msgstr ""
+msgstr "چېكىلسە سۈرەت تۇتىدۇ"
 
 #: src/Gui/CaptureSettingsColumn.qml:56
 #, kde-format
 msgid "Wait for a mouse click before capturing the screenshot image."
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشىدىن سۈرەت تۇتۇشتىن ئىلگىرى چاشقىنەك چېكىلىشىنى كۈتىدۇ."
 
 #: src/Gui/CaptureSettingsColumn.qml:66
 #, kde-format
@@ -764,14 +796,14 @@ msgstr "ئورنىنى كۆچۈر"
 #, kde-format
 msgctxt "0 second delay"
 msgid "No Delay"
-msgstr ""
+msgstr "كېچىكتۈرۈلمەيدۇ"
 
 #: src/Gui/DelaySpinBox.qml:24
 #, kde-format
 msgctxt "Integer number of seconds"
 msgid "%2 second"
 msgid_plural "%2 seconds"
-msgstr[0] ""
+msgstr[0] "%2 سېكۇنت"
 
 #: src/Gui/DelaySpinBox.qml:26
 #, kde-format
@@ -782,7 +814,7 @@ msgstr "%1 سېكۇنت"
 #: src/Gui/DialogPage.qml:53
 #, kde-format
 msgid "Configure Spectacle…"
-msgstr ""
+msgstr "Spectacle نى سەپلە…"
 
 #: src/Gui/DialogPage.qml:61
 #, kde-format
@@ -793,7 +825,7 @@ msgstr "ياردەم"
 #, kde-format
 msgctxt "@title:group"
 msgid "Take a Screenshot:"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى تۇت:"
 
 #: src/Gui/DialogPage.qml:95 src/Gui/DialogPage.qml:136
 #, kde-format
@@ -805,7 +837,7 @@ msgstr "تاللانما"
 #, kde-format
 msgctxt "@title:group"
 msgid "Make a Recording:"
-msgstr ""
+msgstr "سىن خاتىرىلەش:"
 
 #: src/Gui/DialogPage.qml:162
 #, kde-format
@@ -817,13 +849,13 @@ msgstr "ئېكران كۆرۈنۈشى"
 #, kde-format
 msgctxt "@title:tab"
 msgid "Recording"
-msgstr ""
+msgstr "خاتىرىلەۋاتىدۇ"
 
 #: src/Gui/DialogPage.qml:171 src/Gui/RecordingModeMenuButton.qml:19
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This feature is not supported on the current platform"
-msgstr ""
+msgstr "نۆۋەتتىكى سۇپىدا بۇ ئىقتىدارنى قوللىمايدۇ"
 
 #: src/Gui/EditAction.qml:11
 #, kde-format
@@ -840,13 +872,13 @@ msgstr "چىقار"
 #: src/Gui/ExportMenu.cpp:47
 #, kde-format
 msgid "Open Default Screenshots Folder"
-msgstr ""
+msgstr "كۆڭۈلدىكى ئېكران كۆرۈنۈشى قىسقۇچىنى ئاچ"
 
 #: src/Gui/ExportMenu.cpp:133
 #, kde-format
 msgctxt "@action:button open screenshot in other application"
 msgid "Other Application…"
-msgstr ""
+msgstr "باشقا پىروگرامما…"
 
 #: src/Gui/ExportMenu.cpp:165
 #, kde-format
@@ -857,27 +889,28 @@ msgstr "ھەمبەھىر"
 #, kde-format
 msgctxt "@action:menu"
 msgid "Extract Text by Language"
-msgstr ""
+msgstr "تېكىستنى تىل بويىچە ئاجرات"
 
 #: src/Gui/ExportMenu.cpp:294
 #, kde-format
 msgid "OCR engine is not available."
-msgstr ""
+msgstr "ئوپتىكىلىق ھەرپ تونۇش موتورىنى ئىشلەتكىلى بولمايدۇ."
 
 #: src/Gui/ExportMenu.cpp:302
 #, kde-format
 msgid "OCR is not available. Please install Tesseract OCR."
 msgstr ""
+"ئوپتىكىلىق ھەرپ تونۇشنى ئىشلەتكىلى بولمايدۇ. Tesseract OCR نى ئورنىتىڭ."
 
 #: src/Gui/ExportMenu.cpp:303
 #, kde-format
 msgid "OCR engine is initializing…"
-msgstr ""
+msgstr "ئوپتىكىلىق ھەرپ تونۇش موتورىنى دەسلەپلەشتۈرۈۋاتىدۇ…"
 
 #: src/Gui/ExportMenu.cpp:313
 #, kde-format
 msgid "No OCR language data available."
-msgstr ""
+msgstr "ھېچقانداق ئوپتىكىلىق ھەرپ تونۇش تىل سانلىق مەلۇماتى يوق."
 
 #: src/Gui/ExportMenuButton.qml:13
 #, kde-format
@@ -924,31 +957,31 @@ msgstr "يېڭى ئېكران كۆرۈنۈشى"
 #, kde-format
 msgctxt "@action"
 msgid "Extract Text"
-msgstr ""
+msgstr "تېكىستنى ئاجرات"
 
 #: src/Gui/OptionsMenu.cpp:38
 #, kde-format
 msgctxt "@title:menu"
 msgid "Screenshot Settings"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈش تەڭشىكى"
 
 #: src/Gui/OptionsMenu.cpp:40
 #, kde-format
 msgctxt "@option:check for screenshots"
 msgid "Include mouse pointer"
-msgstr ""
+msgstr "چاشقىنەك نىشانلىغۇچ بار"
 
 #: src/Gui/OptionsMenu.cpp:41
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the mouse cursor in the screenshot image"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈش سۈرىتىدە چاشقىنەك نۇر بەلگىسىنى كۆرسىتىدۇ"
 
 #: src/Gui/OptionsMenu.cpp:49
 #, kde-format
 msgctxt "@option:check"
 msgid "Include window titlebar and borders"
-msgstr ""
+msgstr "كۆزنەك ماۋزۇ بالداق ۋە گىرۋەك بار"
 
 #: src/Gui/OptionsMenu.cpp:50
 #, kde-format
@@ -957,36 +990,37 @@ msgid ""
 "Show the window title bar, the minimize/maximize/close buttons, and the "
 "window border"
 msgstr ""
+"كۆزنەك ماۋزۇ بالداق، كىچىكلەت/چوڭايت/ياپ توپچە ۋە كۆزنەك گىرۋىكىنى كۆرسىتىدۇ"
 
 #: src/Gui/OptionsMenu.cpp:58
 #, kde-format
 msgctxt "@option:check"
 msgid "Include window shadow"
-msgstr ""
+msgstr "كۆزنەك سايىسى بار"
 
 #: src/Gui/OptionsMenu.cpp:59
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the window shadow"
-msgstr ""
+msgstr "كۆزنەك سايىسىنى كۆرسەت"
 
 #: src/Gui/OptionsMenu.cpp:67
 #, kde-format
 msgctxt "@option:check"
 msgid "Quit after manual Save or Copy"
-msgstr ""
+msgstr "قولدا ساقلىغان ياكى كۆچۈرگەندىن كېيىن چېكىنىدۇ"
 
 #: src/Gui/OptionsMenu.cpp:68
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Quit Spectacle after manually saving or copying the image"
-msgstr ""
+msgstr "سۈرەتنى قولدا ساقلىغان ياكى كۆچۈرگەندىن كېيىن Spectacle دىن چېكىنىدۇ"
 
 #: src/Gui/OptionsMenu.cpp:80
 #, kde-format
 msgctxt "@option:check"
 msgid "Capture On Click"
-msgstr ""
+msgstr "چېكىلسە سۈرەت تۇتىدۇ"
 
 #: src/Gui/OptionsMenu.cpp:95
 #, kde-format
@@ -998,31 +1032,31 @@ msgstr "كېچىكىش:"
 #, kde-format
 msgctxt "@item 0 delay special value"
 msgid "No Delay"
-msgstr ""
+msgstr "كېچىكتۈرۈلمەيدۇ"
 
 #: src/Gui/OptionsMenu.cpp:119
 #, kde-format
 msgctxt "@title:menu"
 msgid "Recording Settings"
-msgstr ""
+msgstr "خاتىرىلەش تەڭشىكى"
 
 #: src/Gui/OptionsMenu.cpp:121
 #, kde-format
 msgctxt "@option:check for recordings"
 msgid "Include mouse pointer"
-msgstr ""
+msgstr "چاشقىنەك نىشانلىغۇچ بار"
 
 #: src/Gui/OptionsMenu.cpp:122
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the mouse cursor in the recording"
-msgstr ""
+msgstr "خاتىرىلىگەندە چاشقىنەك نۇر بەلگىسىنى كۆرسىتىدۇ"
 
 #: src/Gui/OptionsMenu.cpp:130
 #, kde-format
 msgctxt "@option:check for recordings"
 msgid "Record system audio"
-msgstr ""
+msgstr "سىستېما ئاۋازىنى خاتىرىلەيدۇ"
 
 #: src/Gui/OptionsMenu.cpp:131
 #, kde-format
@@ -1030,18 +1064,19 @@ msgctxt "@info:tooltip"
 msgid ""
 "Include the audio that is currently playing on the system in the recording"
 msgstr ""
+"خاتىرىلەۋاتقاندا سىستېمىدا نۆۋەتتە ياڭراۋاتقان ئاۋازنى ئۆز ئىچىگە ئالىدۇ"
 
 #: src/Gui/OptionsMenu.cpp:139
 #, kde-format
 msgctxt "@option:check for recordings"
 msgid "Record microphone"
-msgstr ""
+msgstr "مىكروفوندىن خاتىرىلەيدۇ"
 
 #: src/Gui/OptionsMenu.cpp:140
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include audio from the default microphone in the recording"
-msgstr ""
+msgstr "خاتىرىلەۋاتقاندا كۆڭۈلدىكى مىكروفوننىڭ ئاۋازنى ئۆز ئىچىگە ئالىدۇ"
 
 #: src/Gui/OptionsMenuButton.qml:10
 #, kde-format
@@ -1059,31 +1094,31 @@ msgstr "خاتىرە"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Recording Modes"
-msgstr ""
+msgstr "خاتىرىلەش ھالىتى"
 
 #: src/Gui/RecordingModeMenuButton.qml:13
 #, kde-format
 msgctxt "@action select new recording mode"
 msgid "New Recording"
-msgstr ""
+msgstr "يېڭى خاتىرە"
 
 #: src/Gui/RecordingSettingsColumn.qml:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Include mouse pointer"
-msgstr ""
+msgstr "چاشقىنەك نىشانلىغۇچ بار"
 
 #: src/Gui/RecordingSettingsColumn.qml:23
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the mouse cursor in the screen recording."
-msgstr ""
+msgstr "ئېكران خاتىرىلىگەندە چاشقىنەك نۇر بەلگىسىنى كۆرسىتىدۇ."
 
 #: src/Gui/RecordingSettingsColumn.qml:32
 #, kde-format
 msgctxt "@option:check"
 msgid "Record system audio"
-msgstr ""
+msgstr "سىستېما ئاۋازىنى خاتىرىلەيدۇ"
 
 #: src/Gui/RecordingSettingsColumn.qml:33
 #, kde-format
@@ -1091,24 +1126,25 @@ msgctxt "@info:tooltip"
 msgid ""
 "Include the audio that is currently playing on the system in the recording."
 msgstr ""
+"خاتىرىلەۋاتقاندا سىستېمىدا نۆۋەتتە ياڭراۋاتقان ئاۋازنى ئۆز ئىچىگە ئالىدۇ."
 
 #: src/Gui/RecordingSettingsColumn.qml:45
 #, kde-format
 msgctxt "@option:check"
 msgid "Record microphone"
-msgstr ""
+msgstr "مىكروفوندىن خاتىرىلەيدۇ"
 
 #: src/Gui/RecordingSettingsColumn.qml:46
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include audio from the default microphone in the recording."
-msgstr ""
+msgstr "خاتىرىلەۋاتقاندا كۆڭۈلدىكى مىكروفوننىڭ ئاۋازنى ئۆز ئىچىگە ئالىدۇ."
 
 #: src/Gui/RecordingSettingsColumn.qml:57
 #, kde-format
 msgctxt "@info"
 msgid "The selected video format does not support audio."
-msgstr ""
+msgstr "تاللانغان سىن پىچىمى ئاۋازنى قوللىمايدۇ."
 
 #: src/Gui/RecordingView.qml:90
 #, kde-format
@@ -1117,6 +1153,8 @@ msgid ""
 "Recording:\n"
 "%1"
 msgstr ""
+"خاتىرىلەۋاتىدۇ:\n"
+"%1"
 
 #: src/Gui/RecordingView.qml:129
 #, kde-format
@@ -1131,12 +1169,12 @@ msgstr "ياڭرات"
 #: src/Gui/RecordOptions.qml:23
 #, kde-format
 msgid "Recording Settings"
-msgstr ""
+msgstr "خاتىرىلەش تەڭشىكى"
 
 #: src/Gui/RecordOptions.qml:37
 #, kde-format
 msgid "Finish recording"
-msgstr ""
+msgstr "خاتىرىلەشنى تاماملا"
 
 #: src/Gui/SaveAction.qml:13
 #, kde-format
@@ -1148,13 +1186,13 @@ msgstr "ساقلا"
 #, kde-format
 msgctxt "@action"
 msgid "Save As…"
-msgstr ""
+msgstr "باشقا ئاتتا ساقلا…"
 
 #: src/Gui/ScreenshotModeMenu.cpp:17
 #, kde-format
 msgctxt "@title:menu"
 msgid "Screenshot Modes"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈش ھالىتى"
 
 #: src/Gui/ScreenshotModeMenuButton.qml:11
 #, kde-format
@@ -1170,102 +1208,105 @@ msgid ""
 "Double click the selection to accept and crop.\n"
 "Right click to clear the selection."
 msgstr ""
+"يەككە چېكىپ سۆرەلسە دائىرە تاللىنىدۇ.\n"
+"قوش چېكىلسە دائىرە تاللىنىپ قىرقىيدۇ.\n"
+"ئوڭ چېكىلسە تاللىغاننى تازىلايدۇ."
 
 #. i18n: ectx: property (text), widget (QLabel, launchActionSpectacleLabel)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:17
 #, kde-format
 msgid "When launching Spectacle:"
-msgstr ""
+msgstr "Spectacle قوزغىتىلغاندا:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_launchAction)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:25
 #, kde-format
 msgid "Take rectangular screenshot"
-msgstr ""
+msgstr "تىك تۆتبۇلۇڭلۇق ئېكران كۆرۈنۈشى تۇت"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_launchAction)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:30
 #, kde-format
 msgid "Take full screen screenshot"
-msgstr ""
+msgstr "پۈتۈن ئېكران كۆرۈنۈشى تۇت"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_launchAction)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:35
 #, kde-format
 msgid "Use last-used capture mode"
-msgstr ""
+msgstr "ئاخىرقى قېتىملىق ئېكران تۇتۇش ھالىتىنى ئىشلەت"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_launchAction)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:40
 #, kde-format
 msgid "Do not take a screenshot automatically"
-msgstr ""
+msgstr "ئۆزلۈكىدىن ئېكران كۆرۈنۈشى تۇتما"
 
 #. i18n: ectx: property (text), widget (QLabel, afterScreenshotLabel)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:64
 #, kde-format
 msgid "After taking a screenshot:"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى تۇتقاندىن كېيىن:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_autoSaveImage)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:71
 #, kde-format
 msgid "Save file to default folder"
-msgstr ""
+msgstr "ھۆججەتنى كۆڭۈلدىكى قىسقۇچقا ساقلا"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_clipboardGroup)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:82
 #, kde-format
 msgid "Do not copy anything"
-msgstr ""
+msgstr "ھېچنېمە كۆچۈرمە"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_clipboardGroup)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:87
 #, kde-format
 msgid "Copy image to clipboard"
-msgstr ""
+msgstr "سۈرەتنى چاپلاش تاختىسىغا كۆچۈر"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_clipboardGroup)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:92
 #, kde-format
 msgid "Copy file location to clipboard"
-msgstr ""
+msgstr "سۈرەت ئورنىنى چاپلاش تاختىسىغا كۆچۈر"
 
 #. i18n: ectx: property (text), widget (KTitleWidget, runningTitle)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:116
 #, kde-format
 msgid "While Spectacle is running"
-msgstr ""
+msgstr "Spectacle ئىجرا قىلىنىۋاتقاندا"
 
 #. i18n: ectx: property (text), widget (QLabel, printKeyActionLabel)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:123
 #, kde-format
 msgid "Press screenshot key to:"
-msgstr ""
+msgstr "PrintScreen كۇنۇپكىسى بېسىلغاندا:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_printKeyRunningAction)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:131
 #, kde-format
 msgid "Take a new Screenshot"
-msgstr ""
+msgstr "يېڭى ئېكران كۆرۈنۈشى تۇت"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_printKeyRunningAction)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:136
 #, kde-format
 msgid "Open a new Spectacle window"
-msgstr ""
+msgstr "يېڭى Spectacle كۆزنىكى ئاچ"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_printKeyRunningAction)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:141
 #, kde-format
 msgid "Return focus to Spectacle"
-msgstr ""
+msgstr "فوكۇسنى Spectacle غا قايتۇر"
 
 #. i18n: ectx: property (text), widget (KTitleWidget, regionTitle)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:165
 #, kde-format
 msgid "Rectangular Region Selection"
-msgstr ""
+msgstr "تىك تۆت بۇلۇڭ دائىرە تاللا"
 
 #. i18n: ectx: property (text), widget (QLabel, generalLabel)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:172
@@ -1277,19 +1318,19 @@ msgstr "ئادەتتىكى:"
 #: src/Gui/SettingsDialog/GeneralOptions.ui:179
 #, kde-format
 msgid "Use light background"
-msgstr ""
+msgstr "يورۇق تەگلىك ئىشلەت"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_useReleaseToCapture)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:186
 #, kde-format
 msgid "Accept on click-and-release"
-msgstr ""
+msgstr "چېكىپ قويۇپ بەرگەندە قوللان"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:193
 #, kde-format
 msgid "Show magnifier:"
-msgstr ""
+msgstr "چوڭايتقۇچنى كۆرسەت:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_showMagnifier)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_rememberSelectionRect)
@@ -1311,37 +1352,37 @@ msgstr "ھەمىشە"
 #: src/Gui/SettingsDialog/GeneralOptions.ui:211
 #, kde-format
 msgid "While holding Shift"
-msgstr ""
+msgstr "Shift نى بېسىپ تۇرغاندا"
 
 #. i18n: ectx: property (text), widget (QLabel, rememberLabel)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:219
 #, kde-format
 msgid "Remember selected area:"
-msgstr ""
+msgstr "تاللانغان دائىرىنى ئەستە تۇت:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_rememberSelectionRect)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:237
 #, kde-format
 msgid "Until Spectacle is closed"
-msgstr ""
+msgstr "Spectacle يېپىلغىچە"
 
 #. i18n: ectx: property (text), widget (KTitleWidget, ocrTitle)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:261
 #, kde-format
 msgid "Text Recognition (OCR)"
-msgstr ""
+msgstr "تېكىست تونۇش (OCR)"
 
 #. i18n: ectx: property (text), widget (QLabel, ocrLanguageLabel)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:268
 #, kde-format
 msgid "Languages for OCR:"
-msgstr ""
+msgstr "OCR تىلى:"
 
 #. i18n: ectx: property (text), widget (QLabel, closeAfterOcrLabel)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:306
 #, kde-format
 msgid "Text extraction:"
-msgstr ""
+msgstr "تېكىست ئاجرىتىش:"
 
 #. i18n: ectx: label, entry (closeAfterOcr), group (General)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_closeAfterOcr)
@@ -1349,7 +1390,7 @@ msgstr ""
 #: src/Gui/SettingsDialog/spectacle.kcfg:38
 #, kde-format
 msgid "Close after extraction (skips auto-save)"
-msgstr ""
+msgstr "ئاجراتقاندىن كېيىن ياپ (ئۆزلۈكىدىن ساقلاشتىن ئاتلا)"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, closeAfterOcrInfo)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:334
@@ -1358,12 +1399,14 @@ msgid ""
 "Spectacle will close after text extraction and automatic saving will be "
 "skipped."
 msgstr ""
+"Spectacle تېكىستنى ئاجراتقاندىن كېيىن تاقىلىپ ۋە ئۆزلۈكىدىن ساقلاشتىن "
+"ئاتلايدۇ."
 
 #. i18n: ectx: property (text), widget (QLabel, ocrUnavailableLabel)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:395
 #, kde-format
 msgid "OCR functionality is not available"
-msgstr ""
+msgstr "ئوپتىكىلىق ھەرپ تونۇش ئىقتىدارىنى ئىشلەتكىلى بولمايدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, ocrInfoIcon)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:413
@@ -1373,6 +1416,10 @@ msgid ""
 "• tesseract\n"
 "• tesseract language data (e.g., tesseract-ocr-eng for English)"
 msgstr ""
+"زۆرۈر بوغچىنى ئورنىتىڭ:\n"
+"• tesseract\n"
+"tesseract تىل سانلىق مەلۇماتى (مەسىلەن، ئىنگلىز تىلى سانلىق مەلۇماتى "
+"tesseract-ocr-eng)"
 
 #. i18n: ectx: property (text), widget (QLabel, saveLocationLabel)
 #: src/Gui/SettingsDialog/ImageSaveOptions.ui:9
@@ -1384,13 +1431,13 @@ msgstr "ساقلاش ئورنى:"
 #: src/Gui/SettingsDialog/ImageSaveOptions.ui:26
 #, kde-format
 msgid "Compression Quality:"
-msgstr ""
+msgstr "قىسىش سۈپىتى:"
 
 #. i18n: ectx: property (text), widget (QLabel, imageCompressionQualityHelpLable)
 #: src/Gui/SettingsDialog/ImageSaveOptions.ui:53
 #, kde-format
 msgid "For lossy image formats like JPEG"
-msgstr ""
+msgstr "JPEG دەك خورىغان سۈرەت پىچىمى"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, qualitySpinner)
 #: src/Gui/SettingsDialog/ImageSaveOptions.ui:62
@@ -1418,7 +1465,7 @@ msgstr "ئالدىن كۆزەت:"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<filename>%1</filename>"
-msgstr ""
+msgstr "<filename>%1</filename>"
 
 #: src/Gui/SettingsDialog/SaveOptionsUtils.h:72
 #, kde-format
@@ -1426,11 +1473,13 @@ msgid ""
 "You can use the following placeholders in the filename, which will be "
 "replaced with actual text when the file is saved:"
 msgstr ""
+"ھۆججەت ئاتىدا تۆۋەندىكى ئورۇن بەلگىسىنى ئىشلەتكىلى بولىدۇ، ئۇ ھۆججەت "
+"ساقلانغاندا ئەمەلىي تېكىست بىلەن ئالماشتۇرۇلىدۇ:"
 
 #: src/Gui/SettingsDialog/SaveOptionsUtils.h:87
 #, kde-format
 msgid "To save to a sub-folder"
-msgstr ""
+msgstr "تارماق قىسقۇچقا ساقلىنىدۇ"
 
 #: src/Gui/SettingsDialog/SaveOptionsUtils.h:90
 #, kde-format
@@ -1442,7 +1491,7 @@ msgstr "ئازراق كۆرسەت"
 #, kde-format
 msgctxt "show more filename placeholder templates"
 msgid "Show More"
-msgstr ""
+msgstr "كۆپرەك كۆرسەت"
 
 #: src/Gui/SettingsDialog/SettingsDialog.cpp:37
 #, kde-format
@@ -1454,13 +1503,13 @@ msgstr "ئادەتتىكى"
 #, kde-format
 msgctxt "Settings category"
 msgid "Image Saving"
-msgstr ""
+msgstr "سۈرەت ساقلاش"
 
 #: src/Gui/SettingsDialog/SettingsDialog.cpp:39
 #, kde-format
 msgctxt "Settings category"
 msgid "Video Saving"
-msgstr ""
+msgstr "سىن ساقلاش"
 
 #: src/Gui/SettingsDialog/SettingsDialog.cpp:40
 #, kde-format
@@ -1477,20 +1526,20 @@ msgstr "تېزلەتمە"
 #: src/Gui/SettingsDialog/spectacle.kcfg:15
 #, kde-format
 msgid "What to do when Spectacle is launched"
-msgstr ""
+msgstr "Spectacle قوزغالغاندا نېمە ئىش قىلىدۇ"
 
 #. i18n: ectx: label, entry (printKeyRunningAction), group (General)
 #: src/Gui/SettingsDialog/spectacle.kcfg:25
 #, kde-format
 msgid ""
 "What should happen if print key is pressed when Spectacle is already running"
-msgstr ""
+msgstr "Spectacle قوزغالغاندا، print كۇنۇپكىسىنى باسقاندىكى مەشغۇلات"
 
 #. i18n: ectx: label, entry (autoSaveImage), group (General)
 #: src/Gui/SettingsDialog/spectacle.kcfg:34
 #, kde-format
 msgid "Save screenshot automatically after it is taken"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشىنى تۇتقاندىن كېيىن ئۆزلۈكىدىن ساقلايدۇ"
 
 #. i18n: ectx: label, entry (clipboardGroup), group (General)
 #. i18n: ectx: label, entry (showMagnifier), group (General)
@@ -1499,12 +1548,14 @@ msgstr ""
 #, kde-format
 msgid "Clipboard action which should be executed after the screenshot is taken"
 msgstr ""
+"ئېكران كۆرۈنۈشىنى تۇتقاندىن كېيىنكى چاپلاش تاختىسىنىڭ ئىجرا قىلىدىغان "
+"مەشغۇلاتى"
 
 #. i18n: ectx: label, entry (useLightMaskColor), group (General)
 #: src/Gui/SettingsDialog/spectacle.kcfg:51
 #, kde-format
 msgid "Whether to use a light color mask in the region selection dialog"
-msgstr ""
+msgstr "دائىرە تاللاش سۆزلەشكۈدە سۇس رەڭلىك نىقاب ئىشلىتەمدۇ يوق"
 
 #. i18n: ectx: label, entry (useReleaseToCapture), group (General)
 #: src/Gui/SettingsDialog/spectacle.kcfg:64
@@ -1513,72 +1564,74 @@ msgid ""
 "Whether the screenshot should be captured after selecting the region and "
 "releasing the mouse"
 msgstr ""
+"چاشقىنەكتە  دائىرە تاللاپ ۋە توپچىنى قويۇپ بەرگەندىن كېيىن ئېكران كۆرۈنۈشى "
+"تۇتامدۇ يوق"
 
 #. i18n: ectx: label, entry (rememberSelectionRect), group (General)
 #: src/Gui/SettingsDialog/spectacle.kcfg:68
 #, kde-format
 msgid "Remember the last rectangular region"
-msgstr ""
+msgstr "ئاخىرقى تىك تۆت بۇلۇڭ دائىرىنى ئەستە تۇت"
 
 #. i18n: ectx: label, entry (ocrLanguages), group (General)
 #: src/Gui/SettingsDialog/spectacle.kcfg:77
 #, kde-format
 msgid "Default languages for OCR text recognition"
-msgstr ""
+msgstr "ئوپتىكىلىق ھەرپ تونۇشتا تېكىستكە ئىشلىتىدىغان كۆڭۈلدىكى تىل"
 
 #. i18n: ectx: label, entry (selectionRect), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:83
 #, kde-format
 msgid "The last used region the user selected"
-msgstr ""
+msgstr "ئىشلەتكۈچى تاللىغان ئاخىرقى قېتىم ئىشلەتكەن دائىرە"
 
 #. i18n: ectx: label, entry (captureOnClick), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:87
 #, kde-format
 msgid "Take screenshot on click"
-msgstr ""
+msgstr "چېكىلسە ئېكران كۆرۈنۈشى تۇت"
 
 #. i18n: ectx: label, entry (includePointer), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:91
 #, kde-format
 msgid "Whether the mouse cursor is included in the screenshot"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى تۇتقاندا چاشقىنەك نۇر بەلگىسىنى ئۆز ئىچىگە ئالامدۇ يوق"
 
 #. i18n: ectx: label, entry (videoIncludePointer), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:95
 #, kde-format
 msgid "Whether the mouse cursor is included in the video"
-msgstr ""
+msgstr "سىندا چاشقىنەك نۇر بەلگىسىنى ئۆز ئىچىگە ئالامدۇ يوق"
 
 #. i18n: ectx: label, entry (videoRecordSystemAudio), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:99
 #, kde-format
 msgid "Whether system audio is included in the recording"
-msgstr ""
+msgstr "خاتىرىلىگەندە سىستېما ئاۋازىنى ئۆز ئىچىگە ئالامدۇ يوق"
 
 #. i18n: ectx: label, entry (videoRecordMicrophone), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:103
 #, kde-format
 msgid "Whether microphone audio is included in the recording"
-msgstr ""
+msgstr "خاتىرىلىگەندە مىكروفون ئاۋازىنى ئۆز ئىچىگە ئالامدۇ يوق"
 
 #. i18n: ectx: label, entry (includeDecorations), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:107
 #, kde-format
 msgid "Whether the window decorations are included in the screenshot"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى تۇتقاندا كۆزنەك بېزىكىنى ئۆز ئىچىگە ئالامدۇ يوق"
 
 #. i18n: ectx: label, entry (includeShadow), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:111
 #, kde-format
 msgid "Whether the window shadow is included in the screenshot"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى تۇتقاندا كۆزنەك سايىسىنى ئۆز ئىچىگە ئالامدۇ يوق"
 
 #. i18n: ectx: label, entry (quitAfterSaveCopyExport), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:115
 #, kde-format
 msgid "Quit after saving or copying an image"
-msgstr ""
+msgstr "سۈرەتنى ساقلىغان ياكى كۆچۈرگەندىن كېيىن چېكىن"
 
 #. i18n: ectx: label, entry (captureDelay), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:119
@@ -1592,25 +1645,25 @@ msgstr "كېچىكتۈر"
 #: src/Gui/SettingsDialog/spectacle.kcfg:176
 #, kde-format
 msgid "Default filename"
-msgstr ""
+msgstr "كۆڭۈلدىكى ھۆججەت ئاتى"
 
 #. i18n: ectx: label, entry (imageCompressionQuality), group (ImageSave)
 #: src/Gui/SettingsDialog/spectacle.kcfg:147
 #, kde-format
 msgid "Compression quality for lossy file formats"
-msgstr ""
+msgstr "خورىغان ھۆججەت پىچىمىنىڭ قىسىش سۈپىتى"
 
 #. i18n: ectx: label, entry (preferredImageFormat), group (ImageSave)
 #: src/Gui/SettingsDialog/spectacle.kcfg:155
 #, kde-format
 msgid "Default save image format"
-msgstr ""
+msgstr "كۆڭۈلدىكى سۈرەت ساقلاش پىچىمى"
 
 #. i18n: ectx: label, entry (imageFilenameTemplate), group (ImageSave)
 #: src/Gui/SettingsDialog/spectacle.kcfg:159
 #, kde-format
 msgid "The filename template used when saving screenshots"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشىنى ساقلاشقا ئىشلىتىدىغان ھۆججەت ئاتى قېلىپى"
 
 #. i18n: ectx: label, entry (lastImageSaveLocation), group (ImageSave)
 #. i18n: ectx: label, entry (lastVideoSaveLocation), group (VideoSave)
@@ -1618,7 +1671,7 @@ msgstr ""
 #: src/Gui/SettingsDialog/spectacle.kcfg:205
 #, kde-format
 msgid "The path of the file saved last"
-msgstr ""
+msgstr "ئاخىرقى قېتىم ھۆججەت ساقلىغان يول"
 
 #. i18n: ectx: label, entry (lastImageSaveAsLocation), group (ImageSave)
 #. i18n: ectx: label, entry (lastVideoSaveAsLocation), group (VideoSave)
@@ -1626,61 +1679,61 @@ msgstr ""
 #: src/Gui/SettingsDialog/spectacle.kcfg:209
 #, kde-format
 msgid "Last path used for \"save as\" action"
-msgstr ""
+msgstr "«باشقا ئاتتا ساقلا» مەشغۇلاتى ئاخىرقى قېتىم ئىشلەتكەن يول"
 
 #. i18n: ectx: label, entry (preferredVideoFormat), group (VideoSave)
 #: src/Gui/SettingsDialog/spectacle.kcfg:193
 #, kde-format
 msgid "Default video format"
-msgstr ""
+msgstr "كۆڭۈلدىكى سىن پىچىمى"
 
 #. i18n: ectx: label, entry (videoFilenameTemplate), group (VideoSave)
 #: src/Gui/SettingsDialog/spectacle.kcfg:198
 #, kde-format
 msgid "The filename template used when saving screencasts"
-msgstr ""
+msgstr "ئېكران سىنىنى ساقلىغاندا ئىشلىتىدىغان ھۆججەت ئاتى قېلىپى"
 
 #. i18n: ectx: property (text), widget (QLabel, saveLocationLabel)
 #: src/Gui/SettingsDialog/VideoSaveOptions.ui:9
 #, kde-format
 msgid "Save &Location:"
-msgstr ""
+msgstr "ساقلاش ئورنى(&L):"
 
 #: src/Gui/ShortcutsTextBox.qml:13
 #, kde-format
 msgid "Take Screenshot:"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى تۇت:"
 
 #: src/Gui/ShortcutsTextBox.qml:15
 #, kde-format
 msgid "Create new selection rectangle:"
-msgstr ""
+msgstr "يېڭى تىك تۆت بۇلۇڭ تاللانمىسى قۇر:"
 
 #: src/Gui/ShortcutsTextBox.qml:20
 #, kde-format
 msgid "Move selection rectangle:"
-msgstr ""
+msgstr "تىك تۆت بۇلۇڭ تاللانمىسىنى يۆتكە:"
 
 #: src/Gui/ShortcutsTextBox.qml:23
 #, kde-format
 msgid "Resize selection rectangle:"
-msgstr ""
+msgstr "تىك تۆت بۇلۇڭ تاللانما چوڭلۇقىنى ئۆزگەرت:"
 
 #: src/Gui/ShortcutsTextBox.qml:26
 #, kde-format
 msgid "Reset selection:"
-msgstr ""
+msgstr "تاللانمىنى ئەسلىگە قايتۇر:"
 
 #: src/Gui/ShortcutsTextBox.qml:28
 #, kde-format
 msgid "Cancel:"
-msgstr ""
+msgstr "ۋاز كەچ:"
 
 #: src/Gui/ShortcutsTextBox.qml:33
 #, kde-format
 msgctxt "Mouse action"
 msgid "Release left-click"
-msgstr ""
+msgstr "سول چېكىشنى قويۇپ بەرگەندە"
 
 #: src/Gui/ShortcutsTextBox.qml:33
 #, kde-format
@@ -1698,49 +1751,49 @@ msgstr "كىرىش"
 #, kde-format
 msgctxt "Mouse action"
 msgid "Drag outside selection rectangle"
-msgstr ""
+msgstr "تىك تۆت بۇلۇڭ تاللانما سىرتىدا سۆرەش"
 
 #: src/Gui/ShortcutsTextBox.qml:37
 #, kde-format
 msgctxt "Keyboard action"
 msgid "+ Shift: Magnifier"
-msgstr ""
+msgstr "+ Shift: چوڭايتقۇچ"
 
 #: src/Gui/ShortcutsTextBox.qml:40
 #, kde-format
 msgctxt "Mouse action"
 msgid "Drag inside selection rectangle"
-msgstr ""
+msgstr "تىك تۆت بۇلۇڭ تاللانما ئىچىدە سۆرەش"
 
 #: src/Gui/ShortcutsTextBox.qml:41
 #, kde-format
 msgctxt "Keyboard action"
 msgid "Arrow keys"
-msgstr ""
+msgstr "يا ئوق كۇنۇپكا"
 
 #: src/Gui/ShortcutsTextBox.qml:42
 #, kde-format
 msgctxt "Keyboard action"
 msgid "+ Shift: Move in 1 pixel steps"
-msgstr ""
+msgstr "+ Shift: 1 پىكسېل بىرلىكىدە يۆتكە"
 
 #: src/Gui/ShortcutsTextBox.qml:43
 #, kde-format
 msgctxt "Mouse action"
 msgid "Drag handles"
-msgstr ""
+msgstr "سۆرەش تۇتقۇچى"
 
 #: src/Gui/ShortcutsTextBox.qml:44
 #, kde-format
 msgctxt "Keyboard action"
 msgid "Arrow keys + Alt"
-msgstr ""
+msgstr "يا ئوق كۇنۇپكىسى + Alt"
 
 #: src/Gui/ShortcutsTextBox.qml:45
 #, kde-format
 msgctxt "Keyboard action"
 msgid "+ Shift: Resize in 1 pixel steps"
-msgstr ""
+msgstr "+ Shift: 1 پىكسېل بىرلىكىدە چوڭلۇقىنى تەڭشە"
 
 #: src/Gui/ShortcutsTextBox.qml:46
 #, kde-format
@@ -1758,7 +1811,7 @@ msgstr "Escape"
 #, kde-format
 msgctxt "Size, width×height"
 msgid "%1×%2"
-msgstr ""
+msgstr "%1×%2"
 
 #: src/Gui/SmartSpinBox.cpp:30
 #, kde-format
@@ -1784,21 +1837,19 @@ msgstr[0] "%1 سېكۇنت"
 #, kde-format
 msgctxt "@title:window Unsaved Screenshot"
 msgid "Unsaved"
-msgstr ""
+msgstr "ساقلانمىغان"
 
 #: src/Gui/SpectacleWindow.cpp:262 src/Gui/SpectacleWindow.cpp:285
 #, kde-format
 msgctxt "@info"
 msgid "Saving image…"
-msgstr ""
+msgstr "سۈرەتنى ساقلاۋاتىدۇ…"
 
 #: src/Gui/SpectacleWindow.cpp:304
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Copy to Clipboard"
+#, kde-format
 msgctxt "@info"
 msgid "Copying image to the clipboard…"
-msgstr "چاپلاش تاختىسىغا كۆچۈر"
+msgstr "سۈرەتنى چاپلاش تاختىسىغا كۆچۈرۈۋاتىدۇ…"
 
 #: src/Gui/UndoRedoGroup.qml:31
 #, kde-format
@@ -1818,13 +1869,13 @@ msgstr "نىسبەت:"
 #: src/Gui/ViewerPage.qml:202
 #, kde-format
 msgid "Image Zoom"
-msgstr "سۈرەت كېڭەيت تارايت"
+msgstr "سۈرەت نىسبىتى"
 
 #: src/Gui/ViewerWindow.cpp:53
 #, kde-format
 msgctxt "@info, %1 is the error message"
 msgid "There was a problem sharing the image: %1"
-msgstr ""
+msgstr "سۈرەتنى ھەمبەھىرلەشتە مەسىلە كۆرۈلگەن: %1"
 
 #: src/Main.cpp:44
 #, kde-format
@@ -1834,12 +1885,12 @@ msgstr "Spectacle"
 #: src/Main.cpp:46
 #, kde-format
 msgid "KDE Screenshot Utility"
-msgstr ""
+msgstr "KDE ئېكران كۆرۈنۈشى تۇتۇش قورالى"
 
 #: src/Main.cpp:48
 #, kde-format
 msgid "© 2015 Boudhayan Gupta"
-msgstr ""
+msgstr "© 2015 Boudhayan Gupta"
 
 #: src/Main.cpp:52
 #, kde-format
@@ -1860,51 +1911,55 @@ msgid ""
 "seem to be available. Use Spectacle on KDE Plasma, or use a different "
 "screenshot tool."
 msgstr ""
+"Wayland مۇھىتىدا، Spectacle پىروگراممىسى KDE Plasma نىڭ KWin بىرىكتۈرگۈچىنى "
+"چاقىرىپ ئىشلىتىشى زۆرۈر، ئەمما ئۇنى ئىشلەتكىلى بولمايدىغاندەك تۇرىدۇ. "
+"Spectacle نى KDE Plasma دا ئىشلىتىڭ ياكى باشقا ئېكران كۆرۈنۈشى تۇتۇش "
+"قورالىنى ئىشلىتىڭ."
 
 #: src/OcrManager.cpp:97
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Orientation and Script Detection"
-msgstr ""
+msgstr "يۆنىلىش ۋە قوليازما بايقاش"
 
 #: src/OcrManager.cpp:347
 #, kde-format
 msgid "Math/Equation Detection"
-msgstr ""
+msgstr "ماتېماتىكا/تەڭلىمە بايقاش"
 
 #: src/OcrManager.cpp:350
 #, kde-format
 msgid "Orientation and Script Detection"
-msgstr ""
+msgstr "يۆنىلىش ۋە قوليازما بايقاش"
 
 #: src/Platforms/ImagePlatformKWin.cpp:128
 #, kde-format
 msgctxt "@info, %1 is the width"
 msgid "Bad width for KWin screenshot: %1"
-msgstr ""
+msgstr "KWin ئېكران كۆرۈنۈش كەڭلىكى خاتا: %1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:133
 #, kde-format
 msgctxt "@info, %1 is the height"
 msgid "Bad height for KWin screenshot: %1"
-msgstr ""
+msgstr "KWin ئېكران كۆرۈنۈش ئېگىزلىكى خاتا: %1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:138
 #, kde-format
 msgctxt "@info, %1 is the stride"
 msgid "Bad stride for KWin screenshot: %1"
-msgstr ""
+msgstr "KWin ئېكران كۆرۈنۈش قەدەم ئارىلىقى خاتا: %1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:145
 #, kde-format
 msgctxt "@info, %1 is a file format like 'png', 'jpg'"
 msgid "Bad format for KWin screenshot: %1"
-msgstr ""
+msgstr "KWin ئېكران كۆرۈنۈش پىچىمى خاتا: %1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:150
 #, kde-format
 msgid "mmap() failed: %1"
-msgstr ""
+msgstr "mmap() مەغلۇپ بولدى: %1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:257
 #, kde-format
@@ -1913,6 +1968,8 @@ msgid ""
 "KWin screenshot request failed:\n"
 "%1"
 msgstr ""
+"KWin ئېكران كۆرۈنۈش تۇتۇش ئىلتىماس مەغلۇپ بولدى:\n"
+"%1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:259
 #, kde-format
@@ -1921,30 +1978,32 @@ msgid ""
 "Potentially relevant information:\n"
 "%1"
 msgstr ""
+"مۇمكىن بولغان مۇناسىۋەتلىك ئۇچۇر:\n"
+"%1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:269
 #, kde-format
 msgctxt "@info"
 msgid "Unsupported KWin screenshot type metadata: %1"
-msgstr ""
+msgstr "قوللىمايدىغان KWin ئېكران كۆرۈنۈش تۇتۇش تۈرى تەپسىلىي ئۇچۇرى: %1"
 
 #: src/Platforms/PlatformLoader.cpp:99
 #, kde-format
 msgctxt "@info"
 msgid "Screen recording is not available on X11."
-msgstr ""
+msgstr "X11 مۇھىتىدا ئېكران سىن خاتىرىلەشنى ئىشلەتكىلى بولمايدۇ."
 
 #: src/Platforms/VideoPlatformWayland.cpp:165
 #, kde-format
 msgctxt "@info"
 msgid "KWin Screencasting is not available."
-msgstr ""
+msgstr "KWin ئېكراندىن سىن تۇتۇشنى ئىشلەتكىلى بولمايدۇ."
 
 #: src/Platforms/VideoPlatformWayland.cpp:179
 #, kde-format
 msgctxt "@info:shell"
 msgid "Failed to record: File URL is not a local file"
-msgstr ""
+msgstr "خاتىرىلىيەلمىدى: ھۆججەت تور ئادرېسى يەرلىك ھۆججەت ئەمەس"
 
 #: src/Platforms/VideoPlatformWayland.cpp:279
 #, kde-format
@@ -1953,6 +2012,8 @@ msgid ""
 "The stream closed because the target screen changed in a way that disrupted "
 "the recording."
 msgstr ""
+"سىن ئېقىنى يېپىلدى چۈنكى نىشان ئېكراندىكى ئۆزگىرىش سىن خاتىرىلەشكە دەخلى "
+"قىلدى."
 
 #: src/Platforms/VideoPlatformWayland.cpp:283
 #, kde-format
@@ -1961,6 +2022,8 @@ msgid ""
 "The stream closed because the target window changed in a way that disrupted "
 "the recording."
 msgstr ""
+"سىن ئېقىنى يېپىلدى چۈنكى نىشان كۆزنەكتىكى ئۆزگىرىش سىن خاتىرىلەشكە دەخلى "
+"قىلدى."
 
 #: src/Platforms/VideoPlatformWayland.cpp:287
 #, kde-format
@@ -1969,66 +2032,70 @@ msgid ""
 "The stream closed because a screen containing the target region changed in a "
 "way that disrupted the recording."
 msgstr ""
+"سىن ئېقىنى يېپىلدى چۈنكى ئېكران ئۆز ئىچىگە ئالغان نىشان دائىرىدىكى ئۆزگىرىش "
+"سىن خاتىرىلەشكە دەخلى قىلدى."
 
 #: src/Platforms/VideoPlatformWayland.cpp:303
 #, kde-format
 msgctxt "@info:shell, %1 is the temporary URL"
 msgid "Failed to record: Temporary file URL is not a local file (%1)"
-msgstr ""
+msgstr "خاتىرىلىيەلمىدى: ۋاقىتلىق ھۆججەت تور ئادرېسى يەرلىك ھۆججەت ئەمەس(%1)"
 
 #: src/Platforms/VideoPlatformWayland.cpp:314
 #, kde-format
 msgctxt "@info:shell, %1 is the output file URL"
 msgid "Failed to record: Output file URL is not a local file (%1)"
 msgstr ""
+"خاتىرىلىيەلمىدى: چىقىرىدىغان ھۆججەت تور ئادرېسى يەرلىك ھۆججەت ئەمەس(%1)"
 
 #: src/Platforms/VideoPlatformWayland.cpp:381
 #, kde-format
 msgctxt "@info:shell, %1 is a directory path"
 msgid "Failed to record: Unable to create folder (%1)"
-msgstr ""
+msgstr "خاتىرىلىيەلمىدى: قىسقۇچنى قۇرغىلى بولمىدى (%1)"
 
 #: src/Platforms/VideoPlatformWayland.cpp:409
 #, kde-format
 msgctxt "@info:shell"
 msgid "Screen recording canceled"
-msgstr ""
+msgstr "ئېكران خاتىرىلەش بىكار قىلىندى"
 
 #: src/Platforms/VideoPlatformWayland.cpp:411
 #, kde-format
 msgctxt "@info:shell"
 msgid "Window recording canceled"
-msgstr ""
+msgstr "كۆزنەك خاتىرىلەش بىكار قىلىندى"
 
 #: src/Platforms/VideoPlatformWayland.cpp:417
 #, kde-format
 msgctxt "@info:shell, %1 is an error message"
 msgid "Failed to select screen: %1"
-msgstr ""
+msgstr "ئېكراننى تاللىيالمىدى: %1"
 
 #: src/Platforms/VideoPlatformWayland.cpp:419
 #, kde-format
 msgctxt "@info:shell, %1 is an error message"
 msgid "Failed to select window: %1"
-msgstr ""
+msgstr "كۆزنەكنى تاللىيالمىدى: %1"
 
 #: src/Platforms/VideoPlatformWayland.cpp:447
 #, kde-format
 msgctxt "@info:shell"
 msgid "Failed to select screen: No screen contained the mouse cursor position"
 msgstr ""
+"ئېكراننى تاللىيالمىدى: چاشقىنەك نۇر بەلگىسىنىڭ ئورنىدا ھېچقانداق ئېكران يوق"
 
 #: src/Platforms/VideoPlatformWayland.cpp:454
 #, kde-format
 msgctxt "@info:shell"
 msgid "Failed to select window: No window found"
-msgstr ""
+msgstr "كۆزنەكنى تاللىيالمىدى: ھېچقانداق كۆزنەكنى تاپالمىدى"
 
 #: src/RecordingModeModel.cpp:105
 #, kde-format
 msgctxt "@item recording mode"
 msgid "Rectangular Region"
-msgstr "چاسا دائىرە"
+msgstr "تىك تۆت بۇلۇڭ دائىرە"
 
 #: src/RecordingModeModel.cpp:107
 #, kde-format
@@ -2046,43 +2113,43 @@ msgstr "تولۇق ئېكران"
 #, kde-format
 msgctxt "@action global shortcut"
 msgid "Launch Spectacle"
-msgstr ""
+msgstr "Spectacle نى قوزغات"
 
 #: src/ShortcutActions.cpp:44
 #, kde-format
 msgctxt "@action global shortcut"
 msgid "Capture Entire Desktop"
-msgstr "پۈتكۈل ئۈستەلئۈستىدىن كۆرۈنۈش تۇتىدۇ"
+msgstr "پۈتكۈل ئۈستەلئۈستىدىن كۆرۈنۈش تۇت"
 
 #: src/ShortcutActions.cpp:50
 #, kde-format
 msgctxt "@action global shortcut"
 msgid "Capture Current Monitor"
-msgstr "نۆۋەتتىكى كۆزەتكۈچتىن كۆرۈنۈش تۇتىدۇ"
+msgstr "نۆۋەتتىكى كۆزەتكۈچتىن كۆرۈنۈش تۇت"
 
 #: src/ShortcutActions.cpp:56
 #, kde-format
 msgctxt "@action global shortcut"
 msgid "Capture Active Window"
-msgstr "ئاكتىپ كۆزنەكتىن كۆرۈنۈش تۇتىدۇ"
+msgstr "ئاكتىپ كۆزنەكتىن كۆرۈنۈش تۇت"
 
 #: src/ShortcutActions.cpp:62
 #, kde-format
 msgctxt "@action global shortcut"
 msgid "Capture Rectangular Region"
-msgstr "چاسا دائىرىدىن كۆرۈنۈش تۇتىدۇ"
+msgstr "چاسا دائىرىدىن كۆرۈنۈش تۇت"
 
 #: src/ShortcutActions.cpp:69
 #, kde-format
 msgctxt "@action global shortcut"
 msgid "Capture Selected Window"
-msgstr ""
+msgstr "تاللانغان كۆزنەكنى تۇت"
 
 #: src/ShortcutActions.cpp:69
 #, kde-format
 msgctxt "@action global shortcut"
 msgid "Capture Window Under Cursor"
-msgstr "نۇر بەلگىسىنىڭ ئاستىدىكى كۆزنەكتىن كۆرۈنۈش تۇتىدۇ"
+msgstr "نۇر بەلگىسىنىڭ ئاستىدىكى كۆزنەكتىن كۆرۈنۈش تۇت"
 
 #: src/ShortcutActions.cpp:76
 #, kde-format
@@ -2106,43 +2173,45 @@ msgstr "دائىرىدىن سىن خاتىرىلەشنى باشلا/توختات
 #, kde-format
 msgctxt "@action global shortcut"
 msgid "Launch Spectacle without capturing"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى تۇتماستىن Spectacle نى قوزغات"
 
 #: src/SpectacleCore.cpp:278
 #, kde-format
 msgctxt "@info"
 msgid "An error occurred while taking a screenshot."
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى تۇتۇۋاتقاندا خاتالىق كۆرۈلدى."
 
 #: src/SpectacleCore.cpp:307
 #, kde-format
 msgctxt "@info:tooltip title for recording tray icon"
 msgid "Spectacle is Recording with Sound"
-msgstr ""
+msgstr "Spectacle ئاۋازلىق سىن خاتىرىلەۋاتىدۇ"
 
 #: src/SpectacleCore.cpp:308
 #, kde-format
 msgctxt "@info:tooltip title for recording tray icon"
 msgid "Spectacle is Recording"
-msgstr ""
+msgstr "Spectacle سىن خاتىرىلەۋاتىدۇ"
 
 #: src/SpectacleCore.cpp:313
 #, kde-format
 msgctxt "recording notification title"
 msgid "Spectacle is Recording with Sound"
-msgstr ""
+msgstr "Spectacle ئاۋازلىق سىن خاتىرىلەۋاتىدۇ"
 
 #: src/SpectacleCore.cpp:314
 #, kde-format
 msgctxt "recording notification title"
 msgid "Spectacle is Recording"
-msgstr ""
+msgstr "Spectacle سىن خاتىرىلەۋاتىدۇ"
 
 #: src/SpectacleCore.cpp:340
 #, kde-format
 msgctxt "recording notification message without shortcut"
 msgid "To finish the recording, click the pulsing red System Tray icon."
 msgstr ""
+"خاتىرىلەشنى تاماملاشتا، سىستېما قونداقتىكى چاقناۋاتقان قىزىل سىنبەلگە "
+"چېكىلىدۇ."
 
 #: src/SpectacleCore.cpp:341
 #, kde-kuit-format
@@ -2151,12 +2220,14 @@ msgid ""
 "To finish the recording, click the pulsing red System Tray icon or press "
 "<shortcut>%1</shortcut>."
 msgstr ""
+"خاتىرىلەشنى تاماملاشتا، سىستېما قونداقتىكى چاقناۋاتقان قىزىل سىنبەلگە "
+"چېكىلىدۇ ياكى <shortcut>%1</shortcut> بېسىلىدۇ."
 
 #: src/SpectacleCore.cpp:357
 #, kde-format
 msgctxt "missing webp support notification title"
 msgid "WebP support is missing."
-msgstr ""
+msgstr "WebP قوللاش كەم."
 
 #: src/SpectacleCore.cpp:358
 #, kde-format
@@ -2165,24 +2236,27 @@ msgid ""
 "Please install Qt Image Formats to get animated system tray icons for "
 "Spectacle, and then report this packaging issue to your distributor."
 msgstr ""
+"Spectacle نىڭ جانلاندۇرۇم سىستېما سىنبەلگىسىگە ئېرىشىش ئۈچۈن Qt سۈرەت پىچىمى "
+"(Qt Image Formats) بوغچىسىنى ئورنىتىپ ئاندىن بوغچىلاش مەسىلىسىنى سىستېما "
+"تارقاتقۇچىغا دوكلات قىلىڭ."
 
 #: src/SpectacleCore.cpp:394
 #, kde-format
 msgctxt "recording notification title"
 msgid "Spectacle is Finishing the Recording"
-msgstr ""
+msgstr "Spectacle سىن خاتىرىلەشنى تاماملاۋاتىدۇ"
 
 #: src/SpectacleCore.cpp:395
 #, kde-format
 msgctxt "recording notification message"
 msgid "Please wait"
-msgstr ""
+msgstr "سەل كۈتۈڭ"
 
 #: src/SpectacleCore.cpp:397
 #, kde-format
 msgctxt "@info:tooltip title for rendering tray icon"
 msgid "Spectacle is Finishing the Recording"
-msgstr ""
+msgstr "Spectacle سىن خاتىرىلەشنى تاماملاۋاتىدۇ"
 
 #: src/SpectacleCore.cpp:399
 #, kde-format
@@ -2191,6 +2265,8 @@ msgid ""
 "Time recorded: %1\n"
 "Click to stop rendering early (this will lose data)"
 msgstr ""
+"خاتىرىلىگەن ۋاقتى: %1\n"
+"بالدۇر توختىتىش ئۈچۈن چېكىلىدۇ (بۇ مەشغۇلاتتا سانلىق مەلۇمات يوقىلىدۇ)"
 
 #: src/SpectacleCore.cpp:424
 #, kde-format
@@ -2199,12 +2275,14 @@ msgid ""
 "Time recorded: %1\n"
 "Click to finish recording"
 msgstr ""
+"خاتىرىلىگەن ۋاقتى: %1\n"
+"خاتىرىلەشنى توختىتىشتا چېكىلىدۇ"
 
 #: src/SpectacleCore.cpp:452
 #, kde-format
 msgctxt "@info"
 msgid "An error occurred while attempting to record the screen."
-msgstr ""
+msgstr "ئېكراندىن سىن خاتىرىلەشنى سىناۋاتقاندا خاتالىق كۆرۈلدى."
 
 #: src/SpectacleCore.cpp:501
 #, kde-kuit-format
@@ -2213,6 +2291,8 @@ msgid ""
 "The screenshot was copied to the clipboard and saved as <link url=\"%1\">%2</"
 "link>"
 msgstr ""
+"ئېكران كۆرۈنۈشى چاپلاش تاختىسىغا كۆچۈرۈلدى ۋە <link url=\"%1\">%2</link> غا "
+"ساقلاندى"
 
 #: src/SpectacleCore.cpp:505
 #, kde-kuit-format
@@ -2221,18 +2301,20 @@ msgid ""
 "The screenshot has been saved as <link url=\"%1\">%2</link> and its location "
 "has been copied to clipboard"
 msgstr ""
+"ئېكران كۆرۈنۈشى <link url=\"%1\">%2</link> غا ساقلاندى ۋە ئۇنىڭ ئورنى چاپلاش "
+"تاختىسىغا كۆچۈرۈلدى"
 
 #: src/SpectacleCore.cpp:510
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The screenshot was saved as <link url=\"%1\">%2</link>"
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى <link url=\"%1\">%2</link> غا ساقلانغان"
 
 #: src/SpectacleCore.cpp:514
 #, kde-format
 msgctxt "@info"
 msgid "The screenshot has been copied to the clipboard."
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى چاپلاش تاختىسىغا كۆچۈرۈلدى."
 
 #: src/SpectacleCore.cpp:546
 #, kde-kuit-format
@@ -2241,18 +2323,20 @@ msgid ""
 "The video has been saved as <link url=\"%1\">%2</link> and its location has "
 "been copied to clipboard"
 msgstr ""
+"سىن <link url=\"%1\">%2</link> غا ساقلاندى ۋە ئۇنىڭ ئورنى چاپلاش تاختىسىغا "
+"كۆچۈرۈلدى"
 
 #: src/SpectacleCore.cpp:551
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The video was saved as <link url=\"%1\">%2</link>"
-msgstr ""
+msgstr "سىن <link url=\"%1\">%2</link> غا ساقلانغان"
 
 #: src/SpectacleCore.cpp:555
 #, kde-format
 msgctxt "@info"
 msgid "The video location has been copied to the clipboard."
-msgstr ""
+msgstr "سىن ئورنى چاپلاش تاختىسىغا كۆچۈرۈلدى."
 
 #. i18nc because it doesn't work with the link replacement logic.
 #. Also see https://invent.kde.org/graphics/spectacle/-/merge_requests/432#note_1111125
@@ -2261,31 +2345,31 @@ msgstr ""
 #, kde-format
 msgctxt "@info"
 msgid "Code found: %1"
-msgstr ""
+msgstr "كود تېپىلدى: %1"
 
 #: src/SpectacleCore.cpp:579
 #, kde-format
 msgctxt "@info"
 msgid "Found QR code with binary content."
-msgstr ""
+msgstr "ئىككىلىك مەزمۇن بار QR كودى تېپىلدى."
 
 #: src/SpectacleCore.cpp:587
 #, kde-format
 msgctxt "@info"
 msgid "Text extraction failed"
-msgstr ""
+msgstr "تېكىستنى ئاجرىتالمىدى"
 
 #: src/SpectacleCore.cpp:592
 #, kde-format
 msgctxt "@info"
 msgid "No text found in the image"
-msgstr ""
+msgstr "سۈرەتتە تېكىست تېپىلمىدى"
 
 #: src/SpectacleCore.cpp:596
 #, kde-format
 msgctxt "@info"
 msgid "Text extraction completed"
-msgstr ""
+msgstr "تېكىست ئاجرىتىش تاماملاندى"
 
 #: src/SpectacleCore.cpp:604
 #, kde-format
@@ -2303,37 +2387,37 @@ msgstr "%1 ۋە %2"
 #, kde-kuit-format
 msgctxt "@info:notification"
 msgid "Text copied to clipboard.<nl/>Languages used: %1"
-msgstr ""
+msgstr "تېكىست كېسىپ چاپلاش تاختىسىغا كۆچۈرۈلدى.<nl/>ئىشلەتكەن تىل: %1"
 
 #: src/SpectacleCore.cpp:633
 #, kde-format
 msgctxt "@action:button"
 msgid "Open in Text Editor"
-msgstr ""
+msgstr "تېكىست تەھرىرلىگۈچتە ئاچ"
 
 #: src/SpectacleCore.cpp:776
 #, kde-format
 msgctxt "@info"
 msgid "Please select a region before extracting text"
-msgstr ""
+msgstr "تېكىست ئاجرىتىدىغان دائىرىنى تاللاڭ"
 
 #: src/SpectacleCore.cpp:798
 #, kde-format
 msgctxt "@info"
 msgid "OCR is not available."
-msgstr ""
+msgstr "ئوپتىكىلىق ھەرپ تونۇش (OCR) نى ئىشلەتكىلى بولمايدۇ."
 
 #: src/SpectacleCore.cpp:804
 #, kde-format
 msgctxt "@info"
 msgid "No screenshot available."
-msgstr ""
+msgstr "ئىشلىتىلىشچان ئېكران كۆرۈنۈشى يوق."
 
 #: src/SpectacleCore.cpp:808
 #, kde-format
 msgctxt "@info"
 msgid "Extracting text from image..."
-msgstr ""
+msgstr "سۈرەتتىن تېكىست ئاجرىتىۋاتىدۇ…"
 
 #: src/SpectacleCore.cpp:1058
 #, kde-format
@@ -2341,12 +2425,14 @@ msgctxt "@info:shell"
 msgid ""
 "--scaled is only allowed together with -f/--fullscreen and will be ignored"
 msgstr ""
+"--scaled پەقەت -f/--fullscreen بىلەن بىللە ئىشلىتىلىدۇ، ئۇنىڭغا پەرۋا "
+"قىلمايدۇ"
 
 #: src/SpectacleCore.cpp:1073
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1 is not a valid mode for --record"
-msgstr ""
+msgstr "%1 بولسا --record ئۆزگەرگۈچىنىڭ ئىناۋەتلىك ھالىتى ئەمەس"
 
 #: src/SpectacleCore.cpp:1309
 #, kde-format
@@ -2355,23 +2441,25 @@ msgid ""
 "A screenshot was saved as '%1' to '%2' and the file path of the screenshot "
 "has been saved to your clipboard."
 msgstr ""
+"ئېكران كۆرۈنۈشى «%1» ئاتتا «%2» غا ساقلاندى، ئېكران كۆرۈنۈشىنىڭ ھۆججەت يولى "
+"چاپلاش تاختىسىغا كۆچۈرۈلدى."
 
 #: src/SpectacleCore.cpp:1313
 #, kde-format
 msgctxt "%1 is the filename"
 msgid "A screenshot was saved as '%1' to your Pictures folder."
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى «%1»  سۈپىتىدە رەسىم قىسقۇچىڭىزغا ساقلاندى."
 
 #: src/SpectacleCore.cpp:1316
 #, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A screenshot was saved as '%1' to '%2'."
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى «%1»  سۈپىتىدە «%2» غا ساقلاندى."
 
 #: src/SpectacleCore.cpp:1320
 #, kde-format
 msgid "A screenshot was saved to your clipboard."
-msgstr ""
+msgstr "ئېكران كۆرۈنۈشى چاپلاش تاختىڭىزغا ساقلاندى."
 
 #: src/SpectacleCore.cpp:1325
 #, kde-format
@@ -2380,18 +2468,20 @@ msgid ""
 "A recording was saved as '%1' to '%2' and the file path of the recording has "
 "been saved to your clipboard."
 msgstr ""
+"سىن خاتىرىسى «%1» سۈپىتىدە «%2» غا ساقلاندى، سىن خاتىرىنىڭ ھۆججەت يولى "
+"چاپلاش تاختىسىغا ساقلاندى."
 
 #: src/SpectacleCore.cpp:1327
 #, kde-format
 msgctxt "%1 is the filename"
 msgid "A recording was saved as '%1' to your Videos folder."
-msgstr ""
+msgstr "سىن خاتىرىسى «%1»  سۈپىتىدە سىن قىسقۇچىڭىزغا ساقلاندى."
 
 #: src/SpectacleCore.cpp:1329
 #, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A recording was saved as '%1' to '%2'."
-msgstr ""
+msgstr "سىن خاتىرىسى «%1» سۈپىتىدە «%2» غا ساقلاندى."
 
 #: src/SpectacleCore.cpp:1341
 #, kde-format
@@ -2408,25 +2498,25 @@ msgstr "ئىزاھ"
 #, kde-format
 msgctxt "@item:inlistbox Container/encoder"
 msgid "WebM/VP9"
-msgstr ""
+msgstr "WebM/VP9"
 
 #: src/VideoFormatModel.cpp:38
 #, kde-format
 msgctxt "@item:inlistbox Container/encoder"
 msgid "MP4/H.264"
-msgstr ""
+msgstr "MP4/H.264"
 
 #: src/VideoFormatModel.cpp:45
 #, kde-format
 msgctxt "@item:inlistbox Container/encoder"
 msgid "Animated WebP (better than GIF)"
-msgstr ""
+msgstr "جانلاندۇرۇم WebP (GIF دىن ياخشى)"
 
 #: src/VideoFormatModel.cpp:52
 #, kde-format
 msgctxt "@item:inlistbox Container/encoder"
 msgid "GIF (compatible, but inefficient)"
-msgstr ""
+msgstr "GIF (ماسلىشىشچان ئەمما ئۈنۈمى تۆۋەن)"
 
 #~ msgctxt "@info"
 #~ msgid ""
