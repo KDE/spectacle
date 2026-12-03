@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: spectacle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2026-06-24 10:55+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -922,19 +922,19 @@ msgctxt "@action"
 msgid "Help"
 msgstr "Hjálp"
 
-#: src/Gui/InlineMessageList.qml:153
+#: src/Gui/InlineMessageList.qml:147
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Containing Folder"
 msgstr "Opna umlykjandi möppu"
 
-#: src/Gui/InlineMessageList.qml:163
+#: src/Gui/InlineMessageList.qml:157
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy to Clipboard"
 msgstr "Afrita á klippispjald"
 
-#: src/Gui/InlineMessageList.qml:173
+#: src/Gui/InlineMessageList.qml:167
 #, kde-format
 msgctxt "@action:button close inline notification"
 msgid "Close"
@@ -1824,7 +1824,7 @@ msgctxt "Decimal number of seconds"
 msgid " seconds"
 msgstr " sekúndur"
 
-#: src/Gui/SpectacleWindow.cpp:201
+#: src/Gui/SpectacleWindow.cpp:205
 #, kde-format
 msgctxt "@title:window"
 msgid "%1 second"
@@ -1832,19 +1832,19 @@ msgid_plural "%1 seconds"
 msgstr[0] "sekúnda"
 msgstr[1] "%1 sekúndur"
 
-#: src/Gui/SpectacleWindow.cpp:204
+#: src/Gui/SpectacleWindow.cpp:208
 #, kde-format
 msgctxt "@title:window Unsaved Screenshot"
 msgid "Unsaved"
 msgstr "Óvistað"
 
-#: src/Gui/SpectacleWindow.cpp:262 src/Gui/SpectacleWindow.cpp:285
+#: src/Gui/SpectacleWindow.cpp:266 src/Gui/SpectacleWindow.cpp:278
 #, kde-format
 msgctxt "@info"
 msgid "Saving image…"
 msgstr ""
 
-#: src/Gui/SpectacleWindow.cpp:304
+#: src/Gui/SpectacleWindow.cpp:286
 #, fuzzy, kde-format
 #| msgid "Copy image to clipboard"
 msgctxt "@info"
@@ -1871,7 +1871,7 @@ msgstr "Aðdráttur:"
 msgid "Image Zoom"
 msgstr "Aðdráttur mynda"
 
-#: src/Gui/ViewerWindow.cpp:53
+#: src/Gui/ViewerWindow.cpp:57
 #, kde-format
 msgctxt "@info, %1 is the error message"
 msgid "There was a problem sharing the image: %1"
@@ -2174,13 +2174,13 @@ msgctxt "@action global shortcut"
 msgid "Launch Spectacle without capturing"
 msgstr "Ræsa Spectacle án þess að taka mynd"
 
-#: src/SpectacleCore.cpp:278
+#: src/SpectacleCore.cpp:282
 #, kde-format
 msgctxt "@info"
 msgid "An error occurred while taking a screenshot."
 msgstr "Villa kom upp við að taka skjámynd."
 
-#: src/SpectacleCore.cpp:307
+#: src/SpectacleCore.cpp:311
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip title for recording tray icon"
 #| msgid "Spectacle is Recording"
@@ -2188,13 +2188,13 @@ msgctxt "@info:tooltip title for recording tray icon"
 msgid "Spectacle is Recording with Sound"
 msgstr "Spectacle er að taka upp"
 
-#: src/SpectacleCore.cpp:308
+#: src/SpectacleCore.cpp:312
 #, kde-format
 msgctxt "@info:tooltip title for recording tray icon"
 msgid "Spectacle is Recording"
 msgstr "Spectacle er að taka upp"
 
-#: src/SpectacleCore.cpp:313
+#: src/SpectacleCore.cpp:317
 #, fuzzy, kde-format
 #| msgctxt "recording notification title"
 #| msgid "Spectacle is Recording"
@@ -2202,13 +2202,13 @@ msgctxt "recording notification title"
 msgid "Spectacle is Recording with Sound"
 msgstr "Spectacle er að taka upp"
 
-#: src/SpectacleCore.cpp:314
+#: src/SpectacleCore.cpp:318
 #, kde-format
 msgctxt "recording notification title"
 msgid "Spectacle is Recording"
 msgstr "Spectacle er að taka upp"
 
-#: src/SpectacleCore.cpp:340
+#: src/SpectacleCore.cpp:344
 #, kde-format
 msgctxt "recording notification message without shortcut"
 msgid "To finish the recording, click the pulsing red System Tray icon."
@@ -2216,7 +2216,7 @@ msgstr ""
 "Til að ljúka upptökunni skaltu smella á rauðu blikkandi táknmyndina í "
 "kerfisbakkanum."
 
-#: src/SpectacleCore.cpp:341
+#: src/SpectacleCore.cpp:345
 #, kde-kuit-format
 msgctxt "recording notification message with shortcut"
 msgid ""
@@ -2226,13 +2226,13 @@ msgstr ""
 "Til að ljúka upptökunni skaltu smella á rauðu blikkandi táknmyndina í "
 "kerfisbakkanum eða ýta á <shortcut>%1</shortcut>."
 
-#: src/SpectacleCore.cpp:357
+#: src/SpectacleCore.cpp:361
 #, kde-format
 msgctxt "missing webp support notification title"
 msgid "WebP support is missing."
 msgstr "WebP-stuðningur ekki til staðar."
 
-#: src/SpectacleCore.cpp:358
+#: src/SpectacleCore.cpp:362
 #, kde-format
 msgctxt "missing webp support notification message"
 msgid ""
@@ -2242,25 +2242,25 @@ msgstr ""
 "Settu upp Qt Image Formats til að fá kerfisbakkatákn með hreyfiáhrifum fyrir "
 "Spectacle og tilkynntu svo þetta vandamál til dreifingaraðila þíns."
 
-#: src/SpectacleCore.cpp:394
+#: src/SpectacleCore.cpp:398
 #, kde-format
 msgctxt "recording notification title"
 msgid "Spectacle is Finishing the Recording"
 msgstr "Spectacle er að ljúka upptökunni"
 
-#: src/SpectacleCore.cpp:395
+#: src/SpectacleCore.cpp:399
 #, kde-format
 msgctxt "recording notification message"
 msgid "Please wait"
 msgstr "Bíddu aðeins"
 
-#: src/SpectacleCore.cpp:397
+#: src/SpectacleCore.cpp:401
 #, kde-format
 msgctxt "@info:tooltip title for rendering tray icon"
 msgid "Spectacle is Finishing the Recording"
 msgstr "Spectacle er að ljúka upptökunni"
 
-#: src/SpectacleCore.cpp:399
+#: src/SpectacleCore.cpp:403
 #, kde-format
 msgctxt "@info:tooltip subtitle for rendering tray icon"
 msgid ""
@@ -2270,7 +2270,7 @@ msgstr ""
 "Tími upptöku: %1\n"
 "Smelltu til að ljúka upptöku snemma (sem þýðir tap gagna)"
 
-#: src/SpectacleCore.cpp:424
+#: src/SpectacleCore.cpp:428
 #, kde-format
 msgctxt "@info:tooltip subtitle for recording tray icon"
 msgid ""
@@ -2280,13 +2280,13 @@ msgstr ""
 "Tími upptöku: %1\n"
 "Smelltu til að ljúka upptöku"
 
-#: src/SpectacleCore.cpp:452
+#: src/SpectacleCore.cpp:456
 #, kde-format
 msgctxt "@info"
 msgid "An error occurred while attempting to record the screen."
 msgstr "Villa kom upp þegar reynt var að taka upp skjáinn."
 
-#: src/SpectacleCore.cpp:501
+#: src/SpectacleCore.cpp:505
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2296,7 +2296,7 @@ msgstr ""
 "Skjámyndin var afrituð á klippispjaldið og vistuð sem <link url=\"%1\">%2</"
 "link>"
 
-#: src/SpectacleCore.cpp:505
+#: src/SpectacleCore.cpp:509
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2306,19 +2306,19 @@ msgstr ""
 "Skjámyndin var vistuð sem <link url=\"%1\">%2</link> og staðsetning hennar "
 "hefur verið vistuð á klippispjaldið"
 
-#: src/SpectacleCore.cpp:510
+#: src/SpectacleCore.cpp:514
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The screenshot was saved as <link url=\"%1\">%2</link>"
 msgstr "Skjámyndin var vistuð sem <link url=\"%1\">%2</link>"
 
-#: src/SpectacleCore.cpp:514
+#: src/SpectacleCore.cpp:518
 #, kde-format
 msgctxt "@info"
 msgid "The screenshot has been copied to the clipboard."
 msgstr "Skjámyndin var afrituð á klippispjaldið."
 
-#: src/SpectacleCore.cpp:546
+#: src/SpectacleCore.cpp:550
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2328,13 +2328,13 @@ msgstr ""
 "Myndskeiðið var vistað sem <link url=\"%1\">%2</link> og staðsetning þess "
 "hefur verið vistuð á klippispjaldið"
 
-#: src/SpectacleCore.cpp:551
+#: src/SpectacleCore.cpp:555
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The video was saved as <link url=\"%1\">%2</link>"
 msgstr "Myndskeiðið var vistað sem <link url=\"%1\">%2</link>"
 
-#: src/SpectacleCore.cpp:555
+#: src/SpectacleCore.cpp:559
 #, kde-format
 msgctxt "@info"
 msgid "The video location has been copied to the clipboard."
@@ -2343,85 +2343,79 @@ msgstr "Staðsetning myndskeiðsins var afritað á klippispjaldið."
 #. i18nc because it doesn't work with the link replacement logic.
 #. Also see https://invent.kde.org/graphics/spectacle/-/merge_requests/432#note_1111125
 #.
-#: src/SpectacleCore.cpp:575
+#: src/SpectacleCore.cpp:579
 #, kde-format
 msgctxt "@info"
 msgid "Code found: %1"
 msgstr "Kóði fannst: %1"
 
-#: src/SpectacleCore.cpp:579
+#: src/SpectacleCore.cpp:583
 #, kde-format
 msgctxt "@info"
 msgid "Found QR code with binary content."
 msgstr "Fann QR-kóða með tvíundarkerfisefni."
 
-#: src/SpectacleCore.cpp:587
+#: src/SpectacleCore.cpp:591
 #, kde-format
 msgctxt "@info"
 msgid "Text extraction failed"
 msgstr "Útdráttur texta mistókst"
 
-#: src/SpectacleCore.cpp:592
+#: src/SpectacleCore.cpp:596
 #, kde-format
 msgctxt "@info"
 msgid "No text found in the image"
 msgstr "Enginn texti fannst í myndinni"
 
-#: src/SpectacleCore.cpp:596
+#: src/SpectacleCore.cpp:600
 #, kde-format
 msgctxt "@info"
 msgid "Text extraction completed"
 msgstr "Útdrætti texta er lokið"
 
-#: src/SpectacleCore.cpp:604
+#: src/SpectacleCore.cpp:608
 #, kde-format
 msgctxt "@info:notification title"
 msgid "Text Extracted"
 msgstr "Sótti texta"
 
-#: src/SpectacleCore.cpp:623
+#: src/SpectacleCore.cpp:627
 #, kde-format
 msgctxt "@info The variables are language names, e.g. 'English and German'"
 msgid "%1 and %2"
 msgstr "%1 og %2"
 
-#: src/SpectacleCore.cpp:628
+#: src/SpectacleCore.cpp:632
 #, kde-kuit-format
 msgctxt "@info:notification"
 msgid "Text copied to clipboard.<nl/>Languages used: %1"
 msgstr "Texti afritaður á klippispjaldið.<nl/>Tungumál notuð: %1"
 
-#: src/SpectacleCore.cpp:633
+#: src/SpectacleCore.cpp:637
 #, kde-format
 msgctxt "@action:button"
 msgid "Open in Text Editor"
 msgstr "Opna í textaritli"
 
-#: src/SpectacleCore.cpp:776
-#, kde-format
-msgctxt "@info"
-msgid "Please select a region before extracting text"
-msgstr "Veldu svæði áður en texti er sóttur úr mynd"
-
-#: src/SpectacleCore.cpp:798
+#: src/SpectacleCore.cpp:799
 #, kde-format
 msgctxt "@info"
 msgid "OCR is not available."
 msgstr "OCR-ljóslestur er ekki tiltækur."
 
-#: src/SpectacleCore.cpp:804
+#: src/SpectacleCore.cpp:806
 #, kde-format
 msgctxt "@info"
 msgid "No screenshot available."
 msgstr "Engin skjámynd tiltæk."
 
-#: src/SpectacleCore.cpp:808
+#: src/SpectacleCore.cpp:810
 #, kde-format
 msgctxt "@info"
 msgid "Extracting text from image..."
 msgstr "Sæki texta úr mynd..."
 
-#: src/SpectacleCore.cpp:1058
+#: src/SpectacleCore.cpp:1060
 #, kde-format
 msgctxt "@info:shell"
 msgid ""
@@ -2430,13 +2424,13 @@ msgstr ""
 "--scaled er einungis heimil saman með -f/--fullscreen og mun annars ver "
 "hunsað"
 
-#: src/SpectacleCore.cpp:1073
+#: src/SpectacleCore.cpp:1075
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1 is not a valid mode for --record"
 msgstr "%1 er ekki gilt snið fyrir --record"
 
-#: src/SpectacleCore.cpp:1309
+#: src/SpectacleCore.cpp:1311
 #, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
@@ -2446,24 +2440,24 @@ msgstr ""
 "Skjámynd var vistuð sem '%1' í '%2' og slóð hennar var afrituð á "
 "klippispjaldið."
 
-#: src/SpectacleCore.cpp:1313
+#: src/SpectacleCore.cpp:1315
 #, kde-format
 msgctxt "%1 is the filename"
 msgid "A screenshot was saved as '%1' to your Pictures folder."
 msgstr "Skjámynd var vistuð sem '%1' í myndamöppuna þína."
 
-#: src/SpectacleCore.cpp:1316
+#: src/SpectacleCore.cpp:1318
 #, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A screenshot was saved as '%1' to '%2'."
 msgstr "Skjámynd var vistuð sem '%1' í '%2'."
 
-#: src/SpectacleCore.cpp:1320
+#: src/SpectacleCore.cpp:1322
 #, kde-format
 msgid "A screenshot was saved to your clipboard."
 msgstr "Skjámynd var vistuð á klippispjaldið þitt."
 
-#: src/SpectacleCore.cpp:1325
+#: src/SpectacleCore.cpp:1327
 #, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
@@ -2473,25 +2467,25 @@ msgstr ""
 "Upptaka var vistuð sem '%1' í '%2' og slóð hennar var afrituð á "
 "klippispjaldið."
 
-#: src/SpectacleCore.cpp:1327
+#: src/SpectacleCore.cpp:1329
 #, kde-format
 msgctxt "%1 is the filename"
 msgid "A recording was saved as '%1' to your Videos folder."
 msgstr "Upptaka var vistuð sem '%1' í myndskeiðamöppuna þína."
 
-#: src/SpectacleCore.cpp:1329
+#: src/SpectacleCore.cpp:1331
 #, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A recording was saved as '%1' to '%2'."
 msgstr "Upptaka var vistuð sem '%1'  í '%2'."
 
-#: src/SpectacleCore.cpp:1341
+#: src/SpectacleCore.cpp:1343
 #, kde-format
 msgctxt "Open the screenshot we just saved"
 msgid "Open"
 msgstr "Opna"
 
-#: src/SpectacleCore.cpp:1355
+#: src/SpectacleCore.cpp:1357
 #, kde-format
 msgid "Annotate"
 msgstr "Glósa"
@@ -2519,6 +2513,10 @@ msgstr "WebP-hreyfimyndir (betra en GIF)"
 msgctxt "@item:inlistbox Container/encoder"
 msgid "GIF (compatible, but inefficient)"
 msgstr "GIF (samhæft en óhagkvæmt)"
+
+#~ msgctxt "@info"
+#~ msgid "Please select a region before extracting text"
+#~ msgstr "Veldu svæði áður en texti er sóttur úr mynd"
 
 #~ msgctxt "@info"
 #~ msgid "Could not open file descriptor for reading KWin screenshot."

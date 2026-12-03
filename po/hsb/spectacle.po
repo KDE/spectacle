@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: spectacle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2021-11-20 19:24+0100\n"
 "Last-Translator: Edward Wornar <edi.werner@gmx.de>\n"
 "Language-Team: Upper Sorbian <kde-i18n-doc@kde.org>\n"
@@ -971,21 +971,21 @@ msgctxt "@action"
 msgid "Help"
 msgstr ""
 
-#: src/Gui/InlineMessageList.qml:153
+#: src/Gui/InlineMessageList.qml:147
 #, fuzzy, kde-format
 #| msgid "Open Containing Folder"
 msgctxt "@action:button"
 msgid "Open Containing Folder"
 msgstr "Zapisk  z tutym elementom wočinić"
 
-#: src/Gui/InlineMessageList.qml:163
+#: src/Gui/InlineMessageList.qml:157
 #, fuzzy, kde-format
 #| msgid "Copy Image to Clipboard"
 msgctxt "@action:button"
 msgid "Copy to Clipboard"
 msgstr "Wobraz do zapisnika kopěrować"
 
-#: src/Gui/InlineMessageList.qml:173
+#: src/Gui/InlineMessageList.qml:167
 #, kde-format
 msgctxt "@action:button close inline notification"
 msgid "Close"
@@ -1898,7 +1898,7 @@ msgctxt "Decimal number of seconds"
 msgid " seconds"
 msgstr " sekundy"
 
-#: src/Gui/SpectacleWindow.cpp:201
+#: src/Gui/SpectacleWindow.cpp:205
 #, kde-format
 msgctxt "@title:window"
 msgid "%1 second"
@@ -1908,7 +1908,7 @@ msgstr[1] "%1 sekundźe"
 msgstr[2] "%1 sekundy"
 msgstr[3] "%1 sekundow"
 
-#: src/Gui/SpectacleWindow.cpp:204
+#: src/Gui/SpectacleWindow.cpp:208
 #, fuzzy, kde-format
 #| msgctxt "@title:window Unsaved Screenshot"
 #| msgid "Unsaved[*]"
@@ -1916,13 +1916,13 @@ msgctxt "@title:window Unsaved Screenshot"
 msgid "Unsaved"
 msgstr "Njezawěsćene[*]"
 
-#: src/Gui/SpectacleWindow.cpp:262 src/Gui/SpectacleWindow.cpp:285
+#: src/Gui/SpectacleWindow.cpp:266 src/Gui/SpectacleWindow.cpp:278
 #, kde-format
 msgctxt "@info"
 msgid "Saving image…"
 msgstr ""
 
-#: src/Gui/SpectacleWindow.cpp:304
+#: src/Gui/SpectacleWindow.cpp:286
 #, fuzzy, kde-format
 #| msgid "Copy image to clipboard"
 msgctxt "@info"
@@ -1949,7 +1949,7 @@ msgstr ""
 msgid "Image Zoom"
 msgstr ""
 
-#: src/Gui/ViewerWindow.cpp:53
+#: src/Gui/ViewerWindow.cpp:57
 #, fuzzy, kde-format
 #| msgid "There was a problem sharing the image: %1"
 msgctxt "@info, %1 is the error message"
@@ -2259,48 +2259,48 @@ msgctxt "@action global shortcut"
 msgid "Launch Spectacle without capturing"
 msgstr "Spectacle startować bjez fotografowanja"
 
-#: src/SpectacleCore.cpp:278
+#: src/SpectacleCore.cpp:282
 #, fuzzy, kde-format
 #| msgid "Launch Spectacle without taking a screenshot"
 msgctxt "@info"
 msgid "An error occurred while taking a screenshot."
 msgstr "Spectacle startować bjez toho, zo so fotografuje"
 
-#: src/SpectacleCore.cpp:307
+#: src/SpectacleCore.cpp:311
 #, fuzzy, kde-format
 #| msgid "While Spectacle is running"
 msgctxt "@info:tooltip title for recording tray icon"
 msgid "Spectacle is Recording with Sound"
 msgstr "Hdyž Spectacle běži"
 
-#: src/SpectacleCore.cpp:308
+#: src/SpectacleCore.cpp:312
 #, fuzzy, kde-format
 #| msgid "While Spectacle is running"
 msgctxt "@info:tooltip title for recording tray icon"
 msgid "Spectacle is Recording"
 msgstr "Hdyž Spectacle běži"
 
-#: src/SpectacleCore.cpp:313
+#: src/SpectacleCore.cpp:317
 #, fuzzy, kde-format
 #| msgid "While Spectacle is running"
 msgctxt "recording notification title"
 msgid "Spectacle is Recording with Sound"
 msgstr "Hdyž Spectacle běži"
 
-#: src/SpectacleCore.cpp:314
+#: src/SpectacleCore.cpp:318
 #, fuzzy, kde-format
 #| msgid "While Spectacle is running"
 msgctxt "recording notification title"
 msgid "Spectacle is Recording"
 msgstr "Hdyž Spectacle běži"
 
-#: src/SpectacleCore.cpp:340
+#: src/SpectacleCore.cpp:344
 #, kde-format
 msgctxt "recording notification message without shortcut"
 msgid "To finish the recording, click the pulsing red System Tray icon."
 msgstr ""
 
-#: src/SpectacleCore.cpp:341
+#: src/SpectacleCore.cpp:345
 #, kde-kuit-format
 msgctxt "recording notification message with shortcut"
 msgid ""
@@ -2308,13 +2308,13 @@ msgid ""
 "<shortcut>%1</shortcut>."
 msgstr ""
 
-#: src/SpectacleCore.cpp:357
+#: src/SpectacleCore.cpp:361
 #, kde-format
 msgctxt "missing webp support notification title"
 msgid "WebP support is missing."
 msgstr ""
 
-#: src/SpectacleCore.cpp:358
+#: src/SpectacleCore.cpp:362
 #, kde-format
 msgctxt "missing webp support notification message"
 msgid ""
@@ -2322,27 +2322,27 @@ msgid ""
 "Spectacle, and then report this packaging issue to your distributor."
 msgstr ""
 
-#: src/SpectacleCore.cpp:394
+#: src/SpectacleCore.cpp:398
 #, fuzzy, kde-format
 #| msgid "While Spectacle is running"
 msgctxt "recording notification title"
 msgid "Spectacle is Finishing the Recording"
 msgstr "Hdyž Spectacle běži"
 
-#: src/SpectacleCore.cpp:395
+#: src/SpectacleCore.cpp:399
 #, kde-format
 msgctxt "recording notification message"
 msgid "Please wait"
 msgstr ""
 
-#: src/SpectacleCore.cpp:397
+#: src/SpectacleCore.cpp:401
 #, fuzzy, kde-format
 #| msgid "While Spectacle is running"
 msgctxt "@info:tooltip title for rendering tray icon"
 msgid "Spectacle is Finishing the Recording"
 msgstr "Hdyž Spectacle běži"
 
-#: src/SpectacleCore.cpp:399
+#: src/SpectacleCore.cpp:403
 #, kde-format
 msgctxt "@info:tooltip subtitle for rendering tray icon"
 msgid ""
@@ -2350,7 +2350,7 @@ msgid ""
 "Click to stop rendering early (this will lose data)"
 msgstr ""
 
-#: src/SpectacleCore.cpp:424
+#: src/SpectacleCore.cpp:428
 #, kde-format
 msgctxt "@info:tooltip subtitle for recording tray icon"
 msgid ""
@@ -2358,14 +2358,14 @@ msgid ""
 "Click to finish recording"
 msgstr ""
 
-#: src/SpectacleCore.cpp:452
+#: src/SpectacleCore.cpp:456
 #, fuzzy, kde-format
 #| msgid "Launch Spectacle without taking a screenshot"
 msgctxt "@info"
 msgid "An error occurred while attempting to record the screen."
 msgstr "Spectacle startować bjez toho, zo so fotografuje"
 
-#: src/SpectacleCore.cpp:501
+#: src/SpectacleCore.cpp:505
 #, fuzzy, kde-kuit-format
 #| msgid "The screenshot has been copied to the clipboard."
 msgctxt "@info"
@@ -2374,7 +2374,7 @@ msgid ""
 "link>"
 msgstr "Wobraz je so do zapisnika kopěrował."
 
-#: src/SpectacleCore.cpp:505
+#: src/SpectacleCore.cpp:509
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "The shared image link (<a href=\"%1\">%1</a>) has been copied to the "
@@ -2387,21 +2387,21 @@ msgstr ""
 "Wotkaz za dźěleny wobraz  (<a href=\"%1\">%1</a>) je so do zapisnika "
 "kopěrował."
 
-#: src/SpectacleCore.cpp:510
+#: src/SpectacleCore.cpp:514
 #, fuzzy, kde-kuit-format
 #| msgid "A screenshot was saved as '%1' to '%2'."
 msgctxt "@info"
 msgid "The screenshot was saved as <link url=\"%1\">%2</link>"
 msgstr "Foto je so jako '%1' do '%2' zawěsćiło."
 
-#: src/SpectacleCore.cpp:514
+#: src/SpectacleCore.cpp:518
 #, fuzzy, kde-format
 #| msgid "The screenshot has been copied to the clipboard."
 msgctxt "@info"
 msgid "The screenshot has been copied to the clipboard."
 msgstr "Wobraz je so do zapisnika kopěrował."
 
-#: src/SpectacleCore.cpp:546
+#: src/SpectacleCore.cpp:550
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "The shared image link (<a href=\"%1\">%1</a>) has been copied to the "
@@ -2414,13 +2414,13 @@ msgstr ""
 "Wotkaz za dźěleny wobraz  (<a href=\"%1\">%1</a>) je so do zapisnika "
 "kopěrował."
 
-#: src/SpectacleCore.cpp:551
+#: src/SpectacleCore.cpp:555
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The video was saved as <link url=\"%1\">%2</link>"
 msgstr ""
 
-#: src/SpectacleCore.cpp:555
+#: src/SpectacleCore.cpp:559
 #, fuzzy, kde-format
 #| msgid "The screenshot has been copied to the clipboard."
 msgctxt "@info"
@@ -2430,99 +2430,93 @@ msgstr "Wobraz je so do zapisnika kopěrował."
 #. i18nc because it doesn't work with the link replacement logic.
 #. Also see https://invent.kde.org/graphics/spectacle/-/merge_requests/432#note_1111125
 #.
-#: src/SpectacleCore.cpp:575
+#: src/SpectacleCore.cpp:579
 #, kde-format
 msgctxt "@info"
 msgid "Code found: %1"
 msgstr ""
 
-#: src/SpectacleCore.cpp:579
+#: src/SpectacleCore.cpp:583
 #, kde-format
 msgctxt "@info"
 msgid "Found QR code with binary content."
 msgstr ""
 
-#: src/SpectacleCore.cpp:587
+#: src/SpectacleCore.cpp:591
 #, kde-format
 msgctxt "@info"
 msgid "Text extraction failed"
 msgstr ""
 
-#: src/SpectacleCore.cpp:592
+#: src/SpectacleCore.cpp:596
 #, kde-format
 msgctxt "@info"
 msgid "No text found in the image"
 msgstr ""
 
-#: src/SpectacleCore.cpp:596
+#: src/SpectacleCore.cpp:600
 #, kde-format
 msgctxt "@info"
 msgid "Text extraction completed"
 msgstr ""
 
-#: src/SpectacleCore.cpp:604
+#: src/SpectacleCore.cpp:608
 #, kde-format
 msgctxt "@info:notification title"
 msgid "Text Extracted"
 msgstr ""
 
-#: src/SpectacleCore.cpp:623
+#: src/SpectacleCore.cpp:627
 #, kde-format
 msgctxt "@info The variables are language names, e.g. 'English and German'"
 msgid "%1 and %2"
 msgstr ""
 
-#: src/SpectacleCore.cpp:628
+#: src/SpectacleCore.cpp:632
 #, fuzzy, kde-kuit-format
 #| msgid "Copy image to clipboard"
 msgctxt "@info:notification"
 msgid "Text copied to clipboard.<nl/>Languages used: %1"
 msgstr "Wobraz do zapisnika kopěrować"
 
-#: src/SpectacleCore.cpp:633
+#: src/SpectacleCore.cpp:637
 #, kde-format
 msgctxt "@action:button"
 msgid "Open in Text Editor"
 msgstr ""
 
-#: src/SpectacleCore.cpp:776
-#, kde-format
-msgctxt "@info"
-msgid "Please select a region before extracting text"
-msgstr ""
-
-#: src/SpectacleCore.cpp:798
+#: src/SpectacleCore.cpp:799
 #, kde-format
 msgctxt "@info"
 msgid "OCR is not available."
 msgstr ""
 
-#: src/SpectacleCore.cpp:804
+#: src/SpectacleCore.cpp:806
 #, kde-format
 msgctxt "@info"
 msgid "No screenshot available."
 msgstr ""
 
-#: src/SpectacleCore.cpp:808
+#: src/SpectacleCore.cpp:810
 #, kde-format
 msgctxt "@info"
 msgid "Extracting text from image..."
 msgstr ""
 
-#: src/SpectacleCore.cpp:1058
+#: src/SpectacleCore.cpp:1060
 #, kde-format
 msgctxt "@info:shell"
 msgid ""
 "--scaled is only allowed together with -f/--fullscreen and will be ignored"
 msgstr ""
 
-#: src/SpectacleCore.cpp:1073
+#: src/SpectacleCore.cpp:1075
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1 is not a valid mode for --record"
 msgstr ""
 
-#: src/SpectacleCore.cpp:1309
+#: src/SpectacleCore.cpp:1311
 #, fuzzy, kde-format
 #| msgid ""
 #| "The shared image link (<a href=\"%1\">%1</a>) has been copied to the "
@@ -2535,7 +2529,7 @@ msgstr ""
 "Wotkaz za dźěleny wobraz  (<a href=\"%1\">%1</a>) je so do zapisnika "
 "kopěrował."
 
-#: src/SpectacleCore.cpp:1313
+#: src/SpectacleCore.cpp:1315
 #, fuzzy, kde-format
 #| msgctxt "Placeholder is filename"
 #| msgid "A screenshot was saved as '%1' to your Pictures folder."
@@ -2543,20 +2537,20 @@ msgctxt "%1 is the filename"
 msgid "A screenshot was saved as '%1' to your Pictures folder."
 msgstr "Foto je so jako '%1' do Wašeho zapiska wobrazow zawěsćiło."
 
-#: src/SpectacleCore.cpp:1316
+#: src/SpectacleCore.cpp:1318
 #, fuzzy, kde-format
 #| msgid "A screenshot was saved as '%1' to '%2'."
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A screenshot was saved as '%1' to '%2'."
 msgstr "Foto je so jako '%1' do '%2' zawěsćiło."
 
-#: src/SpectacleCore.cpp:1320
+#: src/SpectacleCore.cpp:1322
 #, fuzzy, kde-format
 #| msgid "A screenshot was saved to your clipboard."
 msgid "A screenshot was saved to your clipboard."
 msgstr "Foto je so do Wašeho zapisnika zawěsćiło."
 
-#: src/SpectacleCore.cpp:1325
+#: src/SpectacleCore.cpp:1327
 #, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
@@ -2564,7 +2558,7 @@ msgid ""
 "been saved to your clipboard."
 msgstr ""
 
-#: src/SpectacleCore.cpp:1327
+#: src/SpectacleCore.cpp:1329
 #, fuzzy, kde-format
 #| msgctxt "Placeholder is filename"
 #| msgid "A screenshot was saved as '%1' to your Pictures folder."
@@ -2572,20 +2566,20 @@ msgctxt "%1 is the filename"
 msgid "A recording was saved as '%1' to your Videos folder."
 msgstr "Foto je so jako '%1' do Wašeho zapiska wobrazow zawěsćiło."
 
-#: src/SpectacleCore.cpp:1329
+#: src/SpectacleCore.cpp:1331
 #, fuzzy, kde-format
 #| msgid "A screenshot was saved as '%1' to '%2'."
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A recording was saved as '%1' to '%2'."
 msgstr "Foto je so jako '%1' do '%2' zawěsćiło."
 
-#: src/SpectacleCore.cpp:1341
+#: src/SpectacleCore.cpp:1343
 #, kde-format
 msgctxt "Open the screenshot we just saved"
 msgid "Open"
 msgstr "Wočinić"
 
-#: src/SpectacleCore.cpp:1355
+#: src/SpectacleCore.cpp:1357
 #, kde-format
 msgid "Annotate"
 msgstr "Přispomnjenje dodać"
