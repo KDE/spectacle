@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: spectacle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-04 01:04+0000\n"
 "PO-Revision-Date: 2024-09-19 16:16+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -2614,74 +2614,93 @@ msgctxt "@info:shell"
 msgid "%1 is not a valid mode for --record"
 msgstr "%1 δεν είναι έγκυρη λειτουργία για --record"
 
-#: src/SpectacleCore.cpp:1311
+#: src/SpectacleCore.cpp:1319
 #, fuzzy, kde-format
 #| msgid ""
 #| "The screenshot has been saved as <a href=\"%1\">%2</a> and its location "
 #| "has been copied to clipboard"
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
-"A screenshot was saved as '%1' to '%2' and the file path of the screenshot "
-"has been saved to your clipboard."
+"A screenshot was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
+"the screenshot has been saved to your clipboard."
 msgstr ""
 "Το στιγμιότυπο έχει αποθηκευθεί ως %1' σε '%2' και η θέση του έχει "
 "αντιγραφεί στο πρόχειρο"
 
-#: src/SpectacleCore.cpp:1315
+#: src/SpectacleCore.cpp:1325
 #, fuzzy, kde-format
 #| msgctxt "Placeholder is filename"
 #| msgid "A screenshot was saved as '%1' to your Pictures folder."
 msgctxt "%1 is the filename"
-msgid "A screenshot was saved as '%1' to your Pictures folder."
+msgid ""
+"A screenshot was saved as '%1' to your <a href='%2'>Pictures</a> folder."
 msgstr "Ένα στιγμιότυπο οθόνης αποθηκεύτηκε ως '%1' στο φάκελο Εικόνες."
 
-#: src/SpectacleCore.cpp:1318
+#: src/SpectacleCore.cpp:1328
+#, fuzzy, kde-format
+#| msgctxt "Placeholder is filename"
+#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+msgctxt "%1 is the filename"
+msgid ""
+"A screenshot was saved as '%1' to your <a href='%2'>Screenshots</a> folder."
+msgstr "Ένα στιγμιότυπο οθόνης αποθηκεύτηκε ως '%1' στο φάκελο Εικόνες."
+
+#: src/SpectacleCore.cpp:1333
 #, fuzzy, kde-format
 #| msgid "A screenshot was saved as '%1' to '%2'."
 msgctxt "%1 is the filename, %2 the path to the save location"
-msgid "A screenshot was saved as '%1' to '%2'."
+msgid "A screenshot was saved as '%1' to '<a href='%2'>%3</a>'."
 msgstr "Ένα στιγμιότυπο οθόνης αποθηκεύτηκε ως '%1' στο '%2'."
 
-#: src/SpectacleCore.cpp:1322
+#: src/SpectacleCore.cpp:1339
 #, kde-format
 msgid "A screenshot was saved to your clipboard."
 msgstr "Ένα στιγμιότυπο οθόνης αποθηκεύτηκε στο πρόχειρο."
 
-#: src/SpectacleCore.cpp:1327
+#: src/SpectacleCore.cpp:1345
 #, fuzzy, kde-format
 #| msgid ""
 #| "The screenshot has been saved as <a href=\"%1\">%2</a> and its location "
 #| "has been copied to clipboard"
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
-"A recording was saved as '%1' to '%2' and the file path of the recording has "
-"been saved to your clipboard."
+"A recording was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
+"the recording has been saved to your clipboard."
 msgstr ""
 "Η καταγραφή έχει αποθηκευθεί ως %1' στο '%2' και η θέση της έχει αντιγραφεί "
 "στο πρόχειρο"
 
-#: src/SpectacleCore.cpp:1329
+#: src/SpectacleCore.cpp:1351
 #, fuzzy, kde-format
 #| msgctxt "Placeholder is filename"
 #| msgid "A screenshot was saved as '%1' to your Pictures folder."
 msgctxt "%1 is the filename"
-msgid "A recording was saved as '%1' to your Videos folder."
+msgid "A recording was saved as '%1' to your <a href='%2'>Videos</a> folder."
 msgstr "Μία καταγραφή αποθηκεύτηκε ως '%1' στο φάκελο Βίντεο."
 
-#: src/SpectacleCore.cpp:1331
+#: src/SpectacleCore.cpp:1354
+#, fuzzy, kde-format
+#| msgctxt "Placeholder is filename"
+#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+msgctxt "%1 is the filename"
+msgid ""
+"A recording was saved as '%1' to your <a href='%2'>Screencasts</a> folder."
+msgstr "Μία καταγραφή αποθηκεύτηκε ως '%1' στο φάκελο Βίντεο."
+
+#: src/SpectacleCore.cpp:1357
 #, fuzzy, kde-format
 #| msgid "A screenshot was saved as '%1' to '%2'."
 msgctxt "%1 is the filename, %2 the path to the save location"
-msgid "A recording was saved as '%1' to '%2'."
+msgid "A recording was saved as '%1' to '<a href='%2'>%3</a>'."
 msgstr "Μία καταγραφή αποθηκεύτηκε ως '%1' στο '%2'."
 
-#: src/SpectacleCore.cpp:1343
+#: src/SpectacleCore.cpp:1372
 #, kde-format
 msgctxt "Open the screenshot we just saved"
 msgid "Open"
 msgstr "Άνοιγμα"
 
-#: src/SpectacleCore.cpp:1357
+#: src/SpectacleCore.cpp:1386
 #, kde-format
 msgid "Annotate"
 msgstr "Σχολιασμός"

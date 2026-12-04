@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kscreengenie\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-04 01:04+0000\n"
 "PO-Revision-Date: 2026-07-06 23:34+0900\n"
 "Last-Translator: Ryuichi Yamada <ryuichi_ya220@outlook.jp>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -2431,62 +2431,97 @@ msgctxt "@info:shell"
 msgid "%1 is not a valid mode for --record"
 msgstr "%1 は --record の有効なモードではありません"
 
-#: src/SpectacleCore.cpp:1311
-#, kde-format
+#: src/SpectacleCore.cpp:1319
+#, fuzzy, kde-format
+#| msgctxt "%1 is the filename, %2 the path to the save location"
+#| msgid ""
+#| "A screenshot was saved as '%1' to '%2' and the file path of the "
+#| "screenshot has been saved to your clipboard."
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
-"A screenshot was saved as '%1' to '%2' and the file path of the screenshot "
-"has been saved to your clipboard."
+"A screenshot was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
+"the screenshot has been saved to your clipboard."
 msgstr ""
 "スクリーンショットが '%2' に '%1' として保存され、そのパスがクリップボードに"
 "保存されました。"
 
-#: src/SpectacleCore.cpp:1315
-#, kde-format
+#: src/SpectacleCore.cpp:1325
+#, fuzzy, kde-format
+#| msgctxt "%1 is the filename"
+#| msgid "A screenshot was saved as '%1' to your Pictures folder."
 msgctxt "%1 is the filename"
-msgid "A screenshot was saved as '%1' to your Pictures folder."
+msgid ""
+"A screenshot was saved as '%1' to your <a href='%2'>Pictures</a> folder."
 msgstr "スクリーンショットは '%1' として画像フォルダに保存されました。"
 
-#: src/SpectacleCore.cpp:1318
-#, kde-format
+#: src/SpectacleCore.cpp:1328
+#, fuzzy, kde-format
+#| msgctxt "%1 is the filename"
+#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+msgctxt "%1 is the filename"
+msgid ""
+"A screenshot was saved as '%1' to your <a href='%2'>Screenshots</a> folder."
+msgstr "スクリーンショットは '%1' として画像フォルダに保存されました。"
+
+#: src/SpectacleCore.cpp:1333
+#, fuzzy, kde-format
+#| msgctxt "%1 is the filename, %2 the path to the save location"
+#| msgid "A screenshot was saved as '%1' to '%2'."
 msgctxt "%1 is the filename, %2 the path to the save location"
-msgid "A screenshot was saved as '%1' to '%2'."
+msgid "A screenshot was saved as '%1' to '<a href='%2'>%3</a>'."
 msgstr "スクリーンショットは '%1' として '%2' へ保存されました。"
 
-#: src/SpectacleCore.cpp:1322
+#: src/SpectacleCore.cpp:1339
 #, kde-format
 msgid "A screenshot was saved to your clipboard."
 msgstr "スクリーンショットはクリップボードに保存されました。"
 
-#: src/SpectacleCore.cpp:1327
-#, kde-format
+#: src/SpectacleCore.cpp:1345
+#, fuzzy, kde-format
+#| msgctxt "%1 is the filename, %2 the path to the save location"
+#| msgid ""
+#| "A recording was saved as '%1' to '%2' and the file path of the recording "
+#| "has been saved to your clipboard."
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
-"A recording was saved as '%1' to '%2' and the file path of the recording has "
-"been saved to your clipboard."
+"A recording was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
+"the recording has been saved to your clipboard."
 msgstr ""
 "画面録画が '%2' に '%1' として保存され、そのパスがクリップボードに保存されま"
 "した。"
 
-#: src/SpectacleCore.cpp:1329
-#, kde-format
+#: src/SpectacleCore.cpp:1351
+#, fuzzy, kde-format
+#| msgctxt "%1 is the filename"
+#| msgid "A recording was saved as '%1' to your Videos folder."
 msgctxt "%1 is the filename"
-msgid "A recording was saved as '%1' to your Videos folder."
+msgid "A recording was saved as '%1' to your <a href='%2'>Videos</a> folder."
 msgstr "画面録画は '%1' としてビデオフォルダに保存されました。"
 
-#: src/SpectacleCore.cpp:1331
-#, kde-format
+#: src/SpectacleCore.cpp:1354
+#, fuzzy, kde-format
+#| msgctxt "%1 is the filename"
+#| msgid "A recording was saved as '%1' to your Videos folder."
+msgctxt "%1 is the filename"
+msgid ""
+"A recording was saved as '%1' to your <a href='%2'>Screencasts</a> folder."
+msgstr "画面録画は '%1' としてビデオフォルダに保存されました。"
+
+#: src/SpectacleCore.cpp:1357
+#, fuzzy, kde-format
+#| msgctxt "%1 is the filename, %2 the path to the save location"
+#| msgid "A recording was saved as '%1' to '%2'."
 msgctxt "%1 is the filename, %2 the path to the save location"
-msgid "A recording was saved as '%1' to '%2'."
+msgid "A recording was saved as '%1' to '<a href='%2'>%3</a>'."
 msgstr "画面録画は '%1' として '%2' へ保存されました。"
 
-#: src/SpectacleCore.cpp:1343
+#: src/SpectacleCore.cpp:1372
 #, kde-format
 msgctxt "Open the screenshot we just saved"
 msgid "Open"
 msgstr "開く"
 
-#: src/SpectacleCore.cpp:1357
+#: src/SpectacleCore.cpp:1386
 #, kde-format
 msgid "Annotate"
 msgstr "注釈する"
