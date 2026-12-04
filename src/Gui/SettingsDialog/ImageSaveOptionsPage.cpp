@@ -139,6 +139,22 @@ ImageSaveOptionsPage::ImageSaveOptionsPage(QWidget *parent)
     connect(m_ui->kcfg_preferredImageFormat, &QComboBox::currentTextChanged, this, &ImageSaveOptionsPage::updateFilenamePreview);
     connect(m_ui->kcfg_preferredImageFormat, &QComboBox::currentTextChanged, this, &ImageSaveOptionsPage::updateImageCompressionQualityEnabled);
     updateImageCompressionQualityEnabled();
+    if (auto i = m_ui->kcfg_preferredImageFormat->findText(Settings::preferredImageFormat()); i == -1) {
+        const auto model = qobject_cast<QStandardItemModel *>(m_ui->kcfg_preferredImageFormat->model());
+        const auto count = model->rowCount();
+        for (i = 0; i < count; ++i) {
+            auto item = model->item(i);
+            const auto formats = item->data(FormatsRole).toStringList();
+            if (formats.contains(Settings::preferredImageFormat(), Qt::CaseInsensitive)) {
+                m_ui->kcfg_preferredImageFormat->setCurrentIndex(i);
+                break;
+            }
+        }
+        if (i <= 0 || i == count) {
+            // Reset to default if the user uninstalled a preferred image format handler.
+            m_ui->kcfg_preferredImageFormat->setCurrentText(Settings::defaultPreferredImageFormatValue());
+        }
+    }
 
     m_ui->captureInstructionLabel->setText(CaptureInstructions::text(false));
     connect(m_ui->captureInstructionLabel, &QLabel::linkActivated, this, [this](const QString &link) {
