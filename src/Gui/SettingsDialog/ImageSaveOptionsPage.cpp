@@ -180,9 +180,9 @@ ImageSaveOptionsPage::~ImageSaveOptionsPage() = default;
 
 void ImageSaveOptionsPage::updateFilenamePreview()
 {
-    const auto extension = m_ui->kcfg_preferredImageFormat->currentText().toLower();
+    const auto qMimeType = m_ui->kcfg_preferredImageFormat->currentData(QMimeTypeRole).value<QMimeType>();
     const auto templateBasename = m_ui->kcfg_imageFilenameTemplate->text();
-    ::updateFilenamePreview(m_ui->preview, templateBasename + u'.' + extension, Settings::imageSaveLocation());
+    ::updateFilenamePreview(m_ui->preview, templateBasename + u'.' + qMimeType.preferredSuffix(), Settings::imageSaveLocation());
 }
 
 void ImageSaveOptionsPage::updateImageCompressionQualityEnabled()
