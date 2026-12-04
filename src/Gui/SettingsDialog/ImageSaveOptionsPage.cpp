@@ -74,15 +74,23 @@ ImageSaveOptionsPage::ImageSaveOptionsPage(QWidget *parent)
     });
 
     connect(m_ui->kcfg_imageFilenameTemplate, &QLineEdit::textEdited, this, [&](const QString &newText) {
-        QString fmt;
-        const auto imageFormats = QImageWriter::supportedImageFormats();
-        for (const auto &item : imageFormats) {
-            fmt = QString::fromLocal8Bit(item);
-            if (newText.endsWith(u'.' + fmt, Qt::CaseInsensitive)) {
-                QString txtCopy = newText;
-                txtCopy.chop(fmt.length() + 1);
-                m_ui->kcfg_imageFilenameTemplate->setText(txtCopy);
-                m_ui->kcfg_preferredImageFormat->setCurrentIndex(m_ui->kcfg_preferredImageFormat->findText(fmt.toUpper()));
+        const auto lastDot = newText.lastIndexOf(u'.');
+        if (lastDot == -1 || lastDot == newText.size() -1) {
+            return;
+        }
+        const auto model = qobject_cast<QStandardItemModel *>(m_ui->kcfg_preferredImageFormat->model());
+        const auto count = model->rowCount();
+        for (auto i = 0; i < count; ++i) {
+            auto item = model->item(i);
+            const auto qMimeType = item->data(QMimeTypeRole).value<QMimeType>();
+            const auto suffixes = qMimeType.suffixes();
+            const auto it = std::ranges::find_if(suffixes, [&](const QString &suffix) {
+                return newText.endsWith(u'.' % suffix, Qt::CaseInsensitive);
+            });
+            if (it != suffixes.end()) {
+                m_ui->kcfg_imageFilenameTemplate->setText(newText.chopped(it->size() + 1));
+                m_ui->kcfg_preferredImageFormat->setCurrentIndex(i);
+                break;
             }
         }
     });
