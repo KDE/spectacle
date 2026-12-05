@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: spectacle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:04+0000\n"
-"PO-Revision-Date: 2026-11-27 00:29+0100\n"
+"PO-Revision-Date: 2026-12-05 00:09+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -2459,44 +2459,39 @@ msgid "%1 is not a valid mode for --record"
 msgstr "%1 no es un modo válido para --record"
 
 #: src/SpectacleCore.cpp:1319
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A screenshot was saved as '%1' to '%2' and the file path of the "
-#| "screenshot has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A screenshot was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the screenshot has been saved to your clipboard."
 msgstr ""
-"Se ha guardado una captura de pantalla como «%1» en «%2» y su ruta de "
-"archivo se ha guardado en el portapapeles."
+"Se ha guardado una captura de pantalla como «%1» en «<a href='%2'>%3</a>» y "
+"su ruta de archivo se ha guardado en el portapapeles."
 
 #: src/SpectacleCore.cpp:1325
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Pictures</a> folder."
-msgstr "Se ha guardado la captura de pantalla «%1» en la carpeta «Imágenes»."
+msgstr ""
+"Se ha guardado una captura de pantalla como «%1» en la carpeta <a "
+"href='%2'>Imágenes</a>."
 
 #: src/SpectacleCore.cpp:1328
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Screenshots</a> folder."
-msgstr "Se ha guardado la captura de pantalla «%1» en la carpeta «Imágenes»."
+msgstr ""
+"Se ha guardado una captura de pantalla como «%1» en la carpeta <a "
+"href='%2'>Capturas de pantalla</a>."
 
 #: src/SpectacleCore.cpp:1333
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A screenshot was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A screenshot was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Se ha guardado la captura de pantalla «%1» en «%2»."
+msgstr ""
+"Se ha guardado una captura de pantalla como «%1» en «<a href='%2'>%3</a>»."
 
 #: src/SpectacleCore.cpp:1339
 #, kde-format
@@ -2504,43 +2499,36 @@ msgid "A screenshot was saved to your clipboard."
 msgstr "Se ha guardado una captura de pantalla en el portapapeles."
 
 #: src/SpectacleCore.cpp:1345
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A recording was saved as '%1' to '%2' and the file path of the recording "
-#| "has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A recording was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the recording has been saved to your clipboard."
 msgstr ""
-"Se ha guardado una grabación como «%1» en «%2» y su ruta de archivo se ha "
-"guardado en el portapapeles."
+"Se ha guardado una grabación como «%1» en «<a href='%2'>%3</a>» y su ruta de "
+"archivo se ha guardado en el portapapeles."
 
 #: src/SpectacleCore.cpp:1351
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid "A recording was saved as '%1' to your <a href='%2'>Videos</a> folder."
-msgstr "Se ha guardado la grabación «%1» en la carpeta «Vídeos»."
+msgstr ""
+"Se ha guardado una grabación como «%1» en la carpeta <a href='%2'>Vídeos</a>."
 
 #: src/SpectacleCore.cpp:1354
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A recording was saved as '%1' to your <a href='%2'>Screencasts</a> folder."
-msgstr "Se ha guardado la grabación «%1» en la carpeta «Vídeos»."
+msgstr ""
+"Se ha guardado una grabación como «%1» en la carpeta <a "
+"href='%2'>Videocapturas de pantalla</a>."
 
 #: src/SpectacleCore.cpp:1357
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A recording was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A recording was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Se ha guardado la grabación «%1» en «%2»."
+msgstr "Se ha guardado una grabación como «%1» en «<a href='%2'>%3</a>»."
 
 #: src/SpectacleCore.cpp:1372
 #, kde-format
@@ -2576,7 +2564,3 @@ msgstr "WebP animado (mejor que GIF)"
 msgctxt "@item:inlistbox Container/encoder"
 msgid "GIF (compatible, but inefficient)"
 msgstr "GIF (compatible, pero ineficiente)"
-
-#~ msgctxt "@info"
-#~ msgid "Please select a region before extracting text"
-#~ msgstr "Seleccione una región antes de extraer texto"
