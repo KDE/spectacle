@@ -21,14 +21,18 @@
 #include <QImageWriter>
 #include <QLabel>
 #include <QLineEdit>
+#include <QListView>
 #include <QMimeDatabase>
 #include <QStandardItemModel>
+#include <QStyledItemDelegate>
 
 using namespace Qt::StringLiterals;
 
 enum ImageFormatRoles {
-    FormatsRole = Qt::UserRole, // Same role as QComboBox::itemData
+    FormatRole = Qt::UserRole, // Same role as QComboBox::itemData
+    FormatsForMimeTypeRole,
     QMimeTypeRole,
+    FormatDescription,
 };
 
 static QStringList getFormatsWithoutQuality()
@@ -55,6 +59,23 @@ static QStringList getFormatsWithoutQuality()
 
     return formatsWithoutQuality;
 }
+
+class FormatDelegate : public QStyledItemDelegate
+{
+    Q_OBJECT
+public:
+    explicit FormatDelegate(QObject *parent = nullptr)
+        : QStyledItemDelegate(parent)
+    {
+    }
+
+protected:
+    void initStyleOption(QStyleOptionViewItem *option, const QModelIndex &index) const override
+    {
+        QStyledItemDelegate::initStyleOption(option, index);
+        option->text = option->text % u':' % QChar::LineSeparator % displayText(index.data(FormatDescription), option->locale);
+    }
+};
 
 ImageSaveOptionsPage::ImageSaveOptionsPage(QWidget *parent)
     : QWidget(parent)
@@ -89,7 +110,9 @@ ImageSaveOptionsPage::ImageSaveOptionsPage(QWidget *parent)
             });
             if (it != suffixes.end()) {
                 m_ui->kcfg_imageFilenameTemplate->setText(newText.chopped(it->size() + 1));
-                m_ui->kcfg_preferredImageFormat->setCurrentIndex(i);
+                if (item->isEnabled()) {
+                    m_ui->kcfg_preferredImageFormat->setCurrentIndex(i);
+                }
                 break;
             }
         }
@@ -102,15 +125,10 @@ ImageSaveOptionsPage::ImageSaveOptionsPage(QWidget *parent)
         // Default QComboBox model is a QStandardItemModel
         const auto model = qobject_cast<QStandardItemModel *>(m_ui->kcfg_preferredImageFormat->model());
         QList<QStandardItem *> items;
-        const auto supportedMimeTypes = QImageWriter::supportedMimeTypes();
         QMimeDatabase mimeDb;
-        for (const auto &mimeType : supportedMimeTypes) {
-            const auto qMimeType = mimeDb.mimeTypeForName(QString::fromUtf8(mimeType));
-            if (!qMimeType.isValid()) { // Only valid mimetypes
-                continue;
-            }
+        auto pushItem = [&](QByteArray mimetype, QString displayText, QString formatDescription) {
             const auto formats = [&] {
-                const auto baList = QImageWriter::imageFormatsForMimeType(mimeType);
+                const auto baList = QImageWriter::imageFormatsForMimeType(mimetype);
                 QStringList list;
                 list.reserve(baList.size());
                 for (const auto &ba : baList) {
@@ -118,51 +136,53 @@ ImageSaveOptionsPage::ImageSaveOptionsPage(QWidget *parent)
                 }
                 return list;
             }();
-            // Prefer formats that contain the name from the comment
-            const auto comment = qMimeType.comment();
-            const auto formatIt = std::ranges::find_if(formats, [&](const QString &format) {
-                return comment.contains(format, Qt::CaseInsensitive);
-            });
-            const auto formatText = (formatIt != formats.end() ? *formatIt : formats[0]).toUpper();
-            // Avoid duplicate formats.
-            // Sometimes two different mimetypes can be effectively the same.
-            // Example: image/vnd.ms-dds vs image/x-dds
-            const auto existingIt = std::ranges::find_if(items, [&](QStandardItem *item) {
-                return item->text() == formatText;
-            });
-            if (existingIt != items.end()) {
-                continue;
-            }
-            auto item = new QStandardItem();
-            item->setText(formatText);
-            item->setData(formats, FormatsRole);
+            const auto qMimeType = mimeDb.mimeTypeForName(QString::fromUtf8(mimetype));
+            const auto item = items.emplace_back(new QStandardItem());
+            item->setEnabled(!formats.empty());
+            item->setText(displayText);
+            item->setAccessibleDescription(qMimeType.comment());
+            item->setData(QVariant::fromValue(formats.value(0)), FormatRole);
+            item->setData(QVariant::fromValue(formats), FormatsForMimeTypeRole);
             item->setData(QVariant::fromValue(qMimeType), QMimeTypeRole);
-            item->setToolTip(comment);
-            item->setAccessibleDescription(comment);
-            items.append(item);
-        }
+            item->setData(QVariant::fromValue(formatDescription), FormatDescription);
+        };
+        // provided by qtbase
+        pushItem("image/png", u"PNG"_s, i18nc("@info concise image format description", "Lossless, the most compatible, SDR"));
+        pushItem("image/jpeg", u"JPEG"_s, i18nc("@info concise image format description", "Lossy, very compatible, SDR"));
+        // provided by qtimageformats
+        pushItem("image/webp", u"WebP"_s, i18nc("@info concise image format description", "Lossy & lossless, compatible, SDR"));
+        // provided by kimageformats
+        pushItem("image/avif", u"AVIF"_s, i18nc("@info concise image format description", "Lossy & lossless, SDR & HDR"));
+        pushItem("image/jxl", u"JXL"_s, i18nc("@info concise image format description", "Lossy & lossless, SDR & HDR"));
         model->invisibleRootItem()->insertRows(0, items);
-        model->sort(0);
+        if (auto i = m_ui->kcfg_preferredImageFormat->findData(Settings::preferredImageFormat(), Qt::MatchExactly); i == -1) {
+            const auto count = model->rowCount();
+            for (i = 0; i < count; ++i) {
+                auto item = model->item(i);
+                if (!item->isEnabled()) {
+                    continue;
+                }
+                const auto formats = item->data(FormatsForMimeTypeRole).toStringList();
+                if (formats.contains(Settings::preferredImageFormat(), Qt::CaseInsensitive)) {
+                    m_ui->kcfg_preferredImageFormat->setCurrentIndex(i);
+                    break;
+                }
+            }
+            if (i <= 0 || i == count) {
+                // Reset to default if the user uninstalled a preferred image format handler.
+                i = m_ui->kcfg_preferredImageFormat->findData(Settings::defaultPreferredImageFormatValue());
+                m_ui->kcfg_preferredImageFormat->setCurrentIndex(std::max(0, i));
+            }
+        }
+        // Default QComboBox view is a QListView subclass
+        const auto view = qobject_cast<QListView *>(m_ui->kcfg_preferredImageFormat->view());
+        m_ui->kcfg_preferredImageFormat->setItemDelegate(new FormatDelegate(view));
+        view->setMinimumSize(view->sizeHint());
+        view->setSizePolicy(QSizePolicy::MinimumExpanding, QSizePolicy::MinimumExpanding);
     }
     connect(m_ui->kcfg_preferredImageFormat, &QComboBox::currentTextChanged, this, &ImageSaveOptionsPage::updateFilenamePreview);
     connect(m_ui->kcfg_preferredImageFormat, &QComboBox::currentTextChanged, this, &ImageSaveOptionsPage::updateImageCompressionQualityEnabled);
     updateImageCompressionQualityEnabled();
-    if (auto i = m_ui->kcfg_preferredImageFormat->findText(Settings::preferredImageFormat()); i == -1) {
-        const auto model = qobject_cast<QStandardItemModel *>(m_ui->kcfg_preferredImageFormat->model());
-        const auto count = model->rowCount();
-        for (i = 0; i < count; ++i) {
-            auto item = model->item(i);
-            const auto formats = item->data(FormatsRole).toStringList();
-            if (formats.contains(Settings::preferredImageFormat(), Qt::CaseInsensitive)) {
-                m_ui->kcfg_preferredImageFormat->setCurrentIndex(i);
-                break;
-            }
-        }
-        if (i <= 0 || i == count) {
-            // Reset to default if the user uninstalled a preferred image format handler.
-            m_ui->kcfg_preferredImageFormat->setCurrentText(Settings::defaultPreferredImageFormatValue());
-        }
-    }
 
     m_ui->captureInstructionLabel->setText(CaptureInstructions::text(false));
     connect(m_ui->captureInstructionLabel, &QLabel::linkActivated, this, [this](const QString &link) {
@@ -196,4 +216,4 @@ void ImageSaveOptionsPage::updateImageCompressionQualityEnabled()
     m_ui->imageCompressionQualityHelpLable->setEnabled(enabled);
 }
 
-#include "moc_ImageSaveOptionsPage.cpp"
+#include "ImageSaveOptionsPage.moc"
