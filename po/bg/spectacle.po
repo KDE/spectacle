@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:04+0000\n"
-"PO-Revision-Date: 2026-11-29 11:53+0100\n"
+"PO-Revision-Date: 2026-12-06 14:14+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -2455,44 +2455,38 @@ msgid "%1 is not a valid mode for --record"
 msgstr "%1 не е валиден режим за --record"
 
 #: src/SpectacleCore.cpp:1319
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A screenshot was saved as '%1' to '%2' and the file path of the "
-#| "screenshot has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A screenshot was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the screenshot has been saved to your clipboard."
 msgstr ""
-"Екранната снимка беше запазена като „%1“ в „%2“ и пътя на файла е запазен в "
-"клипборда."
+"Екранната снимка беше запазена като „%1“ в „<a href='%2'>%3</a>“ и пътя до "
+"файла е запазен в клипборда."
 
 #: src/SpectacleCore.cpp:1325
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Pictures</a> folder."
-msgstr "Снимката на екрана беше запазена като „%1“ в папката Изображения."
+msgstr ""
+"Снимката на екрана беше запазена като „%1“ в папката <a "
+"href='%2'>Изображения</a>."
 
 #: src/SpectacleCore.cpp:1328
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Screenshots</a> folder."
-msgstr "Снимката на екрана беше запазена като „%1“ в папката Изображения."
+msgstr ""
+"Снимката на екрана беше запазена като „%1“ в папката <a href='%2'>Снимки на "
+"екрана</a>."
 
 #: src/SpectacleCore.cpp:1333
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A screenshot was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A screenshot was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Екранната снимка беше запазена като „%1“ в „%2“."
+msgstr "Екранната снимка беше запазена като „%1“ в „<a href='%2'>%3</a>“."
 
 #: src/SpectacleCore.cpp:1339
 #, kde-format
@@ -2500,43 +2494,34 @@ msgid "A screenshot was saved to your clipboard."
 msgstr "Екранната снимка беше запазена в клипборда."
 
 #: src/SpectacleCore.cpp:1345
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A recording was saved as '%1' to '%2' and the file path of the recording "
-#| "has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A recording was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the recording has been saved to your clipboard."
 msgstr ""
-"Записването беше запазено като „%1“ в „%2“ и пътят на файла е запазен в "
-"клипборда."
+"Записът е запазен като „%1“ в „<a href='%2'>%3</a>“ и пътят до файла е "
+"запазен в клипборда."
 
 #: src/SpectacleCore.cpp:1351
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid "A recording was saved as '%1' to your <a href='%2'>Videos</a> folder."
-msgstr "Записването беше запазено като „%1“ в папката Видео."
+msgstr "Записът е запазен като „%1“ в папката <a href='%2'>Видео</a>."
 
 #: src/SpectacleCore.cpp:1354
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A recording was saved as '%1' to your <a href='%2'>Screencasts</a> folder."
-msgstr "Записването беше запазено като „%1“ в папката Видео."
+msgstr ""
+"Записът беше запазен като „%1“ в папката <a href='%2'>Записи от екрана</a>."
 
 #: src/SpectacleCore.cpp:1357
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A recording was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A recording was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Записването беше запазено като „%1“ в „%2“."
+msgstr "Записът беше запазен като „%1“ в „<a href='%2'>%3</a>“."
 
 #: src/SpectacleCore.cpp:1372
 #, kde-format
@@ -2572,7 +2557,3 @@ msgstr "Animated WebP (по-добро от GIF)"
 msgctxt "@item:inlistbox Container/encoder"
 msgid "GIF (compatible, but inefficient)"
 msgstr "GIF (съвместимо, но неефективно)"
-
-#~ msgctxt "@info"
-#~ msgid "Please select a region before extracting text"
-#~ msgstr "Моля, изберете регион, преди да извлечете текст"
