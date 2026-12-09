@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: trunk-kf 5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:04+0000\n"
-"PO-Revision-Date: 2026-08-01 14:13+0300\n"
+"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"PO-Revision-Date: 2026-12-07 15:02+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "translatable folder name"
@@ -1474,6 +1474,36 @@ msgctxt "Preview of the user configured filename"
 msgid "Preview:"
 msgstr "Peržiūra:"
 
+#: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:203
+#, kde-format
+msgctxt "@info concise PNG format description"
+msgid "Lossless, high compatibility"
+msgstr ""
+
+#: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:207
+#, kde-format
+msgctxt "@info concise JPEG format description"
+msgid "Lossy, high compatibility"
+msgstr ""
+
+#: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:212
+#, kde-format
+msgctxt "@info concise WebP format description"
+msgid "Lossy or lossless, fair compatibility"
+msgstr ""
+
+#: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:217
+#, kde-format
+msgctxt "@info concise AVIF format description"
+msgid "Lossy or lossless, low compatibility"
+msgstr ""
+
+#: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:221
+#, kde-format
+msgctxt "@info concise JXL format description"
+msgid "Lossy or lossless, low compatibility"
+msgstr ""
+
 #: src/Gui/SettingsDialog/SaveOptionsUtils.h:40
 #, kde-kuit-format
 msgctxt "@info"
@@ -1862,14 +1892,13 @@ msgstr "Neįrašyta"
 #, kde-format
 msgctxt "@info"
 msgid "Saving image…"
-msgstr ""
+msgstr "Įrašomas paveikslas…"
 
 #: src/Gui/SpectacleWindow.cpp:286
-#, fuzzy, kde-format
-#| msgid "Copy image to clipboard"
+#, kde-format
 msgctxt "@info"
 msgid "Copying image to the clipboard…"
-msgstr "Kopijuoti paveikslą į iškarpinę"
+msgstr "Paveikslas kopijuojamas į iškarpinę…"
 
 #: src/Gui/UndoRedoGroup.qml:31
 #, kde-format
@@ -1964,12 +1993,10 @@ msgid "Bad height for KWin screenshot: %1"
 msgstr "Blogas KWin ekrano kopijos aukštis: %1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:138
-#, fuzzy, kde-format
-#| msgctxt "@info, %1 is the width"
-#| msgid "Bad width for KWin screenshot: %1"
+#, kde-format
 msgctxt "@info, %1 is the stride"
 msgid "Bad stride for KWin screenshot: %1"
-msgstr "Blogas KWin ekrano kopijos plotis: %1"
+msgstr "Bloga KWin ekrano kopijos pažanga: %1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:145
 #, kde-format
@@ -1980,7 +2007,7 @@ msgstr "Blogas KWin ekrano kopijos formatas: %1"
 #: src/Platforms/ImagePlatformKWin.cpp:150
 #, kde-format
 msgid "mmap() failed: %1"
-msgstr ""
+msgstr "mmap() patyrė nesėkmę: %1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:257
 #, kde-format
@@ -2451,44 +2478,38 @@ msgid "%1 is not a valid mode for --record"
 msgstr "%1 nėra tinkama --record veiksena"
 
 #: src/SpectacleCore.cpp:1319
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A screenshot was saved as '%1' to '%2' and the file path of the "
-#| "screenshot has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A screenshot was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the screenshot has been saved to your clipboard."
 msgstr ""
-"Ekrano kopijai buvo suteiktas pavadinimas „%1“ ir ji įrašyta į „%2“, o "
-"ekrano kopijos failo kelias įrašytas į iškarpinę."
+"Ekrano kopija buvo įrašyta kaip „%1“ į „<a href='%2'>%3</a>“, o ekrano "
+"kopijos failo kelias įrašytas į iškarpinę."
 
 #: src/SpectacleCore.cpp:1325
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Pictures</a> folder."
-msgstr "Ekrano kopija buvo įrašyta į jūsų Paveikslų aplanką kaip „%1“."
+msgstr ""
+"Ekrano kopija buvo įrašyta kaip „%1“ į jūsų <a href='%2'>Paveikslų</a> "
+"aplanką."
 
 #: src/SpectacleCore.cpp:1328
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Screenshots</a> folder."
-msgstr "Ekrano kopija buvo įrašyta į jūsų Paveikslų aplanką kaip „%1“."
+msgstr ""
+"Ekrano kopija buvo įrašyta kaip „%1“ į jūsų <a href='%2'>Ekrano kopijų</a> "
+"aplanką."
 
 #: src/SpectacleCore.cpp:1333
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A screenshot was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A screenshot was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Ekrano kopija buvo įrašyta į „%2“ kaip „%1“."
+msgstr "Ekrano kopija buvo įrašyta kaip „%1“ į „<a href='%2'>%3</a>“."
 
 #: src/SpectacleCore.cpp:1339
 #, kde-format
@@ -2496,43 +2517,37 @@ msgid "A screenshot was saved to your clipboard."
 msgstr "Ekrano kopija buvo įrašyta į jūsų iškarpinę."
 
 #: src/SpectacleCore.cpp:1345
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A recording was saved as '%1' to '%2' and the file path of the recording "
-#| "has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A recording was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the recording has been saved to your clipboard."
 msgstr ""
-"Ekrano įrašui buvo suteiktas pavadinimas „%1“ ir jis įrašytas į „%2“, o "
-"ekrano įrašo failo kelias įrašytas į iškarpinę."
+"Ekrano įrašas buvo įrašytas kaip „%1“ į „<a href='%2'>%3</a>“, o ekrano "
+"įrašo failo kelias įrašytas į iškarpinę."
 
 #: src/SpectacleCore.cpp:1351
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid "A recording was saved as '%1' to your <a href='%2'>Videos</a> folder."
-msgstr "Ekrano įrašas buvo įrašytas į jūsų Vaizdo įrašų aplanką kaip „%1“."
+msgstr ""
+"Ekrano įrašas buvo įrašytas kaip „%1“ į jūsų <a href='%2'>Vaizdo įrašų</a> "
+"aplanką."
 
 #: src/SpectacleCore.cpp:1354
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A recording was saved as '%1' to your <a href='%2'>Screencasts</a> folder."
-msgstr "Ekrano įrašas buvo įrašytas į jūsų Vaizdo įrašų aplanką kaip „%1“."
+msgstr ""
+"Ekrano įrašas buvo įrašytas kaip „%1“ į jūsų <a href='%2'>Ekrano įrašų</a> "
+"aplanką."
 
 #: src/SpectacleCore.cpp:1357
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A recording was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A recording was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Ekrano įrašas buvo įrašytas į „%2“ kaip „%1“."
+msgstr "Ekrano įrašas buvo įrašytas kaip „%1“ į „<a href='%2'>%3</a>“."
 
 #: src/SpectacleCore.cpp:1372
 #, kde-format
