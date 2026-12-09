@@ -7,6 +7,7 @@
 #include "ExportManager.h"
 #include "DebugUtils.h"
 #include "ImageMetaData.h"
+#include "Gui/SettingsDialog/SettingsUtils.h"
 #include "settings.h"
 
 #include <QApplication>
@@ -494,18 +495,8 @@ bool ExportManager::Private::writeImage(QIODevice *device, const QByteArray &suf
     // From looking at how QImageWriter handles the built-in supported formats internally,
     // "format" basically means the file extension, not the mimetype.
     QImageWriter imageWriter(device, suffix);
-    if (imageWriter.supportsOption(QImageIOHandler::Quality)) {
-        imageWriter.setQuality(Settings::imageCompressionQuality());
-    }
-    /** Set compression 50 if the format is png. Otherwise if no compression value is specified
-     *  it will fallback to using quality (QTBUG-43618) and produce huge files.
-     *  See also qpnghandler.cpp#n1075. The other formats that do compression seem to have it
-     *  enabled by default and only disabled if compression is set to 0, also any value except 0
-     *  has the same effect for them.
-     */
-    if (suffix == "png") {
-        imageWriter.setCompression(50);
-    }
+    imageWriter.setQuality(imageQuality(Settings::self(), suffix));
+    imageWriter.setCompression(imageCompression(Settings::self(), suffix));
     if (!(imageWriter.canWrite())) {
         Q_EMIT q->errorMessage(i18nc("%1 is an error message", "QImageWriter cannot write image: %1", imageWriter.errorString()));
         return false;
@@ -761,9 +752,8 @@ void ExportManager::exportImage(ExportManager::Actions actions, QUrl url)
                 QBuffer buffer(&encodedImage);
                 buffer.open(QIODevice::WriteOnly);
                 QImageWriter writer(&buffer, preferredFormat.toLatin1());
-                if (preferredFormat != u"png" && writer.supportsOption(QImageIOHandler::Quality)) {
-                    writer.setQuality(Settings::imageCompressionQuality());
-                }
+                writer.setQuality(imageQuality(Settings::self(), writer.format()));
+                writer.setCompression(imageCompression(Settings::self(), writer.format()));
                 writer.write(image);
             }
             // Set first so that it gets chosen first.

@@ -143,18 +143,46 @@
         </code>
         <default code="true">defaultImageSaveLocation</default>
     </entry>
-    <entry name="imageCompressionQuality" type="UInt">
-        <label>Compression quality for lossy file formats</label>
-        <default>90</default>
-        <min>0</min>
-        <max>100</max>
-    </entry>
     <entry name="preferredImageFormat" type="String">
         <!--This is a string because the available formats
         come from QImageWriter::supportedImageFormats()-->
         <label>Default save image format</label>
         <default>png</default>
     </entry>
+    <!--QImageIOHandler subclasses typically reset to default quality level with
+    -1, use 0 as the minimum and 100 as the maximum.-->
+    <entry name="jpegImageQuality" type="Int">
+        <label>JPEG quality level</label>
+        <default>-1</default>
+        <min>-1</min>
+        <max>100</max>
+    </entry>
+    <entry name="webpImageQuality" type="Int">
+        <label>WebP quality level</label>
+        <default>100</default>
+        <min>-1</min>
+        <max>100</max>
+    </entry>
+    <entry name="avifImageQuality" type="Int">
+        <label>AVIF quality level</label>
+        <default>80</default>
+        <min>-1</min>
+        <max>100</max>
+    </entry>
+    <entry name="jxlImageQuality" type="Int">
+        <label>JXL quality level</label>
+        <default>100</default>
+        <min>-1</min>
+        <max>100</max>
+    </entry>
+    <entry name="pngImageCompression" type="Int">
+        <label>Image format compression level</label>
+        <default>-1</default>
+        <min>-1</min>
+        <max>100</max>
+    </entry>
+    <!--If QWebpHandler supported CompressionRatio, the default level would
+    probably be 70 because libwebp defaults to that when lossless.-->
     <entry name="imageFilenameTemplate" type="String">
         <label>The filename template used when saving screenshots</label>
         <default code="true">

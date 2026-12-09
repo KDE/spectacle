@@ -27,3 +27,25 @@ inline QString onceTranslatedString(KConfigSkeleton *kcs, const QString &groupNa
     }
     return entry;
 }
+
+inline int imageQuality(KConfigSkeleton *kcs, QByteArrayView format)
+{
+    const QByteArray propertyName = format % "ImageQuality";
+    const auto varValue = kcs->property(propertyName.data());
+    if (varValue.typeId() != QMetaType::Int) {
+        return -1;
+    }
+    const auto intValue = varValue.toInt();
+    return intValue < 0 || intValue > 100 ? -1 : intValue;
+}
+
+inline int imageCompression(KConfigSkeleton *kcs, QByteArrayView format)
+{
+    const QByteArray propertyName = format % "ImageCompression";
+    const auto varValue = kcs->property(propertyName.data());
+    if (varValue.typeId() != QMetaType::Int) {
+        return -1;
+    }
+    const auto intValue = varValue.toInt();
+    return intValue < 0 || intValue > 100 ? -1 : intValue;
+}

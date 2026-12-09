@@ -34,31 +34,6 @@ enum ImageFormatRoles {
     QMimeTypeRole,
 };
 
-static QStringList getFormatsWithoutQuality()
-{
-    static QStringList formatsWithoutQuality;
-    if (!formatsWithoutQuality.empty()) {
-        return formatsWithoutQuality;
-    }
-
-    formatsWithoutQuality.push_back(u"PNG"_s);
-    formatsWithoutQuality.push_back(u"EXR"_s);
-
-    const auto formats = QImageWriter::supportedImageFormats();
-    QBuffer buffer;
-    buffer.open(QBuffer::ReadWrite);
-    QImageWriter writer(&buffer, "");
-    for (const auto &format : formats) {
-        writer.setDevice(&buffer);
-        writer.setFormat(format);
-        if (!writer.supportsOption(QImageIOHandler::Quality)) {
-            formatsWithoutQuality.push_back(QString::fromLatin1(format));
-        }
-    }
-
-    return formatsWithoutQuality;
-}
-
 class FormatItemWidget : public QWidget
 {
     Q_OBJECT
@@ -118,17 +93,6 @@ ImageSaveOptionsPage::ImageSaveOptionsPage(QWidget *parent)
     , m_ui(new Ui_ImageSaveOptions)
 {
     m_ui->setupUi(this);
-
-    m_ui->imageCompressionQualityHelpLable->setFont(QFontDatabase::systemFont(QFontDatabase::SmallestReadableFont));
-    const int sliderSpinboxHeightDiff = m_ui->qualitySpinner->sizeHint().height() - m_ui->kcfg_imageCompressionQuality->sizeHint().height();
-    const int smallLabelLineEditHeightDiff =
-        m_ui->kcfg_imageFilenameTemplate->sizeHint().height() - m_ui->imageCompressionQualityHelpLable->sizeHint().height();
-    m_ui->qualityVLayout->setContentsMargins({
-        0,
-        std::max(0, qRound(sliderSpinboxHeightDiff / 2.0)),
-        0,
-        std::max(0, qRound(smallLabelLineEditHeightDiff / 2.0)),
-    });
 
     connect(m_ui->kcfg_imageFilenameTemplate, &QLineEdit::textEdited, this, [&](const QString &newText) {
         const auto lastDot = newText.lastIndexOf(u'.');
@@ -198,27 +162,27 @@ ImageSaveOptionsPage::ImageSaveOptionsPage(QWidget *parent)
         };
         // provided by qtbase
         pushItem("image/png"_L1, //
-                 "PNG"_L1,
+                 i18nc("@item:inlistbox", "PNG"),
                  i18nc("@info concise PNG format description", //
-                       "Lossless, high compatibility"));
+                       "Best quality (lossless), best compatibility, large file size"));
         pushItem("image/jpeg"_L1, //
-                 "JPEG"_L1,
+                 i18nc("@item:inlistbox", "JPEG"),
                  i18nc("@info concise JPEG format description", //
-                       "Lossy, high compatibility"));
+                       "Low quality, high compatibility, medium file size"));
         // provided by qtimageformats
         pushItem("image/webp"_L1, //
-                 "WebP"_L1,
+                 i18nc("@item:inlistbox", "WebP"),
                  i18nc("@info concise WebP format description", //
-                       "Lossy or lossless, fair compatibility"));
+                       "Best quality (lossless), fair compatibility, small file size"));
         // provided by kimageformats
         pushItem("image/avif"_L1, //
-                 "AVIF"_L1,
+                 i18nc("@item:inlistbox", "AVIF"),
                  i18nc("@info concise AVIF format description", //
-                       "Lossy or lossless, low compatibility"));
+                       "Good quality, low compatibility, very small file size"));
         pushItem("image/jxl"_L1, //
-                 "JXL"_L1,
+                 i18nc("@item:inlistbox", "JXL"),
                  i18nc("@info concise JXL format description", //
-                       "Lossy or lossless, low compatibility"));
+                       "Best quality (lossless), low compatibility, medium file size"));
         if (auto i = comboBox->findData(Settings::preferredImageFormat(), Qt::MatchExactly); i == -1) {
             const auto count = model->rowCount();
             for (i = 0; i < count; ++i) {
@@ -244,8 +208,6 @@ ImageSaveOptionsPage::ImageSaveOptionsPage(QWidget *parent)
         view->setSizeAdjustPolicy(QAbstractItemView::AdjustToContents);
     }
     connect(m_ui->kcfg_preferredImageFormat, &QComboBox::currentTextChanged, this, &ImageSaveOptionsPage::updateFilenamePreview);
-    connect(m_ui->kcfg_preferredImageFormat, &QComboBox::currentTextChanged, this, &ImageSaveOptionsPage::updateImageCompressionQualityEnabled);
-    updateImageCompressionQualityEnabled();
 
     m_ui->captureInstructionLabel->setText(CaptureInstructions::text(false));
     connect(m_ui->captureInstructionLabel, &QLabel::linkActivated, this, [this](const QString &link) {
@@ -266,17 +228,6 @@ void ImageSaveOptionsPage::updateFilenamePreview()
     const auto qMimeType = m_ui->kcfg_preferredImageFormat->currentData(QMimeTypeRole).value<QMimeType>();
     const auto templateBasename = m_ui->kcfg_imageFilenameTemplate->text();
     ::updateFilenamePreview(m_ui->preview, templateBasename + u'.' + qMimeType.preferredSuffix(), Settings::imageSaveLocation());
-}
-
-void ImageSaveOptionsPage::updateImageCompressionQualityEnabled()
-{
-    const auto formatsWithoutQuality = getFormatsWithoutQuality();
-    const bool enabled = !formatsWithoutQuality.contains(m_ui->kcfg_preferredImageFormat->currentText(), Qt::CaseInsensitive);
-
-    m_ui->qualityLabel->setEnabled(enabled);
-    m_ui->kcfg_imageCompressionQuality->setEnabled(enabled);
-    m_ui->qualitySpinner->setEnabled(enabled);
-    m_ui->imageCompressionQualityHelpLable->setEnabled(enabled);
 }
 
 #include "ImageSaveOptionsPage.moc"
