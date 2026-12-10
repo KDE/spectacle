@@ -26,6 +26,10 @@ your system's installed KWin. To work around this, you can either also build
 KWin from source, or use the `KWIN_SCREENSHOT_NO_PERMISSION_CHECKS=1`/\
 `KWIN_WAYLAND_NO_PERMISSION_CHECKS=1` environment variables in your session.
 
+If you want to use Spectacle to record itself, use the `--new-instance` option
+to launch the instance of Spectacle you want to capture, and then use the usual
+keyboard shortcuts to launch the instance that does the capturing.
+
 ## Release Schedule
 
 Spectacle is released by KDE's release service and has three
