@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: spectacle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:09+0000\n"
-"PO-Revision-Date: 2026-11-19 09:26+0100\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -1488,31 +1488,31 @@ msgstr "Pregled:"
 #, kde-format
 msgctxt "@info concise PNG format description"
 msgid "Lossless, high compatibility"
-msgstr ""
+msgstr "Bez gubitaka, visoka saglasnost"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:207
 #, kde-format
 msgctxt "@info concise JPEG format description"
 msgid "Lossy, high compatibility"
-msgstr ""
+msgstr "Sa gubicima, visoka saglasnost"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:212
 #, kde-format
 msgctxt "@info concise WebP format description"
 msgid "Lossy or lossless, fair compatibility"
-msgstr ""
+msgstr "Sa gubicima ili bez njih, umerena saglasnost"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:217
 #, kde-format
 msgctxt "@info concise AVIF format description"
 msgid "Lossy or lossless, low compatibility"
-msgstr ""
+msgstr "Sa gubicima ili bez njih, niska saglasnost"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:221
 #, kde-format
 msgctxt "@info concise JXL format description"
 msgid "Lossy or lossless, low compatibility"
-msgstr ""
+msgstr "Sa gubicima ili bez njih, niska saglasnost"
 
 #: src/Gui/SettingsDialog/SaveOptionsUtils.h:40
 #, kde-kuit-format
@@ -1907,14 +1907,13 @@ msgstr "Nesačuvano"
 #, kde-format
 msgctxt "@info"
 msgid "Saving image…"
-msgstr ""
+msgstr "Upisujem sliku…"
 
 #: src/Gui/SpectacleWindow.cpp:286
-#, fuzzy, kde-format
-#| msgid "Copy image to clipboard"
+#, kde-format
 msgctxt "@info"
 msgid "Copying image to the clipboard…"
-msgstr "kopiraj sliku u klipbord"
+msgstr "Kopiram sliku u klipbord…"
 
 #: src/Gui/UndoRedoGroup.qml:31
 #, kde-format
@@ -2493,44 +2492,35 @@ msgid "%1 is not a valid mode for --record"
 msgstr "%1 nije ispravan režim za --record"
 
 #: src/SpectacleCore.cpp:1319
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A screenshot was saved as '%1' to '%2' and the file path of the "
-#| "screenshot has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A screenshot was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the screenshot has been saved to your clipboard."
 msgstr ""
-"Snimak je sačuvan kao „%1“ u „%2“, a putanja fajla snimka je sačuvana u "
-"klipbord."
+"Snimak je sačuvan kao „%1“ u „<a href='%2'>%3</a>“, a putanja fajla snimka "
+"je sačuvana u klipbord."
 
 #: src/SpectacleCore.cpp:1325
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Pictures</a> folder."
-msgstr "Snimak je sačuvan kao „%1“ u vašoj fascikli slika."
+msgstr "Snimak je sačuvan kao „%1“ u vašoj fascikli <a href='%2'>slika</a>."
 
 #: src/SpectacleCore.cpp:1328
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Screenshots</a> folder."
-msgstr "Snimak je sačuvan kao „%1“ u vašoj fascikli slika."
+msgstr ""
+"Snimak je sačuvan kao „%1“ u vašoj fascikli <a href='%2'>snimaka ekrana</a>."
 
 #: src/SpectacleCore.cpp:1333
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A screenshot was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A screenshot was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Snimak je sačuvan kao „%1“ u „%2“."
+msgstr "Snimak je sačuvan kao „%1“ u „<a href='%2'>%3</a>“."
 
 #: src/SpectacleCore.cpp:1339
 #, kde-format
@@ -2538,43 +2528,35 @@ msgid "A screenshot was saved to your clipboard."
 msgstr "Snimak je sačuvan u klipbord."
 
 #: src/SpectacleCore.cpp:1345
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A recording was saved as '%1' to '%2' and the file path of the recording "
-#| "has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A recording was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the recording has been saved to your clipboard."
 msgstr ""
-"Snimak je sačuvan kao „%1“ u „%2“, a putanja fajla snimka je sačuvana u "
-"klipbord."
+"Snimak je sačuvan kao „%1“ u „<a href='%2'>%3</a>“, a putanja fajla snimka "
+"je sačuvana u klipbord."
 
 #: src/SpectacleCore.cpp:1351
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid "A recording was saved as '%1' to your <a href='%2'>Videos</a> folder."
-msgstr "Snimak je sačuvan kao „%1“ u vašoj fascikli videa."
+msgstr "Snimak je sačuvan kao „%1“ u vašoj fascikli <a href='%2'>videa</a>."
 
 #: src/SpectacleCore.cpp:1354
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A recording was saved as '%1' to your <a href='%2'>Screencasts</a> folder."
-msgstr "Snimak je sačuvan kao „%1“ u vašoj fascikli videa."
+msgstr ""
+"Snimak je sačuvan kao „%1“ u vašoj fascikli <a href='%2'>video snimaka "
+"ekrana</a>."
 
 #: src/SpectacleCore.cpp:1357
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A recording was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A recording was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Snimak je sačuvan kao „%1“ u „%2“."
+msgstr "Snimak je sačuvan kao „%1“ u „<a href='%2'>%3</a>“."
 
 #: src/SpectacleCore.cpp:1372
 #, kde-format
@@ -2611,7 +2593,3 @@ msgstr "animirani WebP (bolji od GIF‑a)"
 msgctxt "@item:inlistbox Container/encoder"
 msgid "GIF (compatible, but inefficient)"
 msgstr "format GIF (saglasan, ali neefikasan)"
-
-#~ msgctxt "@info"
-#~ msgid "Please select a region before extracting text"
-#~ msgstr "Izaberite oblast pre izvlačenja teksta"
