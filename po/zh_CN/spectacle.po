@@ -1432,31 +1432,31 @@ msgstr "预览："
 #, kde-format
 msgctxt "@info concise PNG format description"
 msgid "Lossless, high compatibility"
-msgstr ""
+msgstr "无损压缩，兼容性良好"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:207
 #, kde-format
 msgctxt "@info concise JPEG format description"
 msgid "Lossy, high compatibility"
-msgstr ""
+msgstr "有损压缩，兼容性良好"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:212
 #, kde-format
 msgctxt "@info concise WebP format description"
 msgid "Lossy or lossless, fair compatibility"
-msgstr ""
+msgstr "无损或有损压缩，兼容性一般"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:217
 #, kde-format
 msgctxt "@info concise AVIF format description"
 msgid "Lossy or lossless, low compatibility"
-msgstr ""
+msgstr "无损或有损压缩，兼容性较差"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:221
 #, kde-format
 msgctxt "@info concise JXL format description"
 msgid "Lossy or lossless, low compatibility"
-msgstr ""
+msgstr "无损或有损压缩，兼容性较差"
 
 #: src/Gui/SettingsDialog/SaveOptionsUtils.h:40
 #, kde-kuit-format
@@ -2403,42 +2403,37 @@ msgid "%1 is not a valid mode for --record"
 msgstr "%1 不是 --record 参数的有效模式"
 
 #: src/SpectacleCore.cpp:1319
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A screenshot was saved as '%1' to '%2' and the file path of the "
-#| "screenshot has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A screenshot was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the screenshot has been saved to your clipboard."
-msgstr "屏幕截图已经使用名称“%1”保存到了“%2”，该截图的文件路径已保存到剪贴板。"
+msgstr ""
+"屏幕截图已保存到“<a href='%2'>%3</a>”，文件名为“%1”。该截图的文件路径已保存到"
+"剪贴板。"
 
 #: src/SpectacleCore.cpp:1325
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Pictures</a> folder."
-msgstr "屏幕截图已保存到你的图片文件夹，文件名为“%1”。"
+msgstr ""
+"屏幕截图已保存到您的<a href='%2'>图片 (Pictures)</a> 文件夹，文件名为“%1”。"
 
 #: src/SpectacleCore.cpp:1328
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Screenshots</a> folder."
-msgstr "屏幕截图已保存到你的图片文件夹，文件名为“%1”。"
+msgstr ""
+"屏幕截图已保存到您的<a href='%2'>屏幕截图 (Screenshots)</a> 文件夹，文件名"
+"为“%1”。"
 
 #: src/SpectacleCore.cpp:1333
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A screenshot was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A screenshot was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "屏幕截图已保存到文件夹“%2”，文件名为“%1”。"
+msgstr "屏幕截图已保存到文件夹“<a href='%2'>%3</a>”，文件名为“%1”。"
 
 #: src/SpectacleCore.cpp:1339
 #, kde-format
@@ -2446,41 +2441,36 @@ msgid "A screenshot was saved to your clipboard."
 msgstr "屏幕截图已保存到剪贴板。"
 
 #: src/SpectacleCore.cpp:1345
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A recording was saved as '%1' to '%2' and the file path of the recording "
-#| "has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A recording was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the recording has been saved to your clipboard."
-msgstr "屏幕录像已经使用名称“%1”保存到了“%2”，该录像的文件路径已保存到剪贴板。"
+msgstr ""
+"屏幕录像已保存到“<a href='%2'>%3</a>”，文件名为“%1”。该录像的文件路径已保存到"
+"剪贴板。"
 
 #: src/SpectacleCore.cpp:1351
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid "A recording was saved as '%1' to your <a href='%2'>Videos</a> folder."
-msgstr "屏幕录像已保存到你的视频文件夹，文件名为“%1”。"
+msgstr ""
+"屏幕录像已保存到您的<a href='%2'>视频 (Videos)</a> 文件夹，文件名为“%1”。"
 
 #: src/SpectacleCore.cpp:1354
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A recording was saved as '%1' to your <a href='%2'>Screencasts</a> folder."
-msgstr "屏幕录像已保存到你的视频文件夹，文件名为“%1”。"
+msgstr ""
+"屏幕录像已保存到您的<a href='%2'>屏幕录像 (Screencasts)</a> 文件夹，文件名"
+"为“%1”。"
 
 #: src/SpectacleCore.cpp:1357
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A recording was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A recording was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "屏幕录像已保存到文件夹“%2”，文件名为“%1”。"
+msgstr "屏幕录像已保存到文件夹“<a href='%2'>%3</a>”，文件名为“%1”。"
 
 #: src/SpectacleCore.cpp:1372
 #, kde-format
@@ -2516,7 +2506,3 @@ msgstr "动态 WebP (优于 GIF)"
 msgctxt "@item:inlistbox Container/encoder"
 msgid "GIF (compatible, but inefficient)"
 msgstr "GIF (兼容性好但低效)"
-
-#~ msgctxt "@info"
-#~ msgid "Please select a region before extracting text"
-#~ msgstr "请先选择要提取文本的区域"

@@ -1465,31 +1465,31 @@ msgstr "Náhľad:"
 #, kde-format
 msgctxt "@info concise PNG format description"
 msgid "Lossless, high compatibility"
-msgstr ""
+msgstr "Bezstratový, vysoká kompatibilita"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:207
 #, kde-format
 msgctxt "@info concise JPEG format description"
 msgid "Lossy, high compatibility"
-msgstr ""
+msgstr "Stratový, vysoká kompatibilita"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:212
 #, kde-format
 msgctxt "@info concise WebP format description"
 msgid "Lossy or lossless, fair compatibility"
-msgstr ""
+msgstr "Stratový alebo bezstratový, slušná kompatibilita"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:217
 #, kde-format
 msgctxt "@info concise AVIF format description"
 msgid "Lossy or lossless, low compatibility"
-msgstr ""
+msgstr "Stratový alebo bezstratový, nízka kompatibilita"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:221
 #, kde-format
 msgctxt "@info concise JXL format description"
 msgid "Lossy or lossless, low compatibility"
-msgstr ""
+msgstr "Stratový alebo bezstratový, nízka kompatibilita"
 
 #: src/Gui/SettingsDialog/SaveOptionsUtils.h:40
 #, kde-kuit-format
@@ -1875,14 +1875,13 @@ msgstr "Neuložené"
 #, kde-format
 msgctxt "@info"
 msgid "Saving image…"
-msgstr ""
+msgstr "Ukladá sa obrázok…"
 
 #: src/Gui/SpectacleWindow.cpp:286
-#, fuzzy, kde-format
-#| msgid "Copy image to clipboard"
+#, kde-format
 msgctxt "@info"
 msgid "Copying image to the clipboard…"
-msgstr "Skopírovať obrázok do schránky"
+msgstr "Obrázok sa kopíruje do schránky…"
 
 #: src/Gui/UndoRedoGroup.qml:31
 #, kde-format
@@ -2461,44 +2460,38 @@ msgid "%1 is not a valid mode for --record"
 msgstr "%1 nie je platný režim pre --record"
 
 #: src/SpectacleCore.cpp:1319
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A screenshot was saved as '%1' to '%2' and the file path of the "
-#| "screenshot has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A screenshot was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the screenshot has been saved to your clipboard."
 msgstr ""
-"Snímka obrazovky bola uložená ako '%1' do '%2' a cesta k súboru snímky "
-"obrazovky bola uložená do schránky."
+"Snímka obrazovky bola uložená ako '%1' do '<a href='%2'>%3</a>' a cesta k "
+"súboru snímky obrazovky bola uložená do schránky."
 
 #: src/SpectacleCore.cpp:1325
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Pictures</a> folder."
-msgstr "Snímka obrazovky bola uložená ako '%1' do vášho priečinka s obrázkami."
+msgstr ""
+"Snímka obrazovky bola uložená ako '%1' do vášho priečinka <a "
+"href='%2'>Obrázky</a>."
 
 #: src/SpectacleCore.cpp:1328
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Screenshots</a> folder."
-msgstr "Snímka obrazovky bola uložená ako '%1' do vášho priečinka s obrázkami."
+msgstr ""
+"Snímka obrazovky bola uložená ako '%1' do vášho priečinka <a "
+"href='%2'>Snímky obrazovky</a>."
 
 #: src/SpectacleCore.cpp:1333
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A screenshot was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A screenshot was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Snímka obrazovky bola uložená ako '%1' do '%2'."
+msgstr "Snímka obrazovky bola uložená ako '%1' do '<a href='%2'>%3</a>'."
 
 #: src/SpectacleCore.cpp:1339
 #, kde-format
@@ -2506,43 +2499,36 @@ msgid "A screenshot was saved to your clipboard."
 msgstr "Snímka obrazovky bola uložená do vašej schránky."
 
 #: src/SpectacleCore.cpp:1345
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A recording was saved as '%1' to '%2' and the file path of the recording "
-#| "has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A recording was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the recording has been saved to your clipboard."
 msgstr ""
-"Nahrávka bola uložená ako '%1' do '%2' a cesta k súboru nahrávky bola "
-"uložená do schránky."
+"Nahrávka bola uložená ako '%1' do '<a href='%2'>%3</a>' a cesta k súboru "
+"nahrávky bola uložená do schránky."
 
 #: src/SpectacleCore.cpp:1351
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid "A recording was saved as '%1' to your <a href='%2'>Videos</a> folder."
-msgstr "Nahrávka bola uložená ako '%1' do priečinka Videá."
+msgstr ""
+"Nahrávka bola uložená ako '%1' do vášho priečinka <a href='%2'>Videá</a>."
 
 #: src/SpectacleCore.cpp:1354
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A recording was saved as '%1' to your <a href='%2'>Screencasts</a> folder."
-msgstr "Nahrávka bola uložená ako '%1' do priečinka Videá."
+msgstr ""
+"Nahrávka bola uložená ako '%1' do vášho priečinka <a href='%2'>Záznamy "
+"obrazovky</a>."
 
 #: src/SpectacleCore.cpp:1357
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A recording was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A recording was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Záznam bol uložený ako '%1' do '%2'."
+msgstr "Nahrávka bola uložená ako '%1' do '<a href='%2'>%3</a>'."
 
 #: src/SpectacleCore.cpp:1372
 #, kde-format
