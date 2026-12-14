@@ -49,28 +49,28 @@ class LastCaptureModeTest(unittest.TestCase):
 
 
     def test_set_capture_mode(self) -> None:
-        self.driver = get_driver(app_command=f"{APP_COMMAND} --launchonly")
-        self.driver.find_element(by=AppiumBy.NAME, value="Rectangular Region").click()
-        self.driver.find_element(by=AppiumBy.NAME, value="Accept").click()
-        self.driver.quit()
+        driver = get_driver(app_command=f"{APP_COMMAND} --launchonly")
+        driver.find_element(by=AppiumBy.NAME, value="Rectangular Region").click()
+        driver.find_element(by=AppiumBy.NAME, value="Accept").click()
+        driver.quit()
         self.assertEqual(read_config("GuiConfig", "captureMode").stdout.rstrip(), b"0") # RectangularRegion
 
 
     def test_use_capture_mode(self) -> None:
-        self.driver = get_driver()
+        driver = get_driver()
         # Find an element only visible in receptacle capture windows to verify
         # that the correct capture mode was selected.
-        elements = self.driver.find_elements(by=AppiumBy.NAME, value="Accept")
+        elements = driver.find_elements(by=AppiumBy.NAME, value="Accept")
         self.assertGreater(len(elements), 0)
-        self.driver.quit()
+        driver.quit()
 
 
     def test_next_capture_mode(self) -> None:
-        self.driver = get_driver()
-        self.driver.find_element(by=AppiumBy.NAME, value="Accept").click()
-        self.driver.find_element(by=AppiumBy.NAME, value="New Screenshot").click()
-        self.driver.find_element(by=AppiumBy.NAME, value="Active Window").click()
-        self.driver.quit()
+        driver = get_driver()
+        driver.find_element(by=AppiumBy.NAME, value="Accept").click()
+        driver.find_element(by=AppiumBy.NAME, value="New Screenshot").click()
+        driver.find_element(by=AppiumBy.NAME, value="Active Window").click()
+        driver.quit()
         self.assertEqual(read_config("GuiConfig", "captureMode").stdout.rstrip(), b"4") # ActiveWindow
 
 
