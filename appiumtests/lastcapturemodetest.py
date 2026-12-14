@@ -11,7 +11,7 @@ from appium import webdriver
 from appium.options.common.base import AppiumOptions
 from appium.webdriver.common.appiumby import AppiumBy
 
-APP_COMMAND: Final = "spectacle --testmode"
+APP_COMMAND: Final = "spectacle --new-instance --testmode"
 CONFIG_FILE: Final = "~/.qttest/config/spectaclerc"
 
 
