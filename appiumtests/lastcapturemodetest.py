@@ -10,6 +10,8 @@ from typing import Final
 from appium import webdriver
 from appium.options.common.base import AppiumOptions
 from appium.webdriver.common.appiumby import AppiumBy
+from selenium.webdriver.common.action_chains import ActionChains
+from selenium.webdriver.common.keys import Keys
 
 APP_COMMAND: Final = "spectacle --new-instance --testmode"
 CONFIG_FILE: Final = "~/.qttest/config/spectaclerc"
@@ -50,8 +52,12 @@ class LastCaptureModeTest(unittest.TestCase):
 
     def test_set_capture_mode(self) -> None:
         driver = get_driver(app_command=f"{APP_COMMAND} --launchonly")
-        driver.find_element(by=AppiumBy.NAME, value="Rectangular Region").click()
-        driver.find_element(by=AppiumBy.NAME, value="Accept").click()
+        self.assertEqual(len(driver.find_elements(by=AppiumBy.ACCESSIBILITY_ID, value="dialog_page_root")), 1)
+        driver.find_element(by=AppiumBy.ACCESSIBILITY_ID, value="rectangular_region_button").click()
+        self.assertEqual(len(driver.find_elements(by=AppiumBy.ACCESSIBILITY_ID, value="capture_overlay_root")), 1)
+        ActionChains(driver).key_down(Keys.RETURN).key_up(Keys.RETURN).perform()
+        self.assertEqual(len(driver.find_elements(by=AppiumBy.ACCESSIBILITY_ID, value="viewer_page_root")), 1)
+        ActionChains(driver).key_down(Keys.ESCAPE).key_up(Keys.ESCAPE).perform()
         driver.quit()
         self.assertEqual(read_config("GuiConfig", "captureMode").stdout.rstrip(), b"0") # RectangularRegion
 
@@ -60,14 +66,17 @@ class LastCaptureModeTest(unittest.TestCase):
         driver = get_driver()
         # Find an element only visible in receptacle capture windows to verify
         # that the correct capture mode was selected.
-        elements = driver.find_elements(by=AppiumBy.NAME, value="Accept")
-        self.assertGreater(len(elements), 0)
+        self.assertEqual(len(driver.find_element(by=AppiumBy.ACCESSIBILITY_ID, value="capture_overlay_root")), 1)
+        ActionChains(driver).key_down(Keys.ESCAPE).key_up(Keys.ESCAPE).perform()
         driver.quit()
 
 
     def test_next_capture_mode(self) -> None:
         driver = get_driver(app_command=f"{APP_COMMAND} --launchonly")
-        driver.find_element(by=AppiumBy.NAME, value="Active Window").click()
+        self.assertEqual(len(driver.find_elements(by=AppiumBy.ACCESSIBILITY_ID, value="dialog_page_root")), 1)
+        driver.find_element(by=AppiumBy.ACCESSIBILITY_ID, value="active_window_button").click()
+        self.assertEqual(len(driver.find_elements(by=AppiumBy.ACCESSIBILITY_ID, value="viewer_page_root")), 1)
+        ActionChains(driver).key_down(Keys.ESCAPE).key_up(Keys.ESCAPE).perform()
         driver.quit()
         self.assertEqual(read_config("GuiConfig", "captureMode").stdout.rstrip(), b"4") # ActiveWindow
 
