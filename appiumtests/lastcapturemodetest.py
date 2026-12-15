@@ -44,10 +44,10 @@ class LastCaptureModeTest(unittest.TestCase):
         # Enable "Use last-used capture mode" setting.
         write_config("General", "launchAction", "UseLastUsedCapturemode")
         # Set captureMode value to something other than the mode we will use.
-        write_config("GuiConfig", "captureMode", "4") # ActiveWindow
+        write_config("GuiConfig", "captureMode", "1") # AllScreens
         # Verify that the expected initial values have been set.
         self.assertEqual(read_config("General", "launchAction").stdout.rstrip(), b"UseLastUsedCapturemode")
-        self.assertEqual(read_config("GuiConfig", "captureMode").stdout.rstrip(), b"4") # ActiveWindow
+        self.assertEqual(read_config("GuiConfig", "captureMode").stdout.rstrip(), b"1") # AllScreens
 
 
     def test_set_capture_mode(self) -> None:
@@ -70,7 +70,7 @@ class LastCaptureModeTest(unittest.TestCase):
     def test_set_capture_mode_2(self) -> None:
         driver = get_driver(app_command=f"{APP_COMMAND} --launchonly")
         self.assertEqual(len(driver.find_elements(by=AppiumBy.ACCESSIBILITY_ID, value="dialog_page_root")), 1)
-        driver.find_element(by=AppiumBy.ACCESSIBILITY_ID, value="active_window_button").click()
+        driver.find_element(by=AppiumBy.ACCESSIBILITY_ID, value="all_screens_button").click()
         self.assertEqual(len(driver.find_elements(by=AppiumBy.ACCESSIBILITY_ID, value="viewer_page_root")), 1)
         ActionChains(driver).key_down(Keys.ESCAPE).key_up(Keys.ESCAPE).perform()
         driver.quit()
