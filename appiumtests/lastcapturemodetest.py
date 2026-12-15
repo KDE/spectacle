@@ -11,7 +11,7 @@ from appium import webdriver
 from appium.options.common.base import AppiumOptions
 from appium.webdriver.common.appiumby import AppiumBy
 
-APP_COMMAND: Final = "spectacle --new-instance --testmode"
+APP_COMMAND: Final = "spectacle --testmode"
 CONFIG_FILE: Final = "~/.qttest/config/spectaclerc"
 
 
@@ -66,9 +66,7 @@ class LastCaptureModeTest(unittest.TestCase):
 
 
     def test_next_capture_mode(self) -> None:
-        driver = get_driver()
-        driver.find_element(by=AppiumBy.NAME, value="Accept").click()
-        driver.find_element(by=AppiumBy.NAME, value="New Screenshot").click()
+        driver = get_driver(app_command=f"{APP_COMMAND} --launchonly")
         driver.find_element(by=AppiumBy.NAME, value="Active Window").click()
         driver.quit()
         self.assertEqual(read_config("GuiConfig", "captureMode").stdout.rstrip(), b"4") # ActiveWindow
