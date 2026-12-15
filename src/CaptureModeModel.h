@@ -41,7 +41,6 @@ public:
         CurrentScreen,
         ActiveWindow,
         WindowUnderCursor,
-        FullScreen,
     };
     Q_ENUM(CaptureMode)
 
@@ -58,7 +57,7 @@ public:
 
     void setGrabModes(ImagePlatform::GrabModes modes);
 
-    static QString captureModeLabel(CaptureMode mode);
+    static QString captureModeLabel(CaptureMode mode, ImagePlatform::GrabModes supportedModes);
 
 Q_SIGNALS:
     void captureModesChanged();

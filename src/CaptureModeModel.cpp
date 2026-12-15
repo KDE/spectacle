@@ -110,41 +110,41 @@ void CaptureModeModel::setGrabModes(ImagePlatform::GrabModes modes)
     if (m_grabModes.testFlag(ImagePlatform::GrabMode::PerScreenImageNative)) {
         m_data.append({
             CaptureModeModel::RectangularRegion,
-            captureModeLabel(CaptureMode::RectangularRegion),
+            captureModeLabel(CaptureMode::RectangularRegion, m_grabModes),
             actionShortcutsToString(ShortcutActions::self()->regionAction()),
         });
     }
     if (m_grabModes.testFlag(ImagePlatform::GrabMode::AllScreens)) {
         m_data.append({
             CaptureModeModel::AllScreens,
-            captureModeLabel(hasCurrentScreen ? CaptureMode::AllScreens : CaptureMode::FullScreen),
+            captureModeLabel(CaptureMode::AllScreens, m_grabModes),
             actionShortcutsToString(ShortcutActions::self()->fullScreenAction()),
         });
     }
     if (m_grabModes.testFlag(ImagePlatform::GrabMode::AllScreensScaled)) {
         m_data.append({
             CaptureModeModel::AllScreensScaled,
-            captureModeLabel(CaptureMode::AllScreensScaled),
+            captureModeLabel(CaptureMode::AllScreensScaled, m_grabModes),
         });
     }
     if (hasCurrentScreen) {
         m_data.append({
             CaptureModeModel::CurrentScreen,
-            captureModeLabel(CaptureModeModel::CurrentScreen),
+            captureModeLabel(CaptureModeModel::CurrentScreen, m_grabModes),
             actionShortcutsToString(ShortcutActions::self()->currentScreenAction()),
         });
     }
     if (m_grabModes.testFlag(ImagePlatform::GrabMode::ActiveWindow)) {
         m_data.append({
             CaptureModeModel::ActiveWindow,
-            captureModeLabel(CaptureMode::ActiveWindow),
+            captureModeLabel(CaptureMode::ActiveWindow, m_grabModes),
             actionShortcutsToString(ShortcutActions::self()->activeWindowAction()),
         });
     }
     if (m_grabModes.testFlag(ImagePlatform::GrabMode::WindowUnderCursor)) {
         m_data.append({
             CaptureModeModel::WindowUnderCursor,
-            captureModeLabel(CaptureMode::WindowUnderCursor),
+            captureModeLabel(CaptureMode::WindowUnderCursor, m_grabModes),
             actionShortcutsToString(ShortcutActions::self()->windowUnderCursorAction()),
         });
     }
@@ -155,7 +155,7 @@ void CaptureModeModel::setGrabModes(ImagePlatform::GrabModes modes)
     }
 }
 
-QString CaptureModeModel::captureModeLabel(CaptureMode mode)
+QString CaptureModeModel::captureModeLabel(CaptureModeModel::CaptureMode mode, ImagePlatform::GrabModes supportedModes)
 {
     switch (mode) {
     case CaptureMode::RectangularRegion:
@@ -171,11 +171,8 @@ QString CaptureModeModel::captureModeLabel(CaptureMode mode)
         return wayland ? i18nc("@action in capture mode section", "Select Window") : i18nc("@action in capture mode section", "Window Under Cursor");
     }
     case CaptureMode::AllScreens:
-        return i18nc("@action in capture mode section", "All Screens");
-    case CaptureMode::FullScreen:
-        return i18nc("@action in capture mode section", "Full Screen");
+        return supportedModes.testFlag(ImagePlatform::CurrentScreen) ? i18nc("@action in capture mode section", "All Screens") : i18nc("@action in capture mode section", "Full Screen");
     }
-    return QString{};
 }
 
 #include "moc_CaptureModeModel.cpp"

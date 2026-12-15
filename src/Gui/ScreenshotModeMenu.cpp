@@ -47,10 +47,7 @@ ScreenshotModeMenu::ScreenshotModeMenu(QWidget *parent)
             case CaptureModeModel::WindowUnderCursor:
                 globalAction = ShortcutActions::self()->windowUnderCursorAction();
                 break;
-            case CaptureModeModel::FullScreen:
-                globalAction = ShortcutActions::self()->fullScreenAction();
-                break;
-            default:
+            case CaptureModeModel::AllScreensScaled:
                 break;
             }
             action->setShortcuts(globalShortcuts(globalAction));

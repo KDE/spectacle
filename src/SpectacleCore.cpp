@@ -1285,7 +1285,7 @@ void SpectacleCore::doNotify(ScreenCapture type, const ExportManager::Actions &a
     // Use nullptr as the notification parent to prevent them from disappearing from history.
     if (type == ScreenCapture::Screenshot) {
         notification = new KNotification(u"newScreenshotSaved"_s, KNotification::CloseOnTimeout, nullptr);
-        title = CaptureModeModel::captureModeLabel(toCaptureMode(m_lastGrabMode));
+        title = CaptureModeModel::captureModeLabel(toCaptureMode(m_lastGrabMode), m_imagePlatform->supportedGrabModes());
     } else {
         notification = new KNotification(u"recordingSaved"_s, KNotification::CloseOnTimeout, nullptr);
         title = RecordingModeModel::recordingModeLabel(m_lastRecordingMode);
@@ -1471,11 +1471,7 @@ CaptureModeModel::CaptureMode SpectacleCore::toCaptureMode(ImagePlatform::GrabMo
     } else if (grabMode == GrabMode::AllScreensScaled) {
         return CaptureMode::AllScreensScaled;
     } else {
-        if (m_imagePlatform->supportedGrabModes().testFlag(ImagePlatform::CurrentScreen)) {
-            return CaptureMode::AllScreens;
-        } else {
-            return CaptureMode::FullScreen;
-        }
+        return CaptureMode::AllScreens;
     }
 }
 

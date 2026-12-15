@@ -39,7 +39,6 @@ ColumnLayout {
                 case CaptureModeModel.CurrentScreen: return "current_screen_button"
                 case CaptureModeModel.ActiveWindow: return "active_window_button"
                 case CaptureModeModel.WindowUnderCursor: return "window_under_cursor_button"
-                case CaptureModeModel.FullScreen: return "full_screen_button"
                 }
             }
             QQC.ToolTip.text: model.shortcuts
