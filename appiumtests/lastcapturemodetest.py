@@ -66,7 +66,7 @@ class LastCaptureModeTest(unittest.TestCase):
         driver = get_driver()
         # Find an element only visible in receptacle capture windows to verify
         # that the correct capture mode was selected.
-        self.assertEqual(len(driver.find_element(by=AppiumBy.ACCESSIBILITY_ID, value="capture_overlay_root")), 1)
+        self.assertEqual(len(driver.find_elements(by=AppiumBy.ACCESSIBILITY_ID, value="capture_overlay_root")), 1)
         ActionChains(driver).key_down(Keys.ESCAPE).key_up(Keys.ESCAPE).perform()
         driver.quit()
 
