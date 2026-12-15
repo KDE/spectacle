@@ -52,6 +52,7 @@ EmptyPage {
             y: dprRound((parent.height - height) / 2)
             icon.name: "configure"
             text: i18n("Configure Spectacle…")
+            Accessible.id: "configure_button"
             onClicked: contextWindow.showPreferencesDialog()
         }
         // Only ToolButton supports the menu button style with qqc2-desktop-style

@@ -40,22 +40,23 @@ class LastCaptureModeTest(unittest.TestCase):
     # def tearDownClass(self) -> None:
 
 
-    def test_initial_config(self) -> None:
-        # Enable "Use last-used capture mode" setting.
-        write_config("General", "launchAction", "UseLastUsedCapturemode")
-        # Set captureMode value to something other than the mode we will use.
-        write_config("GuiConfig", "captureMode", "1") # AllScreens
-        # Verify that the expected initial values have been set.
-        self.assertEqual(read_config("General", "launchAction").stdout.rstrip(), b"UseLastUsedCapturemode")
-        self.assertEqual(read_config("GuiConfig", "captureMode").stdout.rstrip(), b"1") # AllScreens
-
-
     def test_set_capture_mode(self) -> None:
         driver = get_driver(app_command=f"{APP_COMMAND} --launchonly")
         self.assertEqual(len(driver.find_elements(by=AppiumBy.ACCESSIBILITY_ID, value="dialog_page_root")), 1)
+        # Open settings dialog
+        driver.find_element(by=AppiumBy.ACCESSIBILITY_ID, value="configure_button").click()
+        # Find combobox
+        driver.find_element(by=AppiumBy.ACCESSIBILITY_ID, value="kcfg_launchAction").click()
+        # Select combobox setting
+        ActionChains(driver).key_down(Keys.DOWN).key_up(Keys.DOWN).key_down(Keys.DOWN).key_up(Keys.DOWN).key_down(Keys.RETURN).key_up(Keys.RETURN).perform()
+        # Close settings dialog
+        ActionChains(driver).key_down(Keys.RETURN).key_up(Keys.RETURN).perform()
+        # Start rectangle capture
         driver.find_element(by=AppiumBy.ACCESSIBILITY_ID, value="rectangular_region_button").click()
         self.assertEqual(len(driver.find_elements(by=AppiumBy.ACCESSIBILITY_ID, value="capture_overlay_root")), 1)
+        # Accept
         ActionChains(driver).key_down(Keys.RETURN).key_up(Keys.RETURN).perform()
+        # Quit to save the settings to the settings file
         self.assertEqual(len(driver.find_elements(by=AppiumBy.ACCESSIBILITY_ID, value="viewer_page_root")), 1)
         ActionChains(driver).key_down(Keys.ESCAPE).key_up(Keys.ESCAPE).perform()
         driver.quit()
