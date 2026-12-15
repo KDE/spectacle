@@ -51,6 +51,7 @@ MouseArea {
         return Geometry.rawSize(logicalSize, scale())
     }
 
+    Accessible.id: "capture_overlay_root"
     focus: true
     acceptedButtons: Qt.LeftButton | Qt.RightButton
     hoverEnabled: true

@@ -20,6 +20,7 @@ import org.kde.spectacle.private
 EmptyPage {
     id: root
 
+    Accessible.id: "dialog_page_root"
     LayoutMirroring.enabled: Qt.application.layoutDirection === Qt.RightToLeft
     LayoutMirroring.childrenInherit: true
 

@@ -31,6 +31,7 @@ EmptyPage {
         + Math.max(annotationsToolBar.implicitHeight,
                    footerLoader.implicitHeight)
 
+    Accessible.id: "viewer_page_root"
     LayoutMirroring.enabled: Qt.application.layoutDirection === Qt.RightToLeft
     LayoutMirroring.childrenInherit: true
 

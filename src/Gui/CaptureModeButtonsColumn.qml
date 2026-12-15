@@ -31,6 +31,17 @@ ColumnLayout {
                 i18np("Cancel (%1 second)", "Cancel (%1 seconds)",
                         Math.ceil(SpectacleCore.captureTimeRemaining / 1000))
                 : model.display
+            Accessible.id: {
+                switch (model.captureMode) {
+                case CaptureModeModel.RectangularRegion: return "rectangular_region_button"
+                case CaptureModeModel.AllScreens: return "all_screens_button"
+                case CaptureModeModel.AllScreensScaled: return "all_screens_scaled_button"
+                case CaptureModeModel.CurrentScreen: return "current_screen_button"
+                case CaptureModeModel.ActiveWindow: return "active_window_button"
+                case CaptureModeModel.WindowUnderCursor: return "window_under_cursor_button"
+                case CaptureModeModel.FullScreen: return "full_screen_button"
+                }
+            }
             QQC.ToolTip.text: model.shortcuts
             QQC.ToolTip.visible: (hovered || visualFocus) && model.shortcuts.length > 0
             QQC.ToolTip.delay: Kirigami.Units.toolTipDelay
