@@ -173,6 +173,7 @@ QString CaptureModeModel::captureModeLabel(CaptureModeModel::CaptureMode mode, I
     case CaptureMode::AllScreens:
         return supportedModes.testFlag(ImagePlatform::CurrentScreen) ? i18nc("@action in capture mode section", "All Screens") : i18nc("@action in capture mode section", "Full Screen");
     }
+    return QString{};
 }
 
 #include "moc_CaptureModeModel.cpp"
