@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: spectacle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-11-26 08:26+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -544,23 +544,15 @@ msgstr "גופן:"
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:273
 #, kde-format
-msgctxt "%2 font family, %3 font style name, %1 font point size"
-msgid "%2 %3 %1pt"
-msgid_plural "%2 %3 %1pts"
-msgstr[0] "%2 %3 נקודה"
-msgstr[1] "%2 %3 %1 נק׳"
-msgstr[2] "%2 %3 %1 נק׳"
-msgstr[3] "%2 %3 %1 נק׳"
+msgctxt "%1 font point size %2 font family, %3 font style name"
+msgid "%1pt %2 %3"
+msgstr ""
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:274
 #, kde-format
-msgctxt "%2 font family %1 font point size"
-msgid "%2 %1pt"
-msgid_plural "%2 %1pts"
-msgstr[0] "%2 נקודה"
-msgstr[1] "%2 %1 נק׳"
-msgstr[2] "%2 %1 נק׳"
-msgstr[3] "%2 %1 נק׳"
+msgctxt "%1 font point size %2 font family"
+msgid "%1pt %2"
+msgstr ""
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:286
 #, kde-format
@@ -2545,6 +2537,22 @@ msgstr "WebP מונפש (עדיף על GIF)"
 msgctxt "@item:inlistbox Container/encoder"
 msgid "GIF (compatible, but inefficient)"
 msgstr "GIF (נתמך, אבל לא יעיל)"
+
+#~ msgctxt "%2 font family, %3 font style name, %1 font point size"
+#~ msgid "%2 %3 %1pt"
+#~ msgid_plural "%2 %3 %1pts"
+#~ msgstr[0] "%2 %3 נקודה"
+#~ msgstr[1] "%2 %3 %1 נק׳"
+#~ msgstr[2] "%2 %3 %1 נק׳"
+#~ msgstr[3] "%2 %3 %1 נק׳"
+
+#~ msgctxt "%2 font family %1 font point size"
+#~ msgid "%2 %1pt"
+#~ msgid_plural "%2 %1pts"
+#~ msgstr[0] "%2 נקודה"
+#~ msgstr[1] "%2 %1 נק׳"
+#~ msgstr[2] "%2 %1 נק׳"
+#~ msgstr[3] "%2 %1 נק׳"
 
 #~ msgctxt "@info"
 #~ msgid "Please select a region before extracting text"
