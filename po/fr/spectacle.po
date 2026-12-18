@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2026-11-27 11:15+0100\n"
+"PO-Revision-Date: 2026-12-16 21:49+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -1492,31 +1492,31 @@ msgstr "Aperçu :"
 #, kde-format
 msgctxt "@info concise PNG format description"
 msgid "Lossless, high compatibility"
-msgstr ""
+msgstr "Sans perte, forte compatibilité"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:207
 #, kde-format
 msgctxt "@info concise JPEG format description"
 msgid "Lossy, high compatibility"
-msgstr ""
+msgstr "Avec perte, forte compatibilité"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:212
 #, kde-format
 msgctxt "@info concise WebP format description"
 msgid "Lossy or lossless, fair compatibility"
-msgstr ""
+msgstr "Avec ou sans perte, compatibilité équilibrée"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:217
 #, kde-format
 msgctxt "@info concise AVIF format description"
 msgid "Lossy or lossless, low compatibility"
-msgstr ""
+msgstr "Avec ou sans perte, faible compatibilité"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:221
 #, kde-format
 msgctxt "@info concise JXL format description"
 msgid "Lossy or lossless, low compatibility"
-msgstr ""
+msgstr "Avec ou sans perte, faible compatibilité"
 
 #: src/Gui/SettingsDialog/SaveOptionsUtils.h:40
 #, kde-kuit-format
@@ -2523,48 +2523,40 @@ msgid "%1 is not a valid mode for --record"
 msgstr "%1 est un mode non valable pour l'option « -record »"
 
 #: src/SpectacleCore.cpp:1319
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A screenshot was saved as '%1' to '%2' and the file path of the "
-#| "screenshot has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A screenshot was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the screenshot has been saved to your clipboard."
 msgstr ""
-"La capture d'écran a été enregistrée comme « %1 » vers « %2 » et son "
-"emplacement a été enregistré dans votre presse-papier."
+"La capture d'écran a été enregistrée en tant que « %1 » dans « <a href='%2'>"
+"%3</a> » et son emplacement a été enregistré dans votre presse-papier."
 
 #: src/SpectacleCore.cpp:1325
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Pictures</a> folder."
 msgstr ""
-"Une capture d'écran a été enregistrée sous « %1 » dans votre dossier "
-"d'images."
+"Une capture d'écran a été enregistrée en tant que « %1 » dans votre dossier "
+"<a href='%2'>Images</a>."
 
 #: src/SpectacleCore.cpp:1328
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Screenshots</a> folder."
 msgstr ""
-"Une capture d'écran a été enregistrée sous « %1 » dans votre dossier "
-"d'images."
+"Une capture d'écran a été enregistrée en tant que « %1 » dans votre dossier  "
+"<a href='%2'>Capture de vidéo d'écran</a>."
 
 #: src/SpectacleCore.cpp:1333
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A screenshot was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A screenshot was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Une capture d'écran a été enregistrée comme « %1 » dans « %2 »."
+msgstr ""
+"Une capture d'écran a été enregistrée en tant que « %1 » dans « <a href='%2'>"
+"%3</a> »."
 
 #: src/SpectacleCore.cpp:1339
 #, kde-format
@@ -2572,47 +2564,39 @@ msgid "A screenshot was saved to your clipboard."
 msgstr "Une capture d'écran a été enregistrée dans votre presse-papiers."
 
 #: src/SpectacleCore.cpp:1345
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A recording was saved as '%1' to '%2' and the file path of the recording "
-#| "has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A recording was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the recording has been saved to your clipboard."
 msgstr ""
-"Une capture a été enregistrée comme « %1 » dans « %2 » et son emplacement a "
-"été enregistré dans votre presse-papier."
+"Un enregistrement a été enregistré en tant que « %1 » dans « <a href='%2'>"
+"%3</a> » et son emplacement a été enregistré dans votre presse-papier."
 
 #: src/SpectacleCore.cpp:1351
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid "A recording was saved as '%1' to your <a href='%2'>Videos</a> folder."
 msgstr ""
-"Un enregistrement a été sauvegardé comme « %1 » dans votre dossier "
-"« Vidéos »."
+"Un enregistrement a été enregistré en tant que « %1 » dans votre dossier <a "
+"href='%2'>Videos</a>."
 
 #: src/SpectacleCore.cpp:1354
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A recording was saved as '%1' to your <a href='%2'>Screencasts</a> folder."
 msgstr ""
-"Un enregistrement a été sauvegardé comme « %1 » dans votre dossier "
-"« Vidéos »."
+"Un enregistrement a été enregistré en tant que « %1 » dans votre dossier <a "
+"href='%2'>Capture de vidéo d'écran</a>."
 
 #: src/SpectacleCore.cpp:1357
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A recording was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A recording was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Un enregistrement a été sauvegardé comme « %1 » dans « %2 »."
+msgstr ""
+"Un enregistrement a été enregistré en tant que « %1 » dans'<a href='%2'>%3</"
+"a>'."
 
 #: src/SpectacleCore.cpp:1372
 #, kde-format
