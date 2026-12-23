@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2023-2026 Toms Trasuns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2023, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: spectacle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2026-08-17 19:42+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -43,7 +44,7 @@ msgstr "Ekrānieraksts"
 #, kde-format
 msgctxt "@action in capture mode section"
 msgid "Rectangular Region"
-msgstr "Taisnstūra reģions"
+msgstr "Taisnstūra apgabals"
 
 #: src/CaptureModeModel.cpp:164
 #, kde-format
@@ -67,7 +68,7 @@ msgstr "Aktīvais logs"
 #, kde-format
 msgctxt "@action in capture mode section"
 msgid "Select Window"
-msgstr "Atlasītais logu"
+msgstr "Atlasīt logu"
 
 #: src/CaptureModeModel.cpp:171
 #, kde-format
@@ -97,8 +98,8 @@ msgstr "Uzņemt visu darbvirsmu (noklusējums)"
 msgid ""
 "When used with -f/--fullscreen, capture all screens scaled to the same size"
 msgstr ""
-"Kas lietots ar „-f“ vai „--fullscreen“, tvert visus ekrānus, kas mērogoti uz "
-"vienu izmēru"
+"Ja lietots kopā ar -f/--fullscreen, tvert visus ekrānus, mērogotus līdz "
+"vienādam izmēram"
 
 #: src/CommandLineOptions.h:30
 #, kde-format
@@ -121,7 +122,7 @@ msgstr ""
 #: src/CommandLineOptions.h:40
 #, kde-format
 msgid "Capture a rectangular region of the screen"
-msgstr "Uzņemt ekrānā taisnstūra reģionu"
+msgstr "Uzņemt ekrāna taisnstūra apgabalu"
 
 #: src/CommandLineOptions.h:44
 #, kde-format
@@ -131,10 +132,10 @@ msgid ""
 "- s, screen\n"
 "- w, window"
 msgstr ""
-"Ierakstīt ekrānu, izmantojot doto režīmu. Režīmi:\n"
-"- r, region (reģionam)\n"
-"- s, screen (ekrānam)\n"
-"- w, window (logam)"
+"Ierakstīt ekrānu, izmantojot norādīto režīmu. Režīmi:\n"
+"- r, region (apgabals)\n"
+"- s, screen (ekrāns)\n"
+"- w, window (logs)"
 
 #: src/CommandLineOptions.h:52
 #, kde-format
@@ -144,35 +145,34 @@ msgstr "Palaist „Spectacle“, neuzņemot ekrānattēlu"
 #: src/CommandLineOptions.h:56
 #, kde-format
 msgid "Start in GUI mode (default)"
-msgstr "Ieslēgt GUI režīmā (noklusējums)"
+msgstr "Palaist grafiskās saskarnes režīmā (noklusējums)"
 
 #: src/CommandLineOptions.h:60
 #, kde-format
 msgid "Take a screenshot and exit without showing the GUI"
-msgstr "Uzņemt ekrānattēlu un iziet, neparādot GUI"
+msgstr "Uzņemt ekrānattēlu un iziet, neparādot grafisko saskarni"
 
 #: src/CommandLineOptions.h:64
 #, kde-format
 msgid "Start in DBus-Activation mode"
-msgstr "Ieslēgt „DBus“ aktivizācijas režīmā"
+msgstr "Palaist „DBus“ aktivizēšanas režīmā"
 
 #: src/CommandLineOptions.h:68
 #, kde-format
 msgid ""
 "In background mode, do not pop up a notification when the screenshot is taken"
 msgstr ""
-"Darbojoties fona režīmā, neparādīt uzlecošu paziņojumu, kad tiek uzņemts "
-"ekrānattēls"
+"Fona režīmā neparādīt uznirstošu paziņojumu, kad ekrānattēls ir uzņemts"
 
 #: src/CommandLineOptions.h:72
 #, kde-format
 msgid "In background mode, save image to specified file"
-msgstr "Darbojoties fona režīmā, attēlu saglabāt noteiktā datnē"
+msgstr "Fona režīmā saglabāt attēlu norādītajā datnē"
 
 #: src/CommandLineOptions.h:77
 #, kde-format
 msgid "In background mode, delay before taking the shot (in milliseconds)"
-msgstr "Darbojoties fona režīmā, uzņemšanu veikt pēc pauzes (milisekundēs)"
+msgstr "Fona režīmā aizture pirms uzņemšanas (milisekundēs)"
 
 #: src/CommandLineOptions.h:82
 #, kde-format
@@ -180,39 +180,39 @@ msgid ""
 "In background mode, copy screenshot image to clipboard, unless -o is also "
 "used."
 msgstr ""
-"Darbojoties fona režīmā, starpliktuvē kopēt visu ekrānattēlu, izņemot, ja "
-"tiek lietots arī „-o“."
+"Fona režīmā kopēt ekrānattēlu starpliktuvē, ja vien netiek izmantots arī -o."
 
 #: src/CommandLineOptions.h:86
 #, kde-format
 msgid "In background mode, copy screenshot file path to clipboard"
-msgstr "Darbojoties fona režīmā, starpliktuvē kopēt ceļu uz ekrānattēla datni"
+msgstr "Fona režīmā kopēt ekrānattēla datnes ceļu starpliktuvē"
 
 #: src/CommandLineOptions.h:90
 #, kde-format
 msgid "Wait for a click before taking screenshot. Invalidates delay"
-msgstr ""
-"Pirms ekrānattēla uzņemšanas gaidīt klikšķi. Aizturi padara par spēkā neesošu"
+msgstr "Pirms ekrānattēla uzņemšanas gaidīt klikšķi. Atceļ aizturi"
 
 #: src/CommandLineOptions.h:94
 #, kde-format
 msgid "Starts a new GUI instance of spectacle without registering to DBus"
-msgstr "Sākt jaunu „Spectacle“ saskarnes instanci, to nereģistrējot „DBus“"
+msgstr ""
+"Palaiž jaunu „Spectacle“ grafiskās saskarnes instanci, nereģistrējot to "
+"„DBus“"
 
 #: src/CommandLineOptions.h:98
 #, kde-format
 msgid "In background mode, include pointer in the screenshot"
-msgstr "Darbojoties fona režīmā, ekrānattēlā iekļaut rādītāju"
+msgstr "Fona režīmā iekļaut ekrānattēlā rādītāju"
 
 #: src/CommandLineOptions.h:102
 #, kde-format
 msgid "In background mode, exclude decorations in the screenshot"
-msgstr "Darbojoties fona režīmā, ekrānattēlā neiekļaut logu dekorācijas"
+msgstr "Fona režīmā neiekļaut ekrānattēlā dekorācijas"
 
 #: src/CommandLineOptions.h:104
 #, kde-format
 msgid "In background mode, exclude shadows in the screenshot"
-msgstr "Darbojoties fona režīmā, ekrānattēlā neiekļaut logu ēnas"
+msgstr "Fona režīmā neiekļaut ekrānattēlā ēnas"
 
 #: src/CommandLineOptions.h:107
 #, kde-format
@@ -222,13 +222,13 @@ msgstr "Atvērt un rediģēt esošo ekrānattēla datni"
 #: src/CommandLineOptions.h:110
 #, kde-format
 msgid "Accept region selection on click-and-release"
-msgstr "Noklikšķinot un atlaižot klikšķi, pieņemt atlasīto reģionu"
+msgstr "Pieņemt apgabala atlasi, noklikšķinot un atlaižot"
 
 #: src/ExportManager.cpp:510
 #, kde-format
 msgctxt "%1 is an error message"
 msgid "QImageWriter cannot write image: %1"
-msgstr "„QImageWriter“ neizdodas saglabāt attēlu: %1"
+msgstr "„QImageWriter“ nevar ierakstīt attēlu: %1"
 
 #: src/ExportManager.cpp:526
 #, kde-kuit-format
@@ -237,18 +237,18 @@ msgid ""
 "Cannot save screenshot because creating the directory failed:<nl/><filename>"
 "%1</filename>"
 msgstr ""
-"Neizdodas saglabāt ekrānattēlu, jo nav izdevies izveidot direktoriju:<nl/"
-"><filename>%1</filename>"
+"Nevar saglabāt ekrānattēlu, jo neizdevās izveidot mapi:<nl/><filename>%1</"
+"filename>"
 
 #: src/ExportManager.cpp:535
 #, kde-format
 msgid "Cannot save screenshot. Error while opening file."
-msgstr "Neizdodas saglabāt ekrānattēlu. Kļūda, atverot datni."
+msgstr "Nevar saglabāt ekrānattēlu. Kļūda, atverot datni."
 
 #: src/ExportManager.cpp:539
 #, kde-format
 msgid "Cannot save screenshot. Error while writing file."
-msgstr "Neizdodas saglabāt ekrānattēlu. Kļūda, saglabājot datni."
+msgstr "Nevar saglabāt ekrānattēlu. Kļūda, rakstot datni."
 
 #: src/ExportManager.cpp:559
 #, kde-kuit-format
@@ -257,29 +257,28 @@ msgid ""
 "Cannot save screenshot because creating the remote directory failed:<nl/"
 "><filename>%1</filename>"
 msgstr ""
-"Neizdevās saglabāt ekrānattēlu, jo neizdevās izveidot attālinātu direktoriju:"
-"<nl/><filename>%1</filename>"
+"Nevar saglabāt ekrānattēlu, jo neizdevās izveidot attālo mapi:<nl/><filename>"
+"%1</filename>"
 
 #: src/ExportManager.cpp:570 src/ExportManager.cpp:623
 #, kde-format
 msgid "Cannot save screenshot. Error while writing temporary local file."
-msgstr "Neizdevās saglabāt ekrānattēlu. Kļūda saglabājot pagaidu lokālo datni."
+msgstr "Nevar saglabāt ekrānattēlu. Kļūda, rakstot pagaidu lokālo datni."
 
 #: src/ExportManager.cpp:579
 #, kde-format
 msgid "Unable to save image. Could not upload file to remote location."
-msgstr ""
-"Neizdevās saglabāt attēlu. Neizdevās datnes augšupielāde uz attālinātu vietu."
+msgstr "Nevar saglabāt attēlu. Neizdevās augšupielādēt datni uz attālo vietu."
 
 #: src/ExportManager.cpp:630
 #, kde-format
 msgid "Cannot save screenshot. The save filename is invalid."
-msgstr "Neizdevās saglabāt ekrānattēlu. Datnes nosaukums ir nederīgs."
+msgstr "Nevar saglabāt ekrānattēlu. Saglabājamās datnes nosaukums nav derīgs."
 
 #: src/ExportManager.cpp:656
 #, kde-format
 msgid "Cannot save an empty screenshot image."
-msgstr "Neizdevās saglabāt tukšu ekrānattēlu."
+msgstr "Nevar saglabāt tukšu ekrānattēlu."
 
 #: src/ExportManager.cpp:852
 #, kde-format
@@ -287,8 +286,7 @@ msgctxt "@info:shell"
 msgid ""
 "Failed to export video: Temporary file URL must be an existing local file"
 msgstr ""
-"Neizdevās eksportēt video: pagaidu datnes URL ir jābūt eksistējošai lokālai "
-"datnei"
+"Neizdevās eksportēt video: pagaidu datnes URL ir jābūt esošai lokālai datnei"
 
 #: src/ExportManager.cpp:859
 #, kde-format
@@ -308,19 +306,19 @@ msgstr "Neizdevās saglabāt ierakstu. Nevar pārvietot datni uz vietu: %1"
 #: src/ExportManager.cpp:976
 #, kde-format
 msgid "Printing failed. The printer failed to initialize."
-msgstr "Drukāšanas kļūda. Neizdevās inicializēt printeri."
+msgstr "Drukāšana neizdevās. Printeri neizdevās inicializēt."
 
 #: src/ExportManager.cpp:993
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Day (1–31)"
-msgstr "Diena (1—31)"
+msgstr "Diena (1–31)"
 
 #: src/ExportManager.cpp:994
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Day (01–31)"
-msgstr "Diena (01—31)"
+msgstr "Diena (01–31)"
 
 #: src/ExportManager.cpp:995
 #, kde-format
@@ -338,13 +336,13 @@ msgstr "Diena (pilns nosaukums)"
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Month (1–12)"
-msgstr "Mēnesis (1—12)"
+msgstr "Mēnesis (1–12)"
 
 #: src/ExportManager.cpp:998
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Month (01–12)"
-msgstr "Mēnesis (01—12)"
+msgstr "Mēnesis (01–12)"
 
 #: src/ExportManager.cpp:999
 #, kde-format
@@ -374,61 +372,61 @@ msgstr "Gads (četru ciparu formātā)"
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Hour (0–23)"
-msgstr "Stunda (0—23)"
+msgstr "Stunda (0–23)"
 
 #: src/ExportManager.cpp:1004
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Hour (00–23)"
-msgstr "Stunda (00—23)"
+msgstr "Stunda (00–23)"
 
 #: src/ExportManager.cpp:1005
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Hour (1–12)"
-msgstr "Stunda (1—12)"
+msgstr "Stunda (1–12)"
 
 #: src/ExportManager.cpp:1006
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Hour (01–12)"
-msgstr "Stunda (01—12)"
+msgstr "Stunda (01–12)"
 
 #: src/ExportManager.cpp:1007
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Minute (0–59)"
-msgstr "Minūte (0—59)"
+msgstr "Minūte (0–59)"
 
 #: src/ExportManager.cpp:1008
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Minute (00–59)"
-msgstr "Minūte (00—59)"
+msgstr "Minūte (00–59)"
 
 #: src/ExportManager.cpp:1009
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Second (0–59)"
-msgstr "Sekunde (0—59)"
+msgstr "Sekunde (0–59)"
 
 #: src/ExportManager.cpp:1010
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Second (00–59)"
-msgstr "Sekunde (00—59)"
+msgstr "Sekunde (00–59)"
 
 #: src/ExportManager.cpp:1011
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Millisecond (0–999)"
-msgstr "Milisekunde (0—999)"
+msgstr "Milisekunde (0–999)"
 
 #: src/ExportManager.cpp:1013
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Millisecond (000–999)"
-msgstr "Milisekunde (000—999)"
+msgstr "Milisekunde (000–999)"
 
 #: src/ExportManager.cpp:1014
 #, kde-format
@@ -476,7 +474,7 @@ msgstr "Laika josla (pilns nosaukums)"
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Seconds since the Unix epoch"
-msgstr "Sekundes kopš UNIX laika"
+msgstr "Sekundes kopš Unix laikmeta sākuma"
 
 #: src/ExportManager.cpp:1025
 #, kde-format
@@ -488,7 +486,8 @@ msgstr "Loga virsraksts"
 #, kde-format
 msgctxt "filename placeholder description"
 msgid "Sequential numbering, padded by inserting additional '#' characters"
-msgstr "Secīga numurēšana, kas atdalīta, ievietojot papildu '#' rakstzīmes"
+msgstr ""
+"Secīga numerācija, ko papildina ar nullēm, ievietojot papildu rakstzīmes „#“"
 
 #: src/Gui/AcceptAction.qml:9
 #, kde-format
@@ -516,7 +515,7 @@ msgstr[2] "%1 px"
 #: src/Gui/AnnotationOptionsToolBarContents.qml:93
 #, kde-format
 msgid "Stroke Width"
-msgstr "Līnijas biezums"
+msgstr "Līnijas platums"
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:126
 #, kde-format
@@ -554,18 +553,18 @@ msgstr "Fonts:"
 #, kde-format
 msgctxt "%1 font point size %2 font family, %3 font style name"
 msgid "%1pt %2 %3"
-msgstr ""
+msgstr "%1 pt %2 %3"
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:274
 #, kde-format
 msgctxt "%1 font point size %2 font family"
 msgid "%1pt %2"
-msgstr ""
+msgstr "%1 pt %2"
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:286
 #, kde-format
 msgid "Font Color"
-msgstr "Fonta krāsa:"
+msgstr "Fonta krāsa"
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:325
 #, kde-format
@@ -575,7 +574,7 @@ msgstr "Numurs:"
 #: src/Gui/AnnotationOptionsToolBarContents.qml:344
 #, kde-format
 msgid "Number for number annotations"
-msgstr "Cipars skaitļu anotācijām"
+msgstr "Numurs numuru anotācijām"
 
 #: src/Gui/AnnotationOptionsToolBarContents.qml:372
 #, kde-format
@@ -592,7 +591,7 @@ msgstr "Nav"
 #, kde-format
 msgctxt "@action:intoolbar crop image tool"
 msgid "Crop"
-msgstr "Kadrēt"
+msgstr "Apgriezt"
 
 #: src/Gui/AnnotationsToolBarContents.qml:127
 #, kde-format
@@ -604,13 +603,13 @@ msgstr "Atlasīt"
 #, kde-format
 msgctxt "@action:intoolbar freehand line tool"
 msgid "Freehand"
-msgstr "Brīva roka"
+msgstr "Brīvroka"
 
 #: src/Gui/AnnotationsToolBarContents.qml:137
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Shift: Snap to straight lines"
-msgstr "„Shift“ taustiņš: pielipt pie taisnām līnijām"
+msgstr "Shift: pievilkt taisnām līnijām"
 
 #: src/Gui/AnnotationsToolBarContents.qml:144
 #, kde-format
@@ -628,7 +627,7 @@ msgstr "Līnija"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Shift: Snap to 45 degree increments"
-msgstr "„Shift“ taustiņš: apstāties ik pēc 45 grādiem"
+msgstr "Shift: pievilkt ar 45 grādu soli"
 
 #: src/Gui/AnnotationsToolBarContents.qml:161
 #, kde-format
@@ -649,8 +648,8 @@ msgid ""
 "Shift: Snap to diagonal movements\n"
 "Control: Resize from center"
 msgstr ""
-"„Shift“ taustiņš: pielipt pie diagonālām kustībām\n"
-"„Ctrl“ taustiņš: mainīt izmēru no centra"
+"Shift: pievilkt diagonālām kustībām\n"
+"Ctrl: mainīt izmēru no centra"
 
 #: src/Gui/AnnotationsToolBarContents.qml:179
 #, kde-format
@@ -680,7 +679,7 @@ msgstr "Teksts"
 #, kde-format
 msgctxt "@action:intoolbar number stamp tool"
 msgid "Number"
-msgstr "Skaitļi"
+msgstr "Numurs"
 
 #: src/Gui/CancelAction.qml:9
 #, kde-format
@@ -693,7 +692,7 @@ msgstr "Atcelt"
 #, kde-format
 msgid "Cancel (%1 second)"
 msgid_plural "Cancel (%1 seconds)"
-msgstr[0] "Atcelts (%1 sekunde)"
+msgstr[0] "Atcelt (%1 sekunde)"
 msgstr[1] "Atcelt (%1 sekundes)"
 msgstr[2] "Atcelt (%1 sekunžu)"
 
@@ -712,7 +711,7 @@ msgstr "Ekrānattēlu iestatījumi"
 #, kde-format
 msgctxt "@info basic crop tool explanation"
 msgid "Click and drag to make a selection."
-msgstr "Klikšķiniet un velciet, lai atlasītu."
+msgstr "Noklikšķiniet un velciet, lai atlasītu."
 
 #: src/Gui/CaptureSettingsColumn.qml:16
 #, kde-format
@@ -727,23 +726,23 @@ msgstr "Ekrānattēlā parādīt peles rādītāju."
 #: src/Gui/CaptureSettingsColumn.qml:25
 #, kde-format
 msgid "Include window titlebar and borders"
-msgstr "Iekļaut logu virsrakstus un apmales"
+msgstr "Iekļaut loga virsraksta joslu un apmales"
 
 #: src/Gui/CaptureSettingsColumn.qml:26
 #, kde-format
 msgid ""
 "Show the window title bar and border when taking a screenshot of a window."
-msgstr "Loga ekrānattēlā parādīt tā virsraksta joslu un apmales"
+msgstr "Uzņemot loga ekrānattēlu, rādīt loga virsraksta joslu un apmali."
 
 #: src/Gui/CaptureSettingsColumn.qml:34
 #, kde-format
 msgid "Include window shadow"
-msgstr "Iekļaut logu ēnas"
+msgstr "Iekļaut loga ēnu"
 
 #: src/Gui/CaptureSettingsColumn.qml:35
 #, kde-format
 msgid "Show the window shadow when taking a screenshot of a window."
-msgstr "Rādīt logu ēnas, kad tiek uzņemts loga ekrānattēls."
+msgstr "Uzņemot loga ekrānattēlu, rādīt loga ēnu."
 
 #: src/Gui/CaptureSettingsColumn.qml:44
 #, kde-format
@@ -806,7 +805,7 @@ msgstr "%1 sekundes"
 #: src/Gui/DialogPage.qml:53
 #, kde-format
 msgid "Configure Spectacle…"
-msgstr "Konfigurēt „Spectacle“..."
+msgstr "Konfigurēt „Spectacle“…"
 
 #: src/Gui/DialogPage.qml:61
 #, kde-format
@@ -829,7 +828,7 @@ msgstr "Opcijas"
 #, kde-format
 msgctxt "@title:group"
 msgid "Make a Recording:"
-msgstr "Ierakstīt video:"
+msgstr "Veikt ierakstu:"
 
 #: src/Gui/DialogPage.qml:162
 #, kde-format
@@ -870,7 +869,7 @@ msgstr "Atvērt noklusējuma ekrānattēlu mapi"
 #, kde-format
 msgctxt "@action:button open screenshot in other application"
 msgid "Other Application…"
-msgstr "Cita programma…"
+msgstr "Cita lietotne…"
 
 #: src/Gui/ExportMenu.cpp:165
 #, kde-format
@@ -881,22 +880,22 @@ msgstr "Kopīgot"
 #, kde-format
 msgctxt "@action:menu"
 msgid "Extract Text by Language"
-msgstr "Izvilkt tekstu pēc valodas"
+msgstr "Izgūt tekstu pēc valodas"
 
 #: src/Gui/ExportMenu.cpp:294
 #, kde-format
 msgid "OCR engine is not available."
-msgstr "OCR apakšsistēma nav pieejama."
+msgstr "OCR dzinējs nav pieejams."
 
 #: src/Gui/ExportMenu.cpp:302
 #, kde-format
 msgid "OCR is not available. Please install Tesseract OCR."
-msgstr "OCR nav pieejams. Ieinstalējiet „Tesseract OCR“."
+msgstr "OCR nav pieejams. Lūdzu, instalējiet „Tesseract OCR“."
 
 #: src/Gui/ExportMenu.cpp:303
 #, kde-format
 msgid "OCR engine is initializing…"
-msgstr "Tiek ieslēgta OCR apakšsistēma…"
+msgstr "OCR dzinējs tiek inicializēts…"
 
 #: src/Gui/ExportMenu.cpp:313
 #, kde-format
@@ -948,7 +947,7 @@ msgstr "Jauns ekrānattēls"
 #, kde-format
 msgctxt "@action"
 msgid "Extract Text"
-msgstr "Atpazīt tekstu"
+msgstr "Izgūt tekstu"
 
 #: src/Gui/OptionsMenu.cpp:38
 #, kde-format
@@ -972,7 +971,7 @@ msgstr "Ekrānattēlā parādīt peles rādītāju"
 #, kde-format
 msgctxt "@option:check"
 msgid "Include window titlebar and borders"
-msgstr "Iekļaut logu virsrakstjoslas un apmales"
+msgstr "Iekļaut loga virsraksta joslu un apmales"
 
 #: src/Gui/OptionsMenu.cpp:50
 #, kde-format
@@ -981,7 +980,7 @@ msgid ""
 "Show the window title bar, the minimize/maximize/close buttons, and the "
 "window border"
 msgstr ""
-"Parādīt loga virsrakstjoslu, minimizēšanas/maksimizēšanas/aizvēršanas pogas "
+"Rādīt loga virsraksta joslu, minimizēšanas/maksimizēšanas/aizvēršanas pogas "
 "un loga apmali"
 
 #: src/Gui/OptionsMenu.cpp:58
@@ -1067,7 +1066,7 @@ msgstr "Ierakstīt mikrofonu"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include audio from the default microphone in the recording"
-msgstr "Ierakstā iekļaut skaņu, kas ir dzirdama noklusējuma mikrofona ierīcē"
+msgstr "Ierakstā iekļaut skaņu no noklusējuma mikrofona"
 
 #: src/Gui/OptionsMenuButton.qml:10
 #, kde-format
@@ -1122,13 +1121,13 @@ msgstr "Ierakstā iekļaut skaņu, kas šobrīd tiek atskaņota sistēmā."
 #, kde-format
 msgctxt "@option:check"
 msgid "Record microphone"
-msgstr "Ierakstīt mikrofonā dzirdamo"
+msgstr "Ierakstīt mikrofonu"
 
 #: src/Gui/RecordingSettingsColumn.qml:46
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include audio from the default microphone in the recording."
-msgstr "Ierakstā iekļaut skaņu, kas ir dzirdama noklusējuma mikrofonā."
+msgstr "Ierakstā iekļaut skaņu no noklusējuma mikrofona."
 
 #: src/Gui/RecordingSettingsColumn.qml:57
 #, kde-format
@@ -1149,7 +1148,7 @@ msgstr ""
 #: src/Gui/RecordingView.qml:129
 #, kde-format
 msgid "Pause"
-msgstr "Pauze"
+msgstr "Pauzēt"
 
 #: src/Gui/RecordingView.qml:129
 #, kde-format
@@ -1198,15 +1197,15 @@ msgid ""
 "Double click the selection to accept and crop.\n"
 "Right click to clear the selection."
 msgstr ""
-"Spiediet un velciet, lai atlasītu.\n"
-"Veiciet dubultklikšķi atlasē, lai piekristu un kadrētu.\n"
-"Spiediet peles labo pogu, lai noņemtu atlasi."
+"Noklikšķiniet un velciet, lai atlasītu.\n"
+"Veiciet dubultklikšķi uz atlases, lai pieņemtu un apgrieztu.\n"
+"Noklikšķiniet ar labo pogu, lai notīrītu atlasi."
 
 #. i18n: ectx: property (text), widget (QLabel, launchActionSpectacleLabel)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:17
 #, kde-format
 msgid "When launching Spectacle:"
-msgstr "Ieslēdzot „Spectacle“:"
+msgstr "Palaižot „Spectacle“:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_launchAction)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:25
@@ -1218,19 +1217,19 @@ msgstr "Uzņemt taisnstūra ekrānattēlu"
 #: src/Gui/SettingsDialog/GeneralOptions.ui:30
 #, kde-format
 msgid "Take full screen screenshot"
-msgstr "Uzņemt visa ekrāna attēlu"
+msgstr "Uzņemt pilnekrāna ekrānattēlu"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_launchAction)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:35
 #, kde-format
 msgid "Use last-used capture mode"
-msgstr "Pēdējais izmantotais uzņemšanas režīms"
+msgstr "Izmantot pēdējo izmantoto uzņemšanas režīmu"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_launchAction)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:40
 #, kde-format
 msgid "Do not take a screenshot automatically"
-msgstr "Neuzņemt automātiskus ekrānattēlus"
+msgstr "Neuzņemt ekrānattēlu automātiski"
 
 #. i18n: ectx: property (text), widget (QLabel, afterScreenshotLabel)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:64
@@ -1260,43 +1259,43 @@ msgstr "Attēlu kopēt starpliktuvē"
 #: src/Gui/SettingsDialog/GeneralOptions.ui:92
 #, kde-format
 msgid "Copy file location to clipboard"
-msgstr "Starpliktuvē kopēt attēla atrašanās vietu"
+msgstr "Kopēt datnes atrašanās vietu starpliktuvē"
 
 #. i18n: ectx: property (text), widget (KTitleWidget, runningTitle)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:116
 #, kde-format
 msgid "While Spectacle is running"
-msgstr "Kamēr „Spectacle“ ir ieslēgts"
+msgstr "Kamēr „Spectacle“ darbojas"
 
 #. i18n: ectx: property (text), widget (QLabel, printKeyActionLabel)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:123
 #, kde-format
 msgid "Press screenshot key to:"
-msgstr "Tastatūras ekrānattēla poga:"
+msgstr "Nospiežot ekrānattēla taustiņu:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_printKeyRunningAction)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:131
 #, kde-format
 msgid "Take a new Screenshot"
-msgstr "Uzņem jaunu ekrānattēlu"
+msgstr "Uzņemt jaunu ekrānattēlu"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_printKeyRunningAction)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:136
 #, kde-format
 msgid "Open a new Spectacle window"
-msgstr "Atver jaunu „Spectacle“ logu"
+msgstr "Atvērt jaunu „Spectacle“ logu"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_printKeyRunningAction)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:141
 #, kde-format
 msgid "Return focus to Spectacle"
-msgstr "Atgriež fokusu uz „Spectacle“"
+msgstr "Atgriezt fokusu „Spectacle“"
 
 #. i18n: ectx: property (text), widget (KTitleWidget, regionTitle)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:165
 #, kde-format
 msgid "Rectangular Region Selection"
-msgstr "Taisnstūra reģiona iezīmēšana"
+msgstr "Taisnstūra apgabala atlase"
 
 #. i18n: ectx: property (text), widget (QLabel, generalLabel)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:172
@@ -1314,13 +1313,13 @@ msgstr "Izmantot gaišu fonu"
 #: src/Gui/SettingsDialog/GeneralOptions.ui:186
 #, kde-format
 msgid "Accept on click-and-release"
-msgstr "Apstiprināt pēc klikšķa un atlaišanas"
+msgstr "Pieņemt, noklikšķinot un atlaižot"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:193
 #, kde-format
 msgid "Show magnifier:"
-msgstr "Parādīt pietuvināšanas rīku:"
+msgstr "Rādīt palielinātāju:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_showMagnifier)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_rememberSelectionRect)
@@ -1348,7 +1347,7 @@ msgstr "Turot „Shift“"
 #: src/Gui/SettingsDialog/GeneralOptions.ui:219
 #, kde-format
 msgid "Remember selected area:"
-msgstr "Atcerēties izvēlēto reģionu:"
+msgstr "Atcerēties atlasīto apgabalu:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_rememberSelectionRect)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:237
@@ -1372,7 +1371,7 @@ msgstr "OCR valodas:"
 #: src/Gui/SettingsDialog/GeneralOptions.ui:306
 #, kde-format
 msgid "Text extraction:"
-msgstr "Teksta atpazīšana:"
+msgstr "Teksta izguve:"
 
 #. i18n: ectx: label, entry (closeAfterOcr), group (General)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_closeAfterOcr)
@@ -1380,7 +1379,7 @@ msgstr "Teksta atpazīšana:"
 #: src/Gui/SettingsDialog/spectacle.kcfg:38
 #, kde-format
 msgid "Close after extraction (skips auto-save)"
-msgstr "Aizvērt pēc atpazīšanas (izlaiž automātisko saglabāšanu)"
+msgstr "Aizvērt pēc izguves (izlaiž automātisko saglabāšanu)"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, closeAfterOcrInfo)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:334
@@ -1389,14 +1388,14 @@ msgid ""
 "Spectacle will close after text extraction and automatic saving will be "
 "skipped."
 msgstr ""
-"„Spectacle“ aizvērsies pēc teksta atpazīšanas, izlaižot automātisko "
-"saglabāšanu."
+"„Spectacle“ aizvērsies pēc teksta izguves, un automātiskā saglabāšana tiks "
+"izlaista."
 
 #. i18n: ectx: property (text), widget (QLabel, ocrUnavailableLabel)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:395
 #, kde-format
 msgid "OCR functionality is not available"
-msgstr "OCR funkcijas nav pieejamas"
+msgstr "OCR funkcionalitāte nav pieejama"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, ocrInfoIcon)
 #: src/Gui/SettingsDialog/GeneralOptions.ui:413
@@ -1406,10 +1405,9 @@ msgid ""
 "• tesseract\n"
 "• tesseract language data (e.g., tesseract-ocr-eng for English)"
 msgstr ""
-"Ieinstalējiet nepieciešamās pakotnes:\n"
+"Lūdzu, instalējiet nepieciešamās pakotnes:\n"
 "• tesseract\n"
-"• tesseract valodas datus (piemēram, „tesseract-ocr-lat“ vai „tesseract-"
-"langpack-lat“ latviešu valodai)"
+"• tesseract valodas datus (piemēram, „tesseract-ocr-lav“ latviešu valodai)"
 
 #. i18n: ectx: property (text), widget (QLabel, saveLocationLabel)
 #: src/Gui/SettingsDialog/ImageSaveOptions.ui:9
@@ -1427,7 +1425,7 @@ msgstr "Saspiešanas kvalitāte:"
 #: src/Gui/SettingsDialog/ImageSaveOptions.ui:53
 #, kde-format
 msgid "For lossy image formats like JPEG"
-msgstr "Saspiešanai ar zudumiem JPEG vai līdzīgu formātu gadījumā"
+msgstr "Zudumradošiem attēlu formātiem, piemēram, JPEG"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, qualitySpinner)
 #: src/Gui/SettingsDialog/ImageSaveOptions.ui:62
@@ -1455,31 +1453,31 @@ msgstr "Priekšskatījums:"
 #, kde-format
 msgctxt "@info concise PNG format description"
 msgid "Lossless, high compatibility"
-msgstr ""
+msgstr "Bez zudumiem, augsta saderība"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:207
 #, kde-format
 msgctxt "@info concise JPEG format description"
 msgid "Lossy, high compatibility"
-msgstr ""
+msgstr "Zudumradošs, augsta saderība"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:212
 #, kde-format
 msgctxt "@info concise WebP format description"
 msgid "Lossy or lossless, fair compatibility"
-msgstr ""
+msgstr "Zudumradošs vai bez zudumiem, vidēja saderība"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:217
 #, kde-format
 msgctxt "@info concise AVIF format description"
 msgid "Lossy or lossless, low compatibility"
-msgstr ""
+msgstr "Zudumradošs vai bez zudumiem, zema saderība"
 
 #: src/Gui/SettingsDialog/ImageSaveOptionsPage.cpp:221
 #, kde-format
 msgctxt "@info concise JXL format description"
 msgid "Lossy or lossless, low compatibility"
-msgstr ""
+msgstr "Zudumradošs vai bez zudumiem, zema saderība"
 
 #: src/Gui/SettingsDialog/SaveOptionsUtils.h:40
 #, kde-kuit-format
@@ -1493,8 +1491,8 @@ msgid ""
 "You can use the following placeholders in the filename, which will be "
 "replaced with actual text when the file is saved:"
 msgstr ""
-"Datņu nosaukumam varat izmantot šos vietturus, kas datnes saglabāšanas brīdī "
-"tiks aizvietoti ar attiecīgu tekstu:"
+"Datnes nosaukumā varat izmantot šos vietturus, kas, saglabājot datni, tiks "
+"aizstāti ar faktisko tekstu:"
 
 #: src/Gui/SettingsDialog/SaveOptionsUtils.h:87
 #, kde-format
@@ -1517,7 +1515,7 @@ msgstr "Rādīt vairāk"
 #, kde-format
 msgctxt "Settings category"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/Gui/SettingsDialog/SettingsDialog.cpp:38
 #, kde-format
@@ -1554,8 +1552,8 @@ msgstr "Ko darīt pēc „Spectacle“ palaišanas"
 msgid ""
 "What should happen if print key is pressed when Spectacle is already running"
 msgstr ""
-"Kas notiks, nospiežot tastatūras ekrānattēla pogu („Prtsc“), kad „Spectacle“ "
-"ir jau palaists"
+"Kas notiek, ja tiek nospiests drukāšanas taustiņš, kad „Spectacle“ jau "
+"darbojas"
 
 #. i18n: ectx: label, entry (autoSaveImage), group (General)
 #: src/Gui/SettingsDialog/spectacle.kcfg:34
@@ -1575,7 +1573,7 @@ msgstr "Starpliktuves darbība, kas ir jāizpilda pēc ekrānattēla uzņemšana
 #: src/Gui/SettingsDialog/spectacle.kcfg:51
 #, kde-format
 msgid "Whether to use a light color mask in the region selection dialog"
-msgstr "Vai reģiona iezīmēšanas lodziņā izvēlēties gaišas krāsas masku"
+msgstr "Vai apgabala atlases dialoglodziņā izmantot gaišas krāsas masku"
 
 #. i18n: ectx: label, entry (useReleaseToCapture), group (General)
 #: src/Gui/SettingsDialog/spectacle.kcfg:64
@@ -1583,27 +1581,25 @@ msgstr "Vai reģiona iezīmēšanas lodziņā izvēlēties gaišas krāsas masku
 msgid ""
 "Whether the screenshot should be captured after selecting the region and "
 "releasing the mouse"
-msgstr ""
-"Vai pēc peles nospiešanas un atlaišanas, atlasot reģionu, ir jāuzņem "
-"ekrānattēls"
+msgstr "Vai ekrānattēls jāuzņem pēc apgabala atlasīšanas un peles atlaišanas"
 
 #. i18n: ectx: label, entry (rememberSelectionRect), group (General)
 #: src/Gui/SettingsDialog/spectacle.kcfg:68
 #, kde-format
 msgid "Remember the last rectangular region"
-msgstr "Atcerēties pēdējo iezīmēto reģionu"
+msgstr "Atcerēties pēdējo taisnstūra apgabalu"
 
 #. i18n: ectx: label, entry (ocrLanguages), group (General)
 #: src/Gui/SettingsDialog/spectacle.kcfg:77
 #, kde-format
 msgid "Default languages for OCR text recognition"
-msgstr "Noklusējuma valoda OCR teksta atpazīšanai"
+msgstr "Noklusējuma valodas OCR teksta atpazīšanai"
 
 #. i18n: ectx: label, entry (selectionRect), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:83
 #, kde-format
 msgid "The last used region the user selected"
-msgstr "Pēdējais lietotāja iezīmētais reģions"
+msgstr "Pēdējais lietotāja atlasītais apgabals"
 
 #. i18n: ectx: label, entry (captureOnClick), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:87
@@ -1639,13 +1635,13 @@ msgstr "Vai ierakstā iekļaut mikrofonā dzirdamo skaņu"
 #: src/Gui/SettingsDialog/spectacle.kcfg:107
 #, kde-format
 msgid "Whether the window decorations are included in the screenshot"
-msgstr "Vai loga dekorācijas (virsraksts, apmales) ir jāiekļauj ekrānattēlā"
+msgstr "Vai ekrānattēlā iekļaut loga dekorācijas"
 
 #. i18n: ectx: label, entry (includeShadow), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:111
 #, kde-format
 msgid "Whether the window shadow is included in the screenshot"
-msgstr "Vai loga ēnas ir jāiekļauj ekrānattēlā"
+msgstr "Vai ekrānattēlā iekļaut loga ēnu"
 
 #. i18n: ectx: label, entry (quitAfterSaveCopyExport), group (GuiConfig)
 #: src/Gui/SettingsDialog/spectacle.kcfg:115
@@ -1665,25 +1661,25 @@ msgstr "Aizture"
 #: src/Gui/SettingsDialog/spectacle.kcfg:176
 #, kde-format
 msgid "Default filename"
-msgstr "Noklusētais datnes nosaukums"
+msgstr "Noklusējuma datnes nosaukums"
 
 #. i18n: ectx: label, entry (imageCompressionQuality), group (ImageSave)
 #: src/Gui/SettingsDialog/spectacle.kcfg:147
 #, kde-format
 msgid "Compression quality for lossy file formats"
-msgstr "Saspiešanas kvalitāte saspiešanai ar zudumiem"
+msgstr "Saspiešanas kvalitāte zudumradošiem datņu formātiem"
 
 #. i18n: ectx: label, entry (preferredImageFormat), group (ImageSave)
 #: src/Gui/SettingsDialog/spectacle.kcfg:155
 #, kde-format
 msgid "Default save image format"
-msgstr "Noklusējuma attēla formāts"
+msgstr "Noklusējuma attēla saglabāšanas formāts"
 
 #. i18n: ectx: label, entry (imageFilenameTemplate), group (ImageSave)
 #: src/Gui/SettingsDialog/spectacle.kcfg:159
 #, kde-format
 msgid "The filename template used when saving screenshots"
-msgstr "Datnes nosaukuma šablons, ko izmantot, saglabājot ekrānattēlus"
+msgstr "Datnes nosaukuma veidne, ko izmanto, saglabājot ekrānattēlus"
 
 #. i18n: ectx: label, entry (lastImageSaveLocation), group (ImageSave)
 #. i18n: ectx: label, entry (lastVideoSaveLocation), group (VideoSave)
@@ -1699,7 +1695,7 @@ msgstr "Pēdējās saglabātās datnes ceļš"
 #: src/Gui/SettingsDialog/spectacle.kcfg:209
 #, kde-format
 msgid "Last path used for \"save as\" action"
-msgstr "Pēdējais ceļš, izvēloties „saglabāt kā“"
+msgstr "Pēdējais darbībā „saglabāt kā“ izmantotais ceļš"
 
 #. i18n: ectx: label, entry (preferredVideoFormat), group (VideoSave)
 #: src/Gui/SettingsDialog/spectacle.kcfg:193
@@ -1711,7 +1707,7 @@ msgstr "Noklusējuma video formāts"
 #: src/Gui/SettingsDialog/spectacle.kcfg:198
 #, kde-format
 msgid "The filename template used when saving screencasts"
-msgstr "Datnes nosaukuma šablons, ko izmantot, saglabājot video"
+msgstr "Datnes nosaukuma veidne, ko izmanto, saglabājot ekrānierakstus"
 
 #. i18n: ectx: property (text), widget (QLabel, saveLocationLabel)
 #: src/Gui/SettingsDialog/VideoSaveOptions.ui:9
@@ -1727,22 +1723,22 @@ msgstr "Uzņemt ekrānattēlu:"
 #: src/Gui/ShortcutsTextBox.qml:15
 #, kde-format
 msgid "Create new selection rectangle:"
-msgstr "Iezīmēt jaunu izvēles taisnstūri:"
+msgstr "Izveidot jaunu atlases taisnstūri:"
 
 #: src/Gui/ShortcutsTextBox.qml:20
 #, kde-format
 msgid "Move selection rectangle:"
-msgstr "Pārvietot izvēles taisnstūri:"
+msgstr "Pārvietot atlases taisnstūri:"
 
 #: src/Gui/ShortcutsTextBox.qml:23
 #, kde-format
 msgid "Resize selection rectangle:"
-msgstr "Mainīt taisnstūra izmēru:"
+msgstr "Mainīt atlases taisnstūra izmēru:"
 
 #: src/Gui/ShortcutsTextBox.qml:26
 #, kde-format
 msgid "Reset selection:"
-msgstr "Atstatīt izvēli:"
+msgstr "Atiestatīt atlasi:"
 
 #: src/Gui/ShortcutsTextBox.qml:28
 #, kde-format
@@ -1753,7 +1749,7 @@ msgstr "Atcelt:"
 #, kde-format
 msgctxt "Mouse action"
 msgid "Release left-click"
-msgstr "Atlaist peles kreiso taustiņu"
+msgstr "Atlaist kreiso klikšķi"
 
 #: src/Gui/ShortcutsTextBox.qml:33
 #, kde-format
@@ -1765,67 +1761,67 @@ msgstr "Dubultklikšķis"
 #, kde-format
 msgctxt "Keyboard action"
 msgid "Enter"
-msgstr "„Enter“ taustiņš"
+msgstr "Enter"
 
 #: src/Gui/ShortcutsTextBox.qml:35
 #, kde-format
 msgctxt "Mouse action"
 msgid "Drag outside selection rectangle"
-msgstr "Vilkt ārpus atlases taisnstūrim"
+msgstr "Vilkt ārpus atlases taisnstūra"
 
 #: src/Gui/ShortcutsTextBox.qml:37
 #, kde-format
 msgctxt "Keyboard action"
 msgid "+ Shift: Magnifier"
-msgstr "+ „Shift“: Tālummaiņa"
+msgstr "+ Shift: palielinātājs"
 
 #: src/Gui/ShortcutsTextBox.qml:40
 #, kde-format
 msgctxt "Mouse action"
 msgid "Drag inside selection rectangle"
-msgstr "Vilkt atlases taisnstūrī"
+msgstr "Vilkt atlases taisnstūra iekšpusē"
 
 #: src/Gui/ShortcutsTextBox.qml:41
 #, kde-format
 msgctxt "Keyboard action"
 msgid "Arrow keys"
-msgstr "Bultu taustiņi"
+msgstr "Bultiņu taustiņi"
 
 #: src/Gui/ShortcutsTextBox.qml:42
 #, kde-format
 msgctxt "Keyboard action"
 msgid "+ Shift: Move in 1 pixel steps"
-msgstr "+ „Shift“: Pārvietot pa vienam pikselim"
+msgstr "+ Shift: pārvietot ar 1 pikseļa soli"
 
 #: src/Gui/ShortcutsTextBox.qml:43
 #, kde-format
 msgctxt "Mouse action"
 msgid "Drag handles"
-msgstr "Vilkšanas atzīmes"
+msgstr "Vilkt turus"
 
 #: src/Gui/ShortcutsTextBox.qml:44
 #, kde-format
 msgctxt "Keyboard action"
 msgid "Arrow keys + Alt"
-msgstr "Bultu taustiņi un „Alt“"
+msgstr "Bultiņu taustiņi + Alt"
 
 #: src/Gui/ShortcutsTextBox.qml:45
 #, kde-format
 msgctxt "Keyboard action"
 msgid "+ Shift: Resize in 1 pixel steps"
-msgstr "+ „Shift“: Mainīt izmēru pa vienam pikselim"
+msgstr "+ Shift: mainīt izmēru ar 1 pikseļa soli"
 
 #: src/Gui/ShortcutsTextBox.qml:46
 #, kde-format
 msgctxt "Mouse action"
 msgid "Right-click"
-msgstr "Labai klikšķis"
+msgstr "Labais klikšķis"
 
 #: src/Gui/ShortcutsTextBox.qml:48
 #, kde-format
 msgctxt "Keyboard action"
 msgid "Escape"
-msgstr "Iziet"
+msgstr "Escape"
 
 #: src/Gui/SizeLabel.qml:13
 #, kde-format
@@ -1867,14 +1863,13 @@ msgstr "Nav saglabāts"
 #, kde-format
 msgctxt "@info"
 msgid "Saving image…"
-msgstr ""
+msgstr "Saglabā attēlu…"
 
 #: src/Gui/SpectacleWindow.cpp:286
-#, fuzzy, kde-format
-#| msgid "Copy image to clipboard"
+#, kde-format
 msgctxt "@info"
 msgid "Copying image to the clipboard…"
-msgstr "Attēlu kopēt starpliktuvē"
+msgstr "Kopē attēlu starpliktuvē…"
 
 #: src/Gui/UndoRedoGroup.qml:31
 #, kde-format
@@ -1884,7 +1879,7 @@ msgstr "Atsaukt"
 #: src/Gui/UndoRedoGroup.qml:42
 #, kde-format
 msgid "Redo"
-msgstr "Atatsaukt"
+msgstr "Atkārtot"
 
 #: src/Gui/ViewerPage.qml:188
 #, kde-format
@@ -1936,15 +1931,15 @@ msgid ""
 "seem to be available. Use Spectacle on KDE Plasma, or use a different "
 "screenshot tool."
 msgstr ""
-"Izmantojot „Wayland“, „KDE Plasma“ nepieciešams „KWin“ kompozitors, kas, "
-"šķiet, nav pieejams. Izmantojiet „Spectacle“ kopā ar „KDE Plasma“ vai "
-"izvēlieties citu ekrānattēlu uzņemšanas rīku."
+"„Wayland“ vidē „Spectacle“ ir nepieciešams „KDE Plasma“ kompozitors „KWin“, "
+"kas, šķiet, nav pieejams. Izmantojiet „Spectacle“ „KDE Plasma“ vidē vai "
+"izmantojiet citu ekrānattēlu rīku."
 
 #: src/OcrManager.cpp:97
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Orientation and Script Detection"
-msgstr "Orientācijas un alfabēta noteikšana"
+msgstr "Orientācijas un rakstības noteikšana"
 
 #: src/OcrManager.cpp:347
 #, kde-format
@@ -1954,38 +1949,36 @@ msgstr "Matemātisko izteiksmju noteikšana"
 #: src/OcrManager.cpp:350
 #, kde-format
 msgid "Orientation and Script Detection"
-msgstr "Orientācijas un alfabēta noteikšana"
+msgstr "Orientācijas un rakstības noteikšana"
 
 #: src/Platforms/ImagePlatformKWin.cpp:128
 #, kde-format
 msgctxt "@info, %1 is the width"
 msgid "Bad width for KWin screenshot: %1"
-msgstr "Nekorekts „KWin“ ekrānattēla platums: %1"
+msgstr "Nederīgs „KWin“ ekrānattēla platums: %1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:133
 #, kde-format
 msgctxt "@info, %1 is the height"
 msgid "Bad height for KWin screenshot: %1"
-msgstr "Nekorekts „KWin“ ekrānattēla augstums: %1"
+msgstr "Nederīgs „KWin“ ekrānattēla augstums: %1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:138
-#, fuzzy, kde-format
-#| msgctxt "@info, %1 is the width"
-#| msgid "Bad width for KWin screenshot: %1"
+#, kde-format
 msgctxt "@info, %1 is the stride"
 msgid "Bad stride for KWin screenshot: %1"
-msgstr "Nekorekts „KWin“ ekrānattēla platums: %1"
+msgstr "Nederīgs „KWin“ ekrānattēla rindas solis: %1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:145
 #, kde-format
 msgctxt "@info, %1 is a file format like 'png', 'jpg'"
 msgid "Bad format for KWin screenshot: %1"
-msgstr "Nekorekts „KWin“ ekrānattēla formāts: %1"
+msgstr "Nederīgs „KWin“ ekrānattēla formāts: %1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:150
 #, kde-format
 msgid "mmap() failed: %1"
-msgstr ""
+msgstr "mmap() neizdevās: %1"
 
 #: src/Platforms/ImagePlatformKWin.cpp:257
 #, kde-format
@@ -2017,7 +2010,7 @@ msgstr "Neatbalstīti „KWin“ ekrānattēla tipa metadati: %1"
 #, kde-format
 msgctxt "@info"
 msgid "Screen recording is not available on X11."
-msgstr "Lietojot X11 ekrāna ierakstīšana nav pieejama."
+msgstr "X11 vidē ekrāna ierakstīšana nav pieejama."
 
 #: src/Platforms/VideoPlatformWayland.cpp:165
 #, kde-format
@@ -2038,8 +2031,7 @@ msgid ""
 "The stream closed because the target screen changed in a way that disrupted "
 "the recording."
 msgstr ""
-"Straume aizvērās, jo mērķa ekrāns mainījās tādā veidā, kas izjauca "
-"ierakstīšanu."
+"Straume aizvērās, jo mērķa ekrāns mainījās tā, ka tika izjaukta ierakstīšana."
 
 #: src/Platforms/VideoPlatformWayland.cpp:283
 #, kde-format
@@ -2048,7 +2040,7 @@ msgid ""
 "The stream closed because the target window changed in a way that disrupted "
 "the recording."
 msgstr ""
-"Straume aizvērās, jo mērķa logs mainījās tādā veidā, kas izjauca tā ierakstu."
+"Straume aizvērās, jo mērķa logs mainījās tā, ka tika izjaukta ierakstīšana."
 
 #: src/Platforms/VideoPlatformWayland.cpp:287
 #, kde-format
@@ -2057,8 +2049,8 @@ msgid ""
 "The stream closed because a screen containing the target region changed in a "
 "way that disrupted the recording."
 msgstr ""
-"Straume aizvērās, jo ekrāns, ka satur mērķa reģionu mainījās tādā veidā, kas "
-"izjauca ierakstīšanu."
+"Straume aizvērās, jo ekrāns, kurā atrodas mērķa apgabals, mainījās tā, ka "
+"tika izjaukta ierakstīšana."
 
 #: src/Platforms/VideoPlatformWayland.cpp:303
 #, kde-format
@@ -2106,7 +2098,7 @@ msgstr "Neizdevās atlasīt logu: %1"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Failed to select screen: No screen contained the mouse cursor position"
-msgstr "Neizdevās atlasīt ekrānu: neviens ekrāns nesaturēja peles rādītāju"
+msgstr "Neizdevās atlasīt ekrānu: peles kursors neatradās nevienā ekrānā"
 
 #: src/Platforms/VideoPlatformWayland.cpp:454
 #, kde-format
@@ -2118,7 +2110,7 @@ msgstr "Neizdevās atlasīt logu: logs nav atrasts"
 #, kde-format
 msgctxt "@item recording mode"
 msgid "Rectangular Region"
-msgstr "Taisnstūra reģions"
+msgstr "Taisnstūra apgabals"
 
 #: src/RecordingModeModel.cpp:107
 #, kde-format
@@ -2160,7 +2152,7 @@ msgstr "Uzņemt aktīvo logu"
 #, kde-format
 msgctxt "@action global shortcut"
 msgid "Capture Rectangular Region"
-msgstr "Uzņemt taisnstūra reģionu"
+msgstr "Uzņemt taisnstūra apgabalu"
 
 #: src/ShortcutActions.cpp:69
 #, kde-format
@@ -2190,7 +2182,7 @@ msgstr "Sākt/apturēt loga ierakstīšanu"
 #, kde-format
 msgctxt "@action global shortcut"
 msgid "Start/Stop Region Recording"
-msgstr "Sākt/apturēt reģiona ierakstīšanu"
+msgstr "Sākt/apturēt apgabala ierakstīšanu"
 
 #: src/ShortcutActions.cpp:94
 #, kde-format
@@ -2233,8 +2225,8 @@ msgstr "„Spectacle“ ieraksta"
 msgctxt "recording notification message without shortcut"
 msgid "To finish the recording, click the pulsing red System Tray icon."
 msgstr ""
-"Lai pabeigtu ierakstīšanu, klikšķiniet uz pulsējošo sarkanu ikonu sistēmas "
-"ikonu joslā."
+"Lai pabeigtu ierakstīšanu, noklikšķiniet uz pulsējošās sarkanās ikonas "
+"sistēmas ikonu joslā."
 
 #: src/SpectacleCore.cpp:345
 #, kde-kuit-format
@@ -2243,8 +2235,8 @@ msgid ""
 "To finish the recording, click the pulsing red System Tray icon or press "
 "<shortcut>%1</shortcut>."
 msgstr ""
-"Lai pabeigtu ierakstīšanu, klikšķiniet uz pulsējošo sarkanu ikonu sistēmas "
-"ikonu joslā vai spiediet <shortcut>%1</shortcut>."
+"Lai pabeigtu ierakstīšanu, noklikšķiniet uz pulsējošās sarkanās ikonas "
+"sistēmas ikonu joslā vai nospiediet <shortcut>%1</shortcut>."
 
 #: src/SpectacleCore.cpp:361
 #, kde-format
@@ -2259,9 +2251,9 @@ msgid ""
 "Please install Qt Image Formats to get animated system tray icons for "
 "Spectacle, and then report this packaging issue to your distributor."
 msgstr ""
-"Instalējiet „Qt Image Formats“, lai iegūtu kustīgas „Spectacle“ sistēmas "
-"ikonu joslas ikonas, bet pēc tam informējiet sistēmas izplatītāju par šo "
-"problēmu."
+"Lūdzu, instalējiet „Qt Image Formats“, lai „Spectacle“ sistēmas ikonu joslā "
+"būtu animētas ikonas, un pēc tam ziņojiet par šo pakošanas problēmu savam "
+"distributīva uzturētājam."
 
 #: src/SpectacleCore.cpp:398
 #, kde-format
@@ -2273,7 +2265,7 @@ msgstr "„Spectacle“ pabeidz ierakstīšanu"
 #, kde-format
 msgctxt "recording notification message"
 msgid "Please wait"
-msgstr "Uzgaidiet"
+msgstr "Lūdzu, uzgaidiet"
 
 #: src/SpectacleCore.cpp:401
 #, kde-format
@@ -2288,8 +2280,8 @@ msgid ""
 "Time recorded: %1\n"
 "Click to stop rendering early (this will lose data)"
 msgstr ""
-"Ieraksta laiks: %1\n"
-"Spiediet, lai apturēt renderēšanu priekšlaicīgi (zaudēsiet daļu datu)"
+"Ierakstītais laiks: %1\n"
+"Noklikšķiniet, lai apturētu renderēšanu priekšlaicīgi (tiks zaudēti dati)"
 
 #: src/SpectacleCore.cpp:428
 #, kde-format
@@ -2298,8 +2290,8 @@ msgid ""
 "Time recorded: %1\n"
 "Click to finish recording"
 msgstr ""
-"Ieraksta laiks: %1\n"
-"Spiediet, lai ierakstu beigtu"
+"Ierakstītais laiks: %1\n"
+"Noklikšķiniet, lai pabeigtu ierakstīšanu"
 
 #: src/SpectacleCore.cpp:456
 #, kde-format
@@ -2324,8 +2316,8 @@ msgid ""
 "The screenshot has been saved as <link url=\"%1\">%2</link> and its location "
 "has been copied to clipboard"
 msgstr ""
-"Ekrānattēls ir saglabāts kā <link url=\"%1\">%2</link>. Tā atrašanās vieta "
-"ir nokopēta starpliktuvē"
+"Ekrānattēls ir saglabāts kā <link url=\"%1\">%2</link>, un tā atrašanās "
+"vieta ir nokopēta starpliktuvē"
 
 #: src/SpectacleCore.cpp:514
 #, kde-kuit-format
@@ -2346,7 +2338,7 @@ msgid ""
 "The video has been saved as <link url=\"%1\">%2</link> and its location has "
 "been copied to clipboard"
 msgstr ""
-"Video ir saglabāts kā <link url=\"%1\">%2</link>. Tā atrašanās vieta ir "
+"Video ir saglabāts kā <link url=\"%1\">%2</link>, un tā atrašanās vieta ir "
 "nokopēta starpliktuvē"
 
 #: src/SpectacleCore.cpp:555
@@ -2359,7 +2351,7 @@ msgstr "Video ir saglabāts kā <link url=\"%1\">%2</link>"
 #, kde-format
 msgctxt "@info"
 msgid "The video location has been copied to the clipboard."
-msgstr "Video atrašanās vieta ir nokopēta."
+msgstr "Video atrašanās vieta ir nokopēta starpliktuvē."
 
 #. i18nc because it doesn't work with the link replacement logic.
 #. Also see https://invent.kde.org/graphics/spectacle/-/merge_requests/432#note_1111125
@@ -2368,7 +2360,7 @@ msgstr "Video atrašanās vieta ir nokopēta."
 #, kde-format
 msgctxt "@info"
 msgid "Code found: %1"
-msgstr "Atrasts kvadrātkods: %1"
+msgstr "Atrasts kods: %1"
 
 #: src/SpectacleCore.cpp:583
 #, kde-format
@@ -2380,7 +2372,7 @@ msgstr "Atrasts kvadrātkods ar bināru saturu."
 #, kde-format
 msgctxt "@info"
 msgid "Text extraction failed"
-msgstr "Teksta atpazīšana neizdevās"
+msgstr "Teksta izguve neizdevās"
 
 #: src/SpectacleCore.cpp:596
 #, kde-format
@@ -2392,13 +2384,13 @@ msgstr "Attēlā teksts nav atrasts"
 #, kde-format
 msgctxt "@info"
 msgid "Text extraction completed"
-msgstr "Teksts ir atpazīšana veikta"
+msgstr "Teksta izguve pabeigta"
 
 #: src/SpectacleCore.cpp:608
 #, kde-format
 msgctxt "@info:notification title"
 msgid "Text Extracted"
-msgstr "Teksts ir atpazīts"
+msgstr "Teksts izgūts"
 
 #: src/SpectacleCore.cpp:627
 #, kde-format
@@ -2410,7 +2402,7 @@ msgstr "%1 un %2"
 #, kde-kuit-format
 msgctxt "@info:notification"
 msgid "Text copied to clipboard.<nl/>Languages used: %1"
-msgstr "Teksts ir nokopēts starpliktuvē.<nl/>Lietotās valodas: %1"
+msgstr "Teksts nokopēts starpliktuvē.<nl/>Izmantotās valodas: %1"
 
 #: src/SpectacleCore.cpp:637
 #, kde-format
@@ -2422,19 +2414,19 @@ msgstr "Atvērt teksta redaktorā"
 #, kde-format
 msgctxt "@info"
 msgid "OCR is not available."
-msgstr "OCR nav pieejams"
+msgstr "OCR nav pieejams."
 
 #: src/SpectacleCore.cpp:806
 #, kde-format
 msgctxt "@info"
 msgid "No screenshot available."
-msgstr "Nav neviena ekrānattēla."
+msgstr "Nav pieejama ekrānattēla."
 
 #: src/SpectacleCore.cpp:810
 #, kde-format
 msgctxt "@info"
 msgid "Extracting text from image..."
-msgstr "Atpazīst tekstu attēlā..."
+msgstr "Izgūst tekstu no attēla..."
 
 #: src/SpectacleCore.cpp:1060
 #, kde-format
@@ -2451,88 +2443,70 @@ msgid "%1 is not a valid mode for --record"
 msgstr "„%1“ nav derīgs „--record“ režīms"
 
 #: src/SpectacleCore.cpp:1319
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A screenshot was saved as '%1' to '%2' and the file path of the "
-#| "screenshot has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A screenshot was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the screenshot has been saved to your clipboard."
 msgstr ""
-"Ekrānattēls ir saglabāts „%2“ ar nosaukumu „%1“, bet ceļš uz ekrānattēlu ir "
-"saglabāts starpliktuvē."
+"Ekrānattēls ir saglabāts kā „%1“ vietā „<a href='%2'>%3</a>“, un ekrānattēla "
+"datnes ceļš ir saglabāts starpliktuvē."
 
 #: src/SpectacleCore.cpp:1325
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Pictures</a> folder."
-msgstr "Ekrānattēls ir saglabāts attēlu mapē ar nosaukumu „%1“."
+msgstr "Ekrānattēls ir saglabāts kā „%1“ jūsu mapē <a href='%2'>Attēli</a>."
 
 #: src/SpectacleCore.cpp:1328
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A screenshot was saved as '%1' to your Pictures folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A screenshot was saved as '%1' to your <a href='%2'>Screenshots</a> folder."
-msgstr "Ekrānattēls ir saglabāts attēlu mapē ar nosaukumu „%1“."
+msgstr ""
+"Ekrānattēls ir saglabāts kā „%1“ jūsu mapē <a href='%2'>Ekrānattēli</a>."
 
 #: src/SpectacleCore.cpp:1333
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A screenshot was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A screenshot was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Ekrānattēls ir saglabāts „%2“ ar nosaukumu „%1“."
+msgstr "Ekrānattēls ir saglabāts kā „%1“ vietā „<a href='%2'>%3</a>“."
 
 #: src/SpectacleCore.cpp:1339
 #, kde-format
 msgid "A screenshot was saved to your clipboard."
-msgstr "Ekrānattēls ir saglabāts starpliktuvē"
+msgstr "Ekrānattēls ir saglabāts starpliktuvē."
 
 #: src/SpectacleCore.cpp:1345
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid ""
-#| "A recording was saved as '%1' to '%2' and the file path of the recording "
-#| "has been saved to your clipboard."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid ""
 "A recording was saved as '%1' to '<a href='%2'>%3</a>' and the file path of "
 "the recording has been saved to your clipboard."
 msgstr ""
-"Ieraksts ir saglabāts „%2“ ar nosaukumu „%1“, bet ceļš uz ierakstu ir "
-"saglabāts starpliktuvē."
+"Ieraksts ir saglabāts kā „%1“ vietā „<a href='%2'>%3</a>“, un ieraksta "
+"datnes ceļš ir saglabāts starpliktuvē."
 
 #: src/SpectacleCore.cpp:1351
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid "A recording was saved as '%1' to your <a href='%2'>Videos</a> folder."
-msgstr "Ieraksts ir saglabāts video mapē ar nosaukumu „%1“."
+msgstr "Ieraksts ir saglabāts kā „%1“ jūsu mapē <a href='%2'>Video</a>."
 
 #: src/SpectacleCore.cpp:1354
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename"
-#| msgid "A recording was saved as '%1' to your Videos folder."
+#, kde-format
 msgctxt "%1 is the filename"
 msgid ""
 "A recording was saved as '%1' to your <a href='%2'>Screencasts</a> folder."
-msgstr "Ieraksts ir saglabāts video mapē ar nosaukumu „%1“."
+msgstr ""
+"Ieraksts ir saglabāts kā „%1“ jūsu mapē <a href='%2'>Ekrānieraksti</a>."
 
 #: src/SpectacleCore.cpp:1357
-#, fuzzy, kde-format
-#| msgctxt "%1 is the filename, %2 the path to the save location"
-#| msgid "A recording was saved as '%1' to '%2'."
+#, kde-format
 msgctxt "%1 is the filename, %2 the path to the save location"
 msgid "A recording was saved as '%1' to '<a href='%2'>%3</a>'."
-msgstr "Ieraksts ir saglabāts „%2“ ar nosaukumu „%1“."
+msgstr "Ieraksts ir saglabāts kā „%1“ vietā „<a href='%2'>%3</a>“."
 
 #: src/SpectacleCore.cpp:1372
 #, kde-format
@@ -2567,7 +2541,7 @@ msgstr "Animēts „WebP“ (labāks par GIF)"
 #, kde-format
 msgctxt "@item:inlistbox Container/encoder"
 msgid "GIF (compatible, but inefficient)"
-msgstr "GIF (augsta saderība, bet neefektīvs)"
+msgstr "GIF (saderīgs, bet neefektīvs)"
 
 #~ msgctxt "%2 font family, %3 font style name, %1 font point size"
 #~ msgid "%2 %3 %1pt"
