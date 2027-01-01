@@ -134,6 +134,6 @@ void FilenameTest::testCombined()
              u"App/Date_20190322_Time_08:43:25PM<notaplaceholder>"_s);
 }
 
-QTEST_GUILESS_MAIN(FilenameTest)
+QTEST_MAIN(FilenameTest)
 
 #include "FilenameTest.moc"
